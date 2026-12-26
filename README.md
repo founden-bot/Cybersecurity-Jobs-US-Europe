@@ -1,25 +1,25 @@
 # Cybersecurity Jobs in the US, Canada, UK and Europe
 
-6,800 jobs open now, read from employers' own job boards and hiring platforms, and updated twice a day, last on **December 26, 2026**. A job that closes leaves the list.
+6,938 jobs open now, read from employers' own job boards and hiring platforms, and updated twice a day, last on **December 26, 2026**. A job that closes leaves the list.
 
 | Kind of work | Open jobs |
 | --- | --- |
-| [Security Engineering](security-engineering-jobs.md) | 1,720 |
-| [Security Operations & Incident Response](security-operations-jobs.md) | 962 |
-| [Governance, Risk & Compliance (GRC)](governance-risk-compliance-jobs.md) | 865 |
-| [Security Leadership](security-leadership-jobs.md) | 841 |
-| [Application & Product Security](application-security-jobs.md) | 671 |
-| [Security Architecture & Consulting](security-architecture-jobs.md) | 572 |
-| [Penetration Testing & Red Team](offensive-security-jobs.md) | 335 |
-| [Identity & Access Management](identity-access-jobs.md) | 334 |
-| [Cloud Security](cloud-security-jobs.md) | 249 |
-| [Threat Intelligence & Security Research](threat-intelligence-jobs.md) | 139 |
-| [Remote, any kind](remote-security-jobs.md) | 1,759 |
-| [Asks for a security clearance](cleared-security-jobs.md) | 1,336 |
-| [Sponsors a work visa](visa-sponsorship-security-jobs.md) | 70 |
+| [Security Engineering](security-engineering-jobs.md) | 1,759 |
+| [Security Operations & Incident Response](security-operations-jobs.md) | 976 |
+| [Governance, Risk & Compliance (GRC)](governance-risk-compliance-jobs.md) | 881 |
+| [Security Leadership](security-leadership-jobs.md) | 873 |
+| [Application & Product Security](application-security-jobs.md) | 680 |
+| [Security Architecture & Consulting](security-architecture-jobs.md) | 579 |
+| [Identity & Access Management](identity-access-jobs.md) | 341 |
+| [Penetration Testing & Red Team](offensive-security-jobs.md) | 336 |
+| [Cloud Security](cloud-security-jobs.md) | 256 |
+| [Threat Intelligence & Security Research](threat-intelligence-jobs.md) | 144 |
+| [Remote, any kind](remote-security-jobs.md) | 1,771 |
+| [Asks for a security clearance](cleared-security-jobs.md) | 1,369 |
+| [Sponsors a work visa](visa-sponsorship-security-jobs.md) | 68 |
 | [AI red teaming and security contracts](ai-red-team-contracts.md) | 35 |
 | [National Security & Intelligence contracts](national-security-contracts.md) | 62 |
-| [IT, Audit & Risk contracts](it-audit-risk-contracts.md) | 15 |
+| [IT, Audit & Risk contracts](it-audit-risk-contracts.md) | 16 |
 | [Internships, new grad and junior](https://github.com/founden-bot/2027-Cybersecurity-Internships-New-Grad) | a list of their own |
 
 Each link opens the job on [CyberJobs.cc](https://cyberjobs.cc/?src=github-jobs) with its full posting, pay and what it asks for. Watch this repository to hear of new ones, or get the ones that fit you [by email once a week](https://cyberjobs.cc/alerts?src=github-jobs).
@@ -28,14 +28,14 @@ Each link opens the job on [CyberJobs.cc](https://cyberjobs.cc/?src=github-jobs)
 
 ## The newest
 
-### United States (4,676)
+### United States (4,791)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [Security Engineer, Platform Security](https://cyberjobs.cc/jobs/security-engineer-platform-security-888fa1f35128?src=github-jobs) | Aaru | NYC |  | Sponsors visas | Dec 24 |
-| [DevSecOps Engineer](https://cyberjobs.cc/jobs/devsecops-engineer-0fe54a5ae7a3?src=github-jobs) | Baker Tilly | Remote (USA IL Chicago 800 W Fulton; USA FL Remote; USA TX… | $59,200–$86,400/yr |  | Dec 24 |
-| [DevSecOps Engineer II](https://cyberjobs.cc/jobs/devsecops-engineer-ii-21f122d36c9a?src=github-jobs) | Baker Tilly | Remote (USA IL Chicago 800 W Fulton; USA TX Houston 500 Dal… | $66,100–$114,000/yr |  | Dec 24 |
-| [Director, DevSecOps and Security Operations](https://cyberjobs.cc/jobs/director-devsecops-and-security-operations-a8b1ef0aa890?src=github-jobs) | Baker Tilly | Remote (USA IL Chicago 800 W Fulton; USA PA Philadelphia; U… | $152,400–$247,300/yr |  | Dec 24 |
+| [DevSecOps Engineer](https://cyberjobs.cc/jobs/devsecops-engineer-0fe54a5ae7a3?src=github-jobs) | Baker Tilly | Remote (Chicago, IL +11 more) | $59,200–$86,400/yr |  | Dec 24 |
+| [DevSecOps Engineer II](https://cyberjobs.cc/jobs/devsecops-engineer-ii-21f122d36c9a?src=github-jobs) | Baker Tilly | Remote (Chicago, IL +11 more) | $66,100–$114,000/yr |  | Dec 24 |
+| [Director, DevSecOps and Security Operations](https://cyberjobs.cc/jobs/director-devsecops-and-security-operations-a8b1ef0aa890?src=github-jobs) | Baker Tilly | Remote (Chicago, IL +11 more) | $152,400–$247,300/yr |  | Dec 24 |
 | [Cybersecurity - Information System Security Manager (ISSM)](https://cyberjobs.cc/jobs/cybersecurity-information-system-security-manager-issm-868f9e8bc6e1?src=github-jobs) | Boeing | USA - Fairfax, VA | $140,250–$189,750/yr | TS/SCI with polygraph, held already; No visa sponsorship | Dec 24 |
 | [Lead Software Engineer Developer - DevSecOps](https://cyberjobs.cc/jobs/lead-software-engineer-developer-devsecops-c68b3c01c136?src=github-jobs) | Boeing | USA - Richardson, TX | $171,700–$232,300/yr | Top Secret, held already; No visa sponsorship | Dec 24 |
 | [Cybersecurity Cloud Ops Threat and Incident Response Lead](https://cyberjobs.cc/jobs/cybersecurity-cloud-ops-threat-and-incident-response-lead-f9bea94dbfc5?src=github-jobs) | Booz Allen Hamilton | McLean, VA | $86,800–$198,000/yr | Secret, held already | Dec 24 |
@@ -64,18 +64,18 @@ Each link opens the job on [CyberJobs.cc](https://cyberjobs.cc/?src=github-jobs)
 | [IT Security Engineer III/AI App Tester](https://cyberjobs.cc/jobs/it-security-engineer-iii-ai-app-tester-3a88c90cceb7?src=github-jobs) | Sedgwick | Telecommuter TN; Telecommuter MN; Telecommuter CA; Telecomm… |  |  | Dec 24 |
 | [Cloud Security Engineer](https://cyberjobs.cc/jobs/cloud-security-engineer-cbda7ee0cc29?src=github-jobs) | The Pokémon Company International | Bellevue, Washington, United States | $130,000/yr |  | Dec 24 |
 | [Information Security Incident Response Engineer](https://cyberjobs.cc/jobs/information-security-incident-response-engineer-0433f098c889?src=github-jobs) | The Pokémon Company International | Bellevue, Washington, United States | $130,000/yr |  | Dec 24 |
+| [Senior Cyber Threat Analyst-Incident Response Forensics](https://cyberjobs.cc/jobs/senior-cyber-threat-analyst-incident-response-forensics-c7428d82dc84?src=github-jobs) | TJX | Marlborough, MA 01752 | $104,500–$135,900/yr |  | Dec 24 |
+| [Senior Cybersecurity Threat Analyst - Insider Threat Operations](https://cyberjobs.cc/jobs/senior-cybersecurity-threat-analyst-insider-threat-operations-684ad4799602?src=github-jobs) | TJX | Framingham, MA 01701 | $104,500–$135,900/yr |  | Dec 24 |
 | [GRC Engineer](https://cyberjobs.cc/jobs/grc-engineer-94a1b697a92f?src=github-jobs) | 7AI | Boston, MA | $130,000–$180,000/yr |  | Dec 23 |
 | [Cybersecurity AI Forward Deployed Engineer Consultant](https://cyberjobs.cc/jobs/cybersecurity-ai-forward-deployed-engineer-consultant-2e3ff534f268?src=github-jobs) | Accenture | Morristown, 1 Speedwell Ave +5 more | $72,400–$235,100/yr |  | Dec 23 |
 | [Zero Trust Practitioner](https://cyberjobs.cc/jobs/zero-trust-practitioner-62d71ee5f563?src=github-jobs) | Accenture Federal Services | Washington, DC | $100,200–$203,400/yr |  | Dec 23 |
 | [Cybersecurity Intern](https://cyberjobs.cc/jobs/cybersecurity-intern-7007f0552af1?src=github-jobs) | Advance Auto Parts | Raleigh, NC |  |  | Dec 23 |
 | [Cybersecurity, Risk & Compliance - Future Opportunities](https://cyberjobs.cc/jobs/cybersecurity-risk-compliance-future-opportunities-f28813a22a2a?src=github-jobs) | Agile Defense | Tampa, FL +15 more |  | TS/SCI | Dec 23 |
 | [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-b24c76b596de?src=github-jobs) | AHEAD | Remote (United States) | $135,000–$165,000/yr |  | Dec 23 |
-| [SOC Engineer II](https://cyberjobs.cc/jobs/soc-engineer-ii-366ca1241065?src=github-jobs) | Aledade | Remote (Washington DC) |  |  | Dec 23 |
-| [Cybersecurity Strategy Manager](https://cyberjobs.cc/jobs/cybersecurity-strategy-manager-3c7ae4ae2f3a?src=github-jobs) | Allstate | Remote (Chicago Merch Mart) |  | No visa sponsorship | Dec 23 |
 
 The newest 40 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/?src=github-jobs).
 
-### Canada (388)
+### Canada (389)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -162,14 +162,14 @@ The newest 40 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 | [Cyber Security Technician](https://cyberjobs.cc/jobs/cyber-security-technician-9d0a6defa75b?src=github-jobs) | Spektrum | Blandford, United Kingdom |  | Secret, can be obtained | Dec 22 |
 | [Cyber Security Engineer](https://cyberjobs.cc/jobs/cyber-security-engineer-e6f1adc823e3?src=github-jobs) | Thales | Hengelo |  | Clearance | Dec 22 |
 | [Cybersecurity Identity & Access Management (IAM) Consultant](https://cyberjobs.cc/jobs/cybersecurity-identity-access-management-iam-consultant-c6d49dbe53d3?src=github-jobs) | Accenture | London; Manchester; Newcastle; Cheltenham; Leeds |  |  | Dec 21 |
+| [Cybersecurity Identity & Access Management (IAM) Manager/Senior Manager](https://cyberjobs.cc/jobs/cybersecurity-identity-access-management-iam-manager-senior-manager-2f1c39fc14af?src=github-jobs) | Accenture | London; Manchester; Newcastle; Cheltenham; Leeds |  |  | Dec 21 |
+| [Security Operational Technology (OT) Cybersecurity Senior Manager](https://cyberjobs.cc/jobs/security-operational-technology-ot-cybersecurity-senior-manager-f303dc072b3a?src=github-jobs) | Accenture | London; Manchester; Newcastle; Cheltenham; Leeds |  |  | Dec 21 |
 | [Senior Vulnerability Manager](https://cyberjobs.cc/jobs/senior-vulnerability-manager-66f0a9c583ae?src=github-jobs) | Black Duck | BELUK - Belfast, UK |  |  | Dec 21 |
 | [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-7a75b408feaf?src=github-jobs) | Danaher | Woking, United Kingdom |  |  | Dec 21 |
-| [Technical Governance Risk & Compliance Specialist](https://cyberjobs.cc/jobs/technical-governance-risk-compliance-specialist-c4db9527e0d4?src=github-jobs) | Ebury | London |  |  | Dec 21 |
-| [Senior Software Engineer - API & IAM](https://cyberjobs.cc/jobs/senior-software-engineer-api-iam-526461e02a3a?src=github-jobs) | ENSEK | Remote (United Kingdom) |  |  | Dec 21 |
 
 The newest 40 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/?src=github-jobs).
 
-### Europe (1,210)
+### Europe (1,228)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |

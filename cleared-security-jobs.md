@@ -1,8 +1,8 @@
 # Cleared cybersecurity jobs
 
-1,336 jobs whose posting names a security clearance, with the level and whether you have to hold it already. Updated December 26, 2026. [All lists](README.md).
+1,369 jobs whose posting names a security clearance, with the level and whether you have to hold it already. Updated December 26, 2026. [All lists](README.md).
 
-## United States (1,158)
+## United States (1,189)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -21,7 +21,9 @@
 | [Information System Security Officer (ISSO)](https://cyberjobs.cc/jobs/information-system-security-officer-isso-40f5550436f3?src=github-jobs) | Amentum | Washington, DC, US | $185,000–$205,000/yr | TS/SCI, held already | Dec 23 |
 | [Security Specialist(CIRC/SOC)](https://cyberjobs.cc/jobs/security-specialist-circ-soc-d9a02017f171?src=github-jobs) | American Electric Power | Columbus, OH | $74,551.00–$93,188.50/yr | Secret, can be obtained | Dec 23 |
 | [Cybersecurity Analyst](https://cyberjobs.cc/jobs/cybersecurity-analyst-047830076d85?src=github-jobs) | Booz Allen Hamilton | McLean, VA | $99,000–$225,000/yr | TS/SCI with polygraph | Dec 23 |
+| [Security Engineer, Senior](https://cyberjobs.cc/jobs/security-engineer-senior-bbe1fc60dee0?src=github-jobs) | Booz Allen Hamilton | Fort Meade, MD | $99,000–$225,000/yr | Secret, held already | Dec 23 |
 | [Splunk Cybersecurity Engineer](https://cyberjobs.cc/jobs/splunk-cybersecurity-engineer-f8faa62d23b3?src=github-jobs) | Booz Allen Hamilton | Washington, DC; Reston +2 more | $86,800–$198,000/yr | TS/SCI with polygraph, held already | Dec 23 |
+| [Splunk SIEM Data Onboarding Engineer](https://cyberjobs.cc/jobs/splunk-siem-data-onboarding-engineer-0419e5af3edd?src=github-jobs) | Booz Allen Hamilton | Reston, VA; College Park +3 more | $99,000–$225,000/yr | TS/SCI with polygraph, held already | Dec 23 |
 | [Cyber Data Analysis Engineer III](https://cyberjobs.cc/jobs/cyber-data-analysis-engineer-iii-029567c42817?src=github-jobs) | CACI | St. Louis, MO, US | $82,100–$172,400/yr | TS/SCI with polygraph, held already | Dec 23 |
 | [Cyber Data Analysis Engineer III](https://cyberjobs.cc/jobs/cyber-data-analysis-engineer-iii-7111a5e1ef4c?src=github-jobs) | CACI | St. Louis, MO, US | $75,200–$158,100/yr | TS/SCI, held already | Dec 23 |
 | [Endpoint Security Engineer III (Tenable/Nessus)](https://cyberjobs.cc/jobs/endpoint-security-engineer-iii-tenable-nessus-c39a00410ab7?src=github-jobs) | CACI | Springfield, VA, US | $86,600–$181,800/yr | TS/SCI with polygraph, held already | Dec 23 |
@@ -53,9 +55,11 @@
 | [US Public Sector Compliance, Security GRC](https://cyberjobs.cc/jobs/us-public-sector-compliance-security-grc-29e094784468?src=github-jobs) | Anthropic | San Francisco, CA \| New York City, NY | $255,000–$270,000/yr | Clearance, can be obtained | Dec 22 |
 | [Senior Red Team Operator, Network (Federal)](https://cyberjobs.cc/jobs/senior-red-team-operator-network-federal-02948a62bf2d?src=github-jobs) | Armadin | District of Columbia |  | TS/SCI | Dec 22 |
 | [Information Systems Security Engineer (ISSE-2)](https://cyberjobs.cc/jobs/information-systems-security-engineer-isse-2-05ed240a6435?src=github-jobs) | Bellese | Remote (United States) | $114,000–$142,600/yr | Public Trust, can be obtained; No visa sponsorship | Dec 22 |
+| [Cloud Security Architect](https://cyberjobs.cc/jobs/cloud-security-architect-daea9c5f034b?src=github-jobs) | Booz Allen Hamilton | Lexington, MA | $99,000–$225,000/yr | Secret, held already | Dec 22 |
 | [Cybersecurity DevSecOps Engineer](https://cyberjobs.cc/jobs/cybersecurity-devsecops-engineer-74983cf84a64?src=github-jobs) | Booz Allen Hamilton | McLean, VA | $62,000–$141,000/yr | Secret, can be obtained | Dec 22 |
 | [Information System Security Officer](https://cyberjobs.cc/jobs/information-system-security-officer-b2842d351792?src=github-jobs) | Booz Allen Hamilton | Warner Robins, GA | $61,900–$141,000/yr | TS/SCI, held already | Dec 22 |
 | [Information Systems Security Engineer](https://cyberjobs.cc/jobs/information-systems-security-engineer-b643b8c915db?src=github-jobs) | Booz Allen Hamilton | Warner Robins, GA | $99,000–$225,000/yr | Top Secret, held already | Dec 22 |
+| [SATCOM Cyber Systems Security Engineer, Mid](https://cyberjobs.cc/jobs/satcom-cyber-systems-security-engineer-mid-bb1d6fe50a12?src=github-jobs) | Booz Allen Hamilton | Fort Meade, MD; Annapolis Junction, MD | $69,400–$158,000/yr | Secret, held already | Dec 22 |
 | [Cyber Security Engineer - NSS Tools](https://cyberjobs.cc/jobs/cyber-security-engineer-nss-tools-3f82a6179272?src=github-jobs) | CACI | St. Louis, MO, US | $90,300–$189,600/yr | TS/SCI with polygraph, held already | Dec 22 |
 | [Endpoint Security Engineer III (Tenable/Nessus)](https://cyberjobs.cc/jobs/endpoint-security-engineer-iii-tenable-nessus-3dabf72db245?src=github-jobs) | CACI | St. Louis, MO, US | $75,200–$158,100/yr | TS/SCI with polygraph, held already | Dec 22 |
 | [Junior Cyber Security Engineer](https://cyberjobs.cc/jobs/junior-cyber-security-engineer-d012a4d12fa5?src=github-jobs) | CACI | Colorado Springs, CO, US | $53,100–$106,300/yr | Secret, held already | Dec 22 |
@@ -80,6 +84,7 @@
 | [Cybersecurity - Information Systems Security Manager (ISSM) / Security Operations Center…](https://cyberjobs.cc/jobs/cybersecurity-information-systems-security-manager-issm-security-operations-0eaf3f3d7b5e?src=github-jobs) | Boeing | USA - Berkeley, MO | $130,900–$177,100/yr | Top Secret; No visa sponsorship | Dec 21 |
 | [Cybersecurity - Information Systems Security Officer (ISSO) / Security Operations Center…](https://cyberjobs.cc/jobs/cybersecurity-information-systems-security-officer-isso-security-operations-6aec79fb5a5c?src=github-jobs) | Boeing | USA - Berkeley, MO | $86,700–$117,300/yr | Top Secret; No visa sponsorship | Dec 21 |
 | [Experienced Product Security Event Detection Engineer](https://cyberjobs.cc/jobs/experienced-product-security-event-detection-engineer-f58fdb03f446?src=github-jobs) | Boeing | USA - Seattle, WA; USA - Everett, WA | $137,700–$186,300/yr | Clearance, held already; No visa sponsorship | Dec 21 |
+| [Information Security Risk Specialist](https://cyberjobs.cc/jobs/information-security-risk-specialist-3d007efc6630?src=github-jobs) | Booz Allen Hamilton | St Inigoes, MD | $99,000–$225,000/yr | Top Secret, held already | Dec 21 |
 | [Information Security Risk Specialist](https://cyberjobs.cc/jobs/information-security-risk-specialist-7da30637d109?src=github-jobs) | Booz Allen Hamilton | Tinker AFB, OK | $99,000–$225,000/yr | Top Secret, held already | Dec 21 |
 | [Security Operations Analyst](https://cyberjobs.cc/jobs/security-operations-analyst-d508bd352602?src=github-jobs) | Booz Allen Hamilton | Hampton, VA | $99,000–$225,000/yr | Secret, held already | Dec 21 |
 | [Cloud Cyber Engineer (Linux)](https://cyberjobs.cc/jobs/cloud-cyber-engineer-linux-8495fcf62dc7?src=github-jobs) | CACI | Sterling, VA +3 more | $75,200–$158,100/yr | TS/SCI with polygraph, held already | Dec 21 |
@@ -157,6 +162,7 @@
 | [Cybersecurity – Information System Security Officer (ISSO)](https://cyberjobs.cc/jobs/cybersecurity-information-system-security-officer-isso-2351c5f88892?src=github-jobs) | Boeing | USA - Heath, OH | $105,400–$142,600/yr | Top Secret; No visa sponsorship | Dec 18 |
 | [Information System Security Officer (ISSO)](https://cyberjobs.cc/jobs/information-system-security-officer-isso-13d9e5a9b203?src=github-jobs) | Boeing | USA - Berkeley, MO | $105,400–$142,600/yr | Top Secret; No visa sponsorship | Dec 18 |
 | [Cyber Warfare Engineer](https://cyberjobs.cc/jobs/cyber-warfare-engineer-1abc0d3fef79?src=github-jobs) | Booz Allen Hamilton | El Segundo, CA; Pensacola +5 more | $86,800–$198,000/yr | TS/SCI, held already | Dec 18 |
+| [Forescout Network Security Engineer](https://cyberjobs.cc/jobs/forescout-network-security-engineer-cefd4af73c8c?src=github-jobs) | Booz Allen Hamilton | San Diego, CA | $99,000–$225,000/yr | Secret, held already | Dec 18 |
 | [Cyber Engineering Intern - Summer 2027](https://cyberjobs.cc/jobs/cyber-engineering-intern-summer-2027-2afc5b9be15d?src=github-jobs) | CACI | Aberdeen Proving Ground, MD, US | $43,900–$87,900/yr | Clearance, held already | Dec 18 |
 | [Cyber Security Engineer](https://cyberjobs.cc/jobs/cyber-security-engineer-ffebde545a08?src=github-jobs) | CACI | High Point, NC, US | $50,500–$101,000/yr | Secret, held already | Dec 18 |
 | [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-93d7d09a05b8?src=github-jobs) | CACI | Washington, DC, US | $86,600–$181,800/yr | Clearance, held already | Dec 18 |
@@ -219,6 +225,8 @@
 | [Information Systems Security Engineer (ISSE)](https://cyberjobs.cc/jobs/information-systems-security-engineer-isse-69f42f50d86f?src=github-jobs) | AnaVation | San Antonio, TX |  | TS/SCI with polygraph | Dec 16 |
 | [Artificial Intelligence Cyber Lead - Tampa, FL](https://cyberjobs.cc/jobs/artificial-intelligence-cyber-lead-tampa-fl-f5e37b4c7807?src=github-jobs) | Barbaricum | Tampa, FL |  | TS/SCI, held already | Dec 16 |
 | [Space Systems Security Engineer](https://cyberjobs.cc/jobs/space-systems-security-engineer-ff19055373c7?src=github-jobs) | Blue Origin | Space Coast, FL; Greater Seattle Area | $107,136.00–$149,990.40/yr | Secret, can be obtained | Dec 16 |
+| [Application Security Engineer](https://cyberjobs.cc/jobs/application-security-engineer-08be343d05a8?src=github-jobs) | Booz Allen Hamilton | Fort Meade, MD; Pensacola +6 more | $99,000–$225,000/yr | Secret, held already | Dec 16 |
+| [Information System Security Assessor](https://cyberjobs.cc/jobs/information-system-security-assessor-69bd21ae6a3a?src=github-jobs) | Booz Allen Hamilton | Herndon, VA | $99,000–$225,000/yr | TS/SCI with polygraph | Dec 16 |
 | [Senior SAP Security Administrator](https://cyberjobs.cc/jobs/senior-sap-security-administrator-3046a5c4d04c?src=github-jobs) | C5MI Insight | Remote - United States | $110,000–$140,000/yr | Clearance, can be obtained | Dec 16 |
 | [Cyber Data Analysis Engineer (Elasticsearch)](https://cyberjobs.cc/jobs/cyber-data-analysis-engineer-elasticsearch-f837d13d0d6e?src=github-jobs) | CACI | Springfield, VA, US | $82,100–$172,400/yr | TS/SCI with polygraph, held already | Dec 16 |
 | [Cyber Engineer](https://cyberjobs.cc/jobs/cyber-engineer-8d4462cc47f2?src=github-jobs) | CACI | 577 FAIRFAX VA; Melbourne, FL +3 more | $82,100–$172,400/yr | TS/SCI with polygraph, held already | Dec 16 |
@@ -256,6 +264,9 @@
 | [Sys-Admin/Cyber Engineering (Test Program Req & Planning) (Associate, Mid-Level or Senior)](https://cyberjobs.cc/jobs/sys-admin-cyber-engineering-test-program-req-planning-associate-mid-level-or-a8a11cdc158b?src=github-jobs) | Boeing | USA - Long Beach, CA | $90,950–$123,050/yr | Secret, can be obtained; No visa sponsorship | Dec 15 |
 | [Cyber Threat Analyst, Senior](https://cyberjobs.cc/jobs/cyber-threat-analyst-senior-8718f1e8b80e?src=github-jobs) | Booz Allen Hamilton | Huntsville, AL | $86,800–$198,000/yr | TS/SCI, held already | Dec 15 |
 | [Cyber Threat Intelligence Analyst](https://cyberjobs.cc/jobs/cyber-threat-intelligence-analyst-1de3f37f3712?src=github-jobs) | Booz Allen Hamilton | McLean, VA | $62,000–$141,000/yr | Public Trust, can be obtained | Dec 15 |
+| [Information System Security Officer, Senior](https://cyberjobs.cc/jobs/information-system-security-officer-senior-321426f74bd0?src=github-jobs) | Booz Allen Hamilton | Huntsville, AL | $99,000–$225,000/yr | TS/SCI, held already | Dec 15 |
+| [Security Operations Analyst](https://cyberjobs.cc/jobs/security-operations-analyst-8bcbe615efe7?src=github-jobs) | Booz Allen Hamilton | Huntsville, AL | $61,900–$141,000/yr | TS/SCI with polygraph, held already | Dec 15 |
+| [Zero Trust Comply to Connect Engineer](https://cyberjobs.cc/jobs/zero-trust-comply-to-connect-engineer-0b2262a7c7ef?src=github-jobs) | Booz Allen Hamilton | Arlington, VA | $99,000–$225,000/yr | Secret, held already | Dec 15 |
 | [Cyber Data Analysis Lead](https://cyberjobs.cc/jobs/cyber-data-analysis-lead-8aed013afe0d?src=github-jobs) | CACI | St. Louis, MO, US | $90,300–$189,600/yr | TS/SCI, held already | Dec 15 |
 | [Director, Information Security](https://cyberjobs.cc/jobs/director-information-security-6de63d9a3b53?src=github-jobs) | Cisco | Washington, District of Columbia +7 more | $218,200–$276,500/yr | Clearance, can be obtained | Dec 15 |
 | [Cybersecurity Exercise Planner](https://cyberjobs.cc/jobs/cybersecurity-exercise-planner-8010b391ca25?src=github-jobs) | GDIT | USA FL MacDill AFB | $110,500–$149,500/yr | TS/SCI, held already | Dec 15 |
@@ -292,24 +303,13 @@
 | [Senior Cyber Watch Officer](https://cyberjobs.cc/jobs/senior-cyber-watch-officer-bdb090475dd2?src=github-jobs) | AnaVation | Reston, VA | $88660.84–$196000.10/yr | TS/SCI with polygraph | Dec 14 |
 | [Information Security System Officer (ISSO)](https://cyberjobs.cc/jobs/information-security-system-officer-isso-cc0d3d4449ab?src=github-jobs) | Applied Intuition | Irvine, CA | $125,000–$180,000/yr | TS/SCI, held already | Dec 14 |
 | [Product Security Engineer](https://cyberjobs.cc/jobs/product-security-engineer-5817b403a9f3?src=github-jobs) | Boeing | USA - Berkeley, MO | $102,000–$138,000/yr | Top Secret, can be obtained; No visa sponsorship | Dec 14 |
+| [Cloud Information Systems Security Engineer](https://cyberjobs.cc/jobs/cloud-information-systems-security-engineer-e531b2c37cf4?src=github-jobs) | Booz Allen Hamilton | McLean, VA; Fort Belvoir, VA | $62,000–$141,000/yr | Top Secret, held already | Dec 14 |
 | [Cybersecurity Engineer, Mid](https://cyberjobs.cc/jobs/cybersecurity-engineer-mid-f5c1a568ea3c?src=github-jobs) | Booz Allen Hamilton | Fort Meade, MD | $69,400–$158,000/yr | Secret, can be obtained | Dec 14 |
 | [Cybersecurity Policy Analyst](https://cyberjobs.cc/jobs/cybersecurity-policy-analyst-59f5307905d8?src=github-jobs) | Booz Allen Hamilton | Arlington, VA | $62,000–$141,000/yr | TS/SCI, held already | Dec 14 |
-| [Cybersecurity Policy Analyst and Coordinator](https://cyberjobs.cc/jobs/cybersecurity-policy-analyst-and-coordinator-0ccecb8062d1?src=github-jobs) | Booz Allen Hamilton | Arlington, VA | $55,200–$126,000/yr | Top Secret, held already | Dec 14 |
-| [Cybersecurity Risk Management Team Lead](https://cyberjobs.cc/jobs/cybersecurity-risk-management-team-lead-d71b8f85d12f?src=github-jobs) | Booz Allen Hamilton | Alexandria, VA | $86,800–$198,000/yr | TS/SCI, held already | Dec 14 |
-| [Offensive Cybersecurity Engineer](https://cyberjobs.cc/jobs/offensive-cybersecurity-engineer-2564d2adf260?src=github-jobs) | Booz Allen Hamilton | Tampa, FL | $86,800–$198,000/yr | TS/SCI, held already | Dec 14 |
-| [Senior Cybersecurity Engineer](https://cyberjobs.cc/jobs/senior-cybersecurity-engineer-f709f94867b3?src=github-jobs) | Dark Wolf Solutions | Arlington, VA | $150,000–$185,000/yr | Secret, held already | Dec 14 |
-| [Cloud Security Engineer](https://cyberjobs.cc/jobs/cloud-security-engineer-d696aefc9107?src=github-jobs) | Ignite IT | Suitland, Maryland, United States |  | Clearance | Dec 14 |
-| [CDS and Network Security Engineer](https://cyberjobs.cc/jobs/cds-and-network-security-engineer-e895b971e97a?src=github-jobs) | Intel | US, California +3 more | $105,300–$175,210/yr | TS/SCI, held already | Dec 14 |
-| [Cyber Defense Analyst – 12 Hour Weekend Shifts](https://cyberjobs.cc/jobs/cyber-defense-analyst-12-hour-weekend-shifts-c37f70dba781?src=github-jobs) | Leidos | Suitland, MD | $89,700–$162,150/yr | TS/SCI, held already | Dec 14 |
-| [SME Information System Security Engineer](https://cyberjobs.cc/jobs/sme-information-system-security-engineer-f2a100980c13?src=github-jobs) | M9 Solutions | Washington, DC - TS/SCI clearance required | $195,000–$210,000/yr | TS/SCI, held already | Dec 14 |
-| [Information Security Systems Manager](https://cyberjobs.cc/jobs/information-security-systems-manager-751ddd945a18?src=github-jobs) | Method Security | Washington DC Office |  | TS/SCI, can be obtained | Dec 14 |
-| [Cyber Software Engineer (J)](https://cyberjobs.cc/jobs/cyber-software-engineer-j-735e9645d092?src=github-jobs) | Northrop Grumman | United States-Maryland-Annapolis Junction | $101,000–$151,400/yr | TS/SCI with polygraph, held already | Dec 14 |
-| [Lead Cyber Systems Engineer - Mission Threads](https://cyberjobs.cc/jobs/lead-cyber-systems-engineer-mission-threads-2e7cff724bf1?src=github-jobs) | Northrop Grumman | United States-Alabama-Huntsville | $208,000–$312,000/yr | TS/SCI, held already | Dec 14 |
-| [Principal Cyber Software Engineer (J)](https://cyberjobs.cc/jobs/principal-cyber-software-engineer-j-f4e3414cff66?src=github-jobs) | Northrop Grumman | United States-Maryland-Annapolis Junction | $125,300–$187,900/yr | TS/SCI with polygraph, held already | Dec 14 |
 
 The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/cleared-cybersecurity-jobs?src=github-jobs).
 
-## Canada (7)
+## Canada (8)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -318,6 +318,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Staff Incident Response Engineer](https://cyberjobs.cc/jobs/staff-incident-response-engineer-fa661a1e9916?src=github-jobs) | Genesys | Toronto (Flexible); Ontario, Canada; British Columbia, Cana… | CAD 109,200–143,300/yr | Clearance, can be obtained | Nov 18 |
 | [Cyber Security Engineer](https://cyberjobs.cc/jobs/cyber-security-engineer-5fbbc3472f54?src=github-jobs) | DXC Technology | CAN - ON - OTTAWA | CAD 92,100–142,100/yr | Clearance, can be obtained | Nov 11 |
 | [Cyber Security Specialist](https://cyberjobs.cc/jobs/cyber-security-specialist-21bd1d82716f?src=github-jobs) | Thales | Fredericton - Knowledge Park | CAD 110,000–140,000/yr | Clearance, can be obtained | Nov 11 |
+| [Senior Manager – Cyber Exposure, Testing & Intelligence](https://cyberjobs.cc/jobs/senior-manager-cyber-exposure-testing-intelligence-093c97a38b54?src=github-jobs) | Accenture | Montreal, 5 Place Ville Marie +6 more | CAD 131,700–278,100/yr | Clearance, can be obtained | Oct 9 |
 | [Senior Engineer - Penetration Testing](https://cyberjobs.cc/jobs/senior-engineer-penetration-testing-2ca4fe882ef2?src=github-jobs) | Finite State | Remote (United States or Canada) |  | Clearance; No visa sponsorship | Oct 9 |
 | [IT & Security Operations Lead](https://cyberjobs.cc/jobs/it-security-operations-lead-72dad989f3d9?src=github-jobs) | Software Secured | Ottawa, Ontario, Canada |  | Clearance, can be obtained | Sep 2 |
 
@@ -417,7 +418,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [AWS Cloud Engineer - Security & Intelligence](https://cyberjobs.cc/jobs/aws-cloud-engineer-security-intelligence-d51cffe54ff4?src=github-jobs) | hackajob | London, United Kingdom |  | Clearance, held already | May 7 |
 | [Register your Interest in Cyber Security Opportunities](https://cyberjobs.cc/jobs/register-your-interest-in-cyber-security-opportunities-ae4a0e9d0165?src=github-jobs) | hackajob | London, United Kingdom |  | Clearance, held already | Jan 30 |
 
-## Europe (91)
+## Europe (92)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -446,6 +447,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Cyber Operation Leader (COL) (F/H)](https://cyberjobs.cc/jobs/cyber-operation-leader-col-f-h-4701c90832fd?src=github-jobs) | Thales | Elancourt |  | Clearance | Dec 17 |
 | [Security Operations Engineer (SecOps)](https://cyberjobs.cc/jobs/security-operations-engineer-secops-c339c4a9e1b1?src=github-jobs) | Alta Ares | Paris |  | Clearance, can be obtained | Dec 16 |
 | [Ingénieur Système Cybersécurité F/H](https://cyberjobs.cc/jobs/ingenieur-systeme-cybersecurite-f-h-9b49ed018757?src=github-jobs) | Thales | Limours |  | Clearance | Dec 16 |
+| [Information System Security Manager](https://cyberjobs.cc/jobs/information-system-security-manager-27a05cea13e8?src=github-jobs) | Booz Allen Hamilton | Rome, NY | $99,000–$225,000/yr | Top Secret, held already | Dec 15 |
 | [Cyber Security Integration Engineer](https://cyberjobs.cc/jobs/cyber-security-integration-engineer-baffcfef0d7b?src=github-jobs) | Spektrum | The Hague, Netherlands |  | Secret | Dec 15 |
 | [Cybersecurity Engineer](https://cyberjobs.cc/jobs/cybersecurity-engineer-a49e5cad880b?src=github-jobs) | Spektrum | Mons, Belgium |  | Secret | Dec 15 |
 | [Cybersecurity Engineer (Infrastructure Security)](https://cyberjobs.cc/jobs/cybersecurity-engineer-infrastructure-security-a0e370415b74?src=github-jobs) | Spektrum | Mons, Belgium |  | Secret | Dec 15 |

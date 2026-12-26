@@ -1,15 +1,17 @@
 # Cloud Security jobs
 
-249 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Updated December 26, 2026. [All lists](README.md).
+256 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Updated December 26, 2026. [All lists](README.md).
 
-## United States (177)
+## United States (182)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [Cybersecurity Cloud Ops Threat and Incident Response Lead](https://cyberjobs.cc/jobs/cybersecurity-cloud-ops-threat-and-incident-response-lead-f9bea94dbfc5?src=github-jobs) | Booz Allen Hamilton | McLean, VA | $86,800–$198,000/yr | Secret, held already | Dec 24 |
 | [Cloud Security Engineer](https://cyberjobs.cc/jobs/cloud-security-engineer-cbda7ee0cc29?src=github-jobs) | The Pokémon Company International | Bellevue, Washington, United States | $130,000/yr |  | Dec 24 |
 | [Lead, Information Security - Endpoint, Mobile, and Cloud Security](https://cyberjobs.cc/jobs/lead-information-security-endpoint-mobile-and-cloud-security-bd23dfe67c4f?src=github-jobs) | Prudential Financial | Newark, NJ, USA | $114,500–$188,900/yr |  | Dec 23 |
+| [Software Engineer, Cloud Security](https://cyberjobs.cc/jobs/software-engineer-cloud-security-b15a67d04895?src=github-jobs) | T-Mobile | Frisco, Texas; Atlanta, Georgia | $92,500–$166,800/yr |  | Dec 23 |
 | [Senior Cloud Security Engineer](https://cyberjobs.cc/jobs/senior-cloud-security-engineer-0f070a9ea69e?src=github-jobs) | Temporal | Remote (United States (Remote)) | $144,000–$229,500/yr |  | Dec 23 |
+| [Cloud Security Architect](https://cyberjobs.cc/jobs/cloud-security-architect-daea9c5f034b?src=github-jobs) | Booz Allen Hamilton | Lexington, MA | $99,000–$225,000/yr | Secret, held already | Dec 22 |
 | [Staff Cloud Security Engineer #5070](https://cyberjobs.cc/jobs/staff-cloud-security-engineer-5070-1edaedd1a8fc?src=github-jobs) | GRAIL | Sunnyvale, CA | $169,000–$224,000/yr |  | Dec 22 |
 | [Cybersecurity Cloud Subject Matter Expert (SME) (CyberTech)](https://cyberjobs.cc/jobs/cybersecurity-cloud-subject-matter-expert-sme-cybertech-f9a042b2d0b7?src=github-jobs) | Horizon Industries Limited | Columbus, OH +2 more | $155,000–$165,000/yr | Top Secret | Dec 22 |
 | [Principal Cloud Security Engineer](https://cyberjobs.cc/jobs/principal-cloud-security-engineer-20c204001be7?src=github-jobs) | Unum | Chattanooga, Tennessee +7 more | $109,100–$224,000/yr |  | Dec 22 |
@@ -32,8 +34,11 @@
 | [Senior Cloud & Infrastructure Security Engineer](https://cyberjobs.cc/jobs/senior-cloud-infrastructure-security-engineer-3ddb0e1744c1?src=github-jobs) | Harvard University | Cambridge, MA, United States |  | No visa sponsorship | Dec 16 |
 | [Cloud Technologies, Department of Cybersecurity - Adjunct Faculty](https://cyberjobs.cc/jobs/cloud-technologies-department-of-cybersecurity-adjunct-faculty-f68752fb5df0?src=github-jobs) | University of Maryland Global Campus | (North America) San Diego - San Diego, CA | $806 | No visa sponsorship | Dec 16 |
 | [Senior Infra, Cloud & Cybersecurity Architect](https://cyberjobs.cc/jobs/senior-infra-cloud-cybersecurity-architect-20f29e5b030e?src=github-jobs) | GE Vernova | Remote, United States | $141,600–$212,400/yr |  | Dec 15 |
+| [Cloud Information Systems Security Engineer](https://cyberjobs.cc/jobs/cloud-information-systems-security-engineer-e531b2c37cf4?src=github-jobs) | Booz Allen Hamilton | McLean, VA; Fort Belvoir, VA | $62,000–$141,000/yr | Top Secret, held already | Dec 14 |
 | [Cloud Security Engineer](https://cyberjobs.cc/jobs/cloud-security-engineer-d696aefc9107?src=github-jobs) | Ignite IT | Suitland, Maryland, United States |  | Clearance | Dec 14 |
 | [Cybersecurity Cloud Engineer II](https://cyberjobs.cc/jobs/cybersecurity-cloud-engineer-ii-2dc4cea56b03?src=github-jobs) | Travelers | CT - Hartford; GA - Atlanta; MN - St. Paul | $129,600–$213,800/yr |  | Dec 14 |
+| [Cybersecurity Senior Engineer- AWS WAF](https://cyberjobs.cc/jobs/cybersecurity-senior-engineer-aws-waf-f2aa49cc4f57?src=github-jobs) | Truist | Atlanta, GA; Charlotte, NC |  |  | Dec 14 |
+| [Senior Associate Security Engineer - Financial Crimes Data and Cloud Engineering](https://cyberjobs.cc/jobs/senior-associate-security-engineer-financial-crimes-data-and-cloud-engineering-3cecfed754a6?src=github-jobs) | Truist | Raleigh, NC |  |  | Dec 14 |
 | [Security Engineer, Infrastructure](https://cyberjobs.cc/jobs/security-engineer-infrastructure-7a271a96e233?src=github-jobs) | Coinbase | Remote - USA | $152,405–$179,300/yr |  | Dec 11 |
 | [Staff Cloud Security Engineer](https://cyberjobs.cc/jobs/staff-cloud-security-engineer-affb997e9569?src=github-jobs) | Slash Financial | San Francisco Office | $250,000–$350,000/yr |  | Dec 11 |
 | [Principal Cloud Security Engineer](https://cyberjobs.cc/jobs/principal-cloud-security-engineer-8cceec76f360?src=github-jobs) | Ally | Charlotte, NC; Detroit, MI | $110,000–$180,000/yr |  | Dec 10 |
@@ -230,7 +235,7 @@
 | [Principal Security Engineer](https://cyberjobs.cc/jobs/principal-security-engineer-be3a32bcfc60?src=github-jobs) | Auros | Remote - UK or Europe |  |  | Feb 10 |
 | [DevOps & Security Engineer](https://cyberjobs.cc/jobs/devops-security-engineer-21d818e608b7?src=github-jobs) | Reflow | Remote (Europe) |  |  | Jan 27 |
 
-## Europe (49)
+## Europe (51)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -243,6 +248,7 @@
 | [Cloud & Cybersecurity Platform Engineer](https://cyberjobs.cc/jobs/cloud-cybersecurity-platform-engineer-6f8a8035ac9c?src=github-jobs) | Accenture | Athens; Thessaloniki |  |  | Dec 17 |
 | [Senior Security Engineer, Cloud & Infrastructure](https://cyberjobs.cc/jobs/senior-security-engineer-cloud-infrastructure-ec1f01ed34f9?src=github-jobs) | capital.com | Warsaw, Mazowieckie +3 more |  |  | Dec 17 |
 | [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-cc8d77933074?src=github-jobs) | Akur8 | Paris |  |  | Dec 16 |
+| [Senior Security Engineer (f/x/d)](https://cyberjobs.cc/jobs/senior-security-engineer-f-x-d-db5fe3090416?src=github-jobs) | Enpal | Berlin |  |  | Dec 16 |
 | [Senior Cloud Network & Security Engineer , Vice President](https://cyberjobs.cc/jobs/senior-cloud-network-security-engineer-vice-president-be7514cc3ff0?src=github-jobs) | State Street | London, England; Krakow +3 more |  |  | Dec 16 |
 | [Hosting & Cloud Infrastructure Security Engineer](https://cyberjobs.cc/jobs/hosting-cloud-infrastructure-security-engineer-8620395f1dcc?src=github-jobs) | D-ploy | Remote (Ghent, Flanders, Belgium) |  |  | Dec 15 |
 | [Architecte Cloud GCP / DevSecOps Senior (F/H/X) \| L3 \| Massy](https://cyberjobs.cc/jobs/architecte-cloud-gcp-devsecops-senior-f-h-x-l3-massy-db4717c2950e?src=github-jobs) | Metaline | Massy, France |  |  | Dec 15 |
@@ -251,6 +257,7 @@
 | [Senior Cloud Security Engineer (m/f/d)](https://cyberjobs.cc/jobs/senior-cloud-security-engineer-m-f-d-bdbca23e72b2?src=github-jobs) | epilot | Remote (Köln, Nordrhein-Westfalen, Germany) | EUR 90,000–120,000/yr |  | Dec 10 |
 | [Senior Cybersecurity Specialist (Microsoft Azure)](https://cyberjobs.cc/jobs/senior-cybersecurity-specialist-microsoft-azure-d7fe1a6faf34?src=github-jobs) | Qualco Group | Athens, Attica, Greece |  |  | Dec 10 |
 | [Senior Platform Security Engineer (d/f/m)](https://cyberjobs.cc/jobs/senior-platform-security-engineer-d-f-m-5dcec67c0563?src=github-jobs) | Taxfix | Berlin |  |  | Dec 9 |
+| [Senior Cloud Security Engineer](https://cyberjobs.cc/jobs/senior-cloud-security-engineer-00056a3f241c?src=github-jobs) | Tricentis | CZ - Prague; CZ - Brno |  |  | Dec 9 |
 | [Cloud DevSecOps Engineer – Kubernetes & Automation (m/w/d)](https://cyberjobs.cc/jobs/cloud-devsecops-engineer-kubernetes-automation-m-w-d-aac4c90b4fd9?src=github-jobs) | virtual7 | Remote (Bonn, Nordrhein-Westfalen, Germany) |  |  | Nov 26 |
 | [Cloud DevSecOps Engineer – Kubernetes & Golang (m/w/d)](https://cyberjobs.cc/jobs/cloud-devsecops-engineer-kubernetes-golang-m-w-d-d6c651538cc0?src=github-jobs) | virtual7 | Remote (Bonn, Nordrhein-Westfalen, Germany) |  |  | Nov 26 |
 | [Cybersecurity Engineer](https://cyberjobs.cc/jobs/cybersecurity-engineer-67b30bce0bad?src=github-jobs) | FeverUp | Remote Spain |  |  | Nov 25 |

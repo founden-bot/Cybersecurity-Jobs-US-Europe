@@ -1,12 +1,16 @@
 # Threat Intelligence & Security Research jobs
 
-139 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Updated December 26, 2026. [All lists](README.md).
+144 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Updated December 26, 2026. [All lists](README.md).
 
-## United States (98)
+## United States (103)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Cyber Security Systems Integrator - Expert - TS/SCI FSP](https://cyberjobs.cc/jobs/cyber-security-systems-integrator-expert-ts-sci-fsp-f6e796d4b941?src=github-jobs) | Leading Path Consulting | Herndon, Virginia, United States |  | TS/SCI | Dec 24 |
+| [Senior Cyber Threat Analyst-Incident Response Forensics](https://cyberjobs.cc/jobs/senior-cyber-threat-analyst-incident-response-forensics-c7428d82dc84?src=github-jobs) | TJX | Marlborough, MA 01752 | $104,500–$135,900/yr |  | Dec 24 |
+| [Senior Cybersecurity Threat Analyst - Insider Threat Operations](https://cyberjobs.cc/jobs/senior-cybersecurity-threat-analyst-insider-threat-operations-684ad4799602?src=github-jobs) | TJX | Framingham, MA 01701 | $104,500–$135,900/yr |  | Dec 24 |
 | [Insider Threat Investigator and Cyber Forensics Examiner](https://cyberjobs.cc/jobs/insider-threat-investigator-and-cyber-forensics-examiner-15afb8831693?src=github-jobs) | GE Aerospace | Evendale; Lynn; Livonia; Atlanta (GEE2) GA US 1 |  |  | Dec 23 |
+| [Senior Staff Cybersecurity Threat Analyst - Threat Actor Emulation](https://cyberjobs.cc/jobs/senior-staff-cybersecurity-threat-analyst-threat-actor-emulation-e875d08713f1?src=github-jobs) | TJX | Remote (Framingham, MA 01701) | $128,600–$167,200/yr |  | Dec 23 |
 | [Cyber Reverse Engineer, Expert](https://cyberjobs.cc/jobs/cyber-reverse-engineer-expert-23742f5e7cb8?src=github-jobs) | CACI | Sterling, VA, US | $131,800–$290,000/yr | TS/SCI with polygraph, held already | Dec 21 |
 | [Adversary Cyber Threats Analyst 4.29](https://cyberjobs.cc/jobs/adversary-cyber-threats-analyst-4-29-27173ba4db05?src=github-jobs) | Credence | Shaw Air Force Base, South Carolina, United States |  | Clearance | Dec 21 |
 | [Principal, Cyber Threat Intelligence](https://cyberjobs.cc/jobs/principal-cyber-threat-intelligence-0082c1d34da7?src=github-jobs) | Humana | Remote (Louisville, KY; Charlotte +7 more) | $156,600–$215,400/yr |  | Dec 21 |
@@ -17,6 +21,7 @@
 | [Cyber Security Project Engineer](https://cyberjobs.cc/jobs/cyber-security-project-engineer-fb29945f20c0?src=github-jobs) | Bespoke Technologies | McLean |  |  | Dec 17 |
 | [Sr. Principal Cyber Threat Analyst](https://cyberjobs.cc/jobs/sr-principal-cyber-threat-analyst-2b9aa1edee46?src=github-jobs) | Northrop Grumman | Remote (United States-Maryland-Annapolis Junction; United S… | $117,500–$193,900/yr | TS/SCI with polygraph, held already | Dec 17 |
 | [Security Research Engineer](https://cyberjobs.cc/jobs/security-research-engineer-7a0d922d83db?src=github-jobs) | Proofpoint | Durham, North Carolina; Pittsburgh, PA | $136,200–$214,005/yr |  | Dec 17 |
+| [Principal Cyber Threat Intelligence Specialist](https://cyberjobs.cc/jobs/principal-cyber-threat-intelligence-specialist-ba85cdf988ce?src=github-jobs) | University of Miami | Remote (Miami, FL) |  |  | Dec 17 |
 | [Artificial Intelligence Cyber Lead - Tampa, FL](https://cyberjobs.cc/jobs/artificial-intelligence-cyber-lead-tampa-fl-f5e37b4c7807?src=github-jobs) | Barbaricum | Tampa, FL |  | TS/SCI, held already | Dec 16 |
 | [Cyber Threat Intelligence Analyst II](https://cyberjobs.cc/jobs/cyber-threat-intelligence-analyst-ii-e792543909d9?src=github-jobs) | Global Payments | CINCINNATI, OHIO; ALPHARETTA, GEORGIA |  | No visa sponsorship | Dec 16 |
 | [Principal Security Researcher - AI Supply Chain Security (Prisma AIRS)](https://cyberjobs.cc/jobs/principal-security-researcher-ai-supply-chain-security-prisma-airs-c3397cf862a9?src=github-jobs) | Palo Alto Networks | Seattle, United States of America | $172,100–$278,300/yr | Sponsors visas | Dec 16 |

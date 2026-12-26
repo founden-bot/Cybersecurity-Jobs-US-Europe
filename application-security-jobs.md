@@ -1,13 +1,13 @@
 # Application & Product Security jobs
 
-671 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Updated December 26, 2026. [All lists](README.md).
+680 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Updated December 26, 2026. [All lists](README.md).
 
-## United States (454)
+## United States (463)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [DevSecOps Engineer](https://cyberjobs.cc/jobs/devsecops-engineer-0fe54a5ae7a3?src=github-jobs) | Baker Tilly | Remote (USA IL Chicago 800 W Fulton; USA FL Remote; USA TX… | $59,200–$86,400/yr |  | Dec 24 |
-| [DevSecOps Engineer II](https://cyberjobs.cc/jobs/devsecops-engineer-ii-21f122d36c9a?src=github-jobs) | Baker Tilly | Remote (USA IL Chicago 800 W Fulton; USA TX Houston 500 Dal… | $66,100–$114,000/yr |  | Dec 24 |
+| [DevSecOps Engineer](https://cyberjobs.cc/jobs/devsecops-engineer-0fe54a5ae7a3?src=github-jobs) | Baker Tilly | Remote (Chicago, IL +11 more) | $59,200–$86,400/yr |  | Dec 24 |
+| [DevSecOps Engineer II](https://cyberjobs.cc/jobs/devsecops-engineer-ii-21f122d36c9a?src=github-jobs) | Baker Tilly | Remote (Chicago, IL +11 more) | $66,100–$114,000/yr |  | Dec 24 |
 | [Lead Software Engineer Developer - DevSecOps](https://cyberjobs.cc/jobs/lead-software-engineer-developer-devsecops-c68b3c01c136?src=github-jobs) | Boeing | USA - Richardson, TX | $171,700–$232,300/yr | Top Secret, held already; No visa sponsorship | Dec 24 |
 | [Staff Security Engineer](https://cyberjobs.cc/jobs/staff-security-engineer-593a65c97665?src=github-jobs) | Amplitude | San Francisco | up to $2,000 |  | Dec 23 |
 | [Application Security Engineer](https://cyberjobs.cc/jobs/application-security-engineer-73f8d9c5b2f9?src=github-jobs) | ARQ | London |  |  | Dec 23 |
@@ -38,7 +38,12 @@
 | [Application Security Engineer - Somerville, MA](https://cyberjobs.cc/jobs/application-security-engineer-somerville-ma-c7300a168b11?src=github-jobs) | Motion Recruitment | Somerville, United States |  |  | Dec 21 |
 | [Security Software Engineer, Application Security](https://cyberjobs.cc/jobs/security-software-engineer-application-security-40b8f45d1372?src=github-jobs) | Peloton | New York, New York | $112,300–$151,500/yr |  | Dec 21 |
 | [AI Application Security Testing Specialist](https://cyberjobs.cc/jobs/ai-application-security-testing-specialist-7698f7ccbffd?src=github-jobs) | PNC | Two PNC Plaza (PA374); Strongsville Technology Center (OH53… | $91,000–$185,900/yr | No visa sponsorship | Dec 21 |
+| [Senior Application Security Engineer](https://cyberjobs.cc/jobs/senior-application-security-engineer-8803091f3dc0?src=github-jobs) | Unity | Tel Aviv, Israel |  |  | Dec 21 |
+| [Senior Application Security Engineer](https://cyberjobs.cc/jobs/senior-application-security-engineer-e6dffef828ac?src=github-jobs) | Unity | San Francisco, CA +3 more | $160,300–$240,500/yr |  | Dec 21 |
+| [Senior Product Security Engineer](https://cyberjobs.cc/jobs/senior-product-security-engineer-f2f83a311a23?src=github-jobs) | Unity | San Francisco, CA +3 more |  |  | Dec 21 |
 | [AI Application Security, Specialist](https://cyberjobs.cc/jobs/ai-application-security-specialist-78261e767937?src=github-jobs) | Vanguard | Malvern, PA; Charlotte +2 more |  | No visa sponsorship | Dec 21 |
+| [Application Security Architect (Remote) - WashU IT](https://cyberjobs.cc/jobs/application-security-architect-remote-washu-it-e3206baa71ca?src=github-jobs) | Washington University in St. Louis | Remote (Washington University Medical Campus) |  |  | Dec 21 |
+| [Senior Application Security Specialist](https://cyberjobs.cc/jobs/senior-application-security-specialist-4f76b57d5c67?src=github-jobs) | Wintrust | Chicago, IL | $164,000–$185,400/yr |  | Dec 21 |
 | [Staff Product Security Engineer](https://cyberjobs.cc/jobs/staff-product-security-engineer-65d5cff15f8a?src=github-jobs) | Zoom | Remote (US) | $146,700–$339,300/yr |  | Dec 19 |
 | [MCU Software Security Summer Intern](https://cyberjobs.cc/jobs/mcu-software-security-summer-intern-a62c90e1c02a?src=github-jobs) | Ambiq Micro | Austin, Texas, United States |  |  | Dec 18 |
 | [Application Security Intern](https://cyberjobs.cc/jobs/application-security-intern-e145a79630d4?src=github-jobs) | Braze | New York City | $60/hr |  | Dec 18 |
@@ -65,9 +70,11 @@
 | [Application and Cloud Security Engineer](https://cyberjobs.cc/jobs/application-and-cloud-security-engineer-023de8b09ec4?src=github-jobs) | RE:BUILD | Remote (United States - Remote) | $140,000–$175,000/yr |  | Dec 17 |
 | [Staff Security Engineer, Product Security](https://cyberjobs.cc/jobs/staff-security-engineer-product-security-80a1b5621556?src=github-jobs) | Ripple | New York, NY, United States | $220,000–$275,000/yr |  | Dec 17 |
 | [Staff Security Engineer, Product Security](https://cyberjobs.cc/jobs/staff-security-engineer-product-security-c52af1f7aec1?src=github-jobs) | Ripple | San Francisco, CA, United States | $232,000–$290,000/yr |  | Dec 17 |
+| [Application Security Lead](https://cyberjobs.cc/jobs/application-security-lead-c4abb92c5aee?src=github-jobs) | University of Wisconsin-Madison | Remote (Madison, WI) | $125,000–$140,000/yr |  | Dec 17 |
 | [Product Security Engineer](https://cyberjobs.cc/jobs/product-security-engineer-387bd78ebe4e?src=github-jobs) | Volta | Palo Alto, CA | $241,200–$367,500/yr |  | Dec 17 |
 | [Sr. Application Security Engineer](https://cyberjobs.cc/jobs/sr-application-security-engineer-2486907d2257?src=github-jobs) | Acrisure | 999 Peachtree Street Northeast, Suite 2750 - ATLANTA +3 more |  |  | Dec 16 |
 | [DevSecOps Engineer](https://cyberjobs.cc/jobs/devsecops-engineer-821a911a1349?src=github-jobs) | ALO | Beverly Hills LAND, Beverly Hills, CA (HQ-L) | $140,000–$170,000/yr |  | Dec 16 |
+| [Application Security Engineer](https://cyberjobs.cc/jobs/application-security-engineer-08be343d05a8?src=github-jobs) | Booz Allen Hamilton | Fort Meade, MD; Pensacola +6 more | $99,000–$225,000/yr | Secret, held already | Dec 16 |
 | [DevSecOps Engineer](https://cyberjobs.cc/jobs/devsecops-engineer-6c5e6bb86229?src=github-jobs) | Business Insider | Belfast, Northern Ireland +3 more | $110,000–$140,000/yr |  | Dec 16 |
 | [Sr. Cloud DevSecOps Engineer](https://cyberjobs.cc/jobs/sr-cloud-devsecops-engineer-0ab6732389ef?src=github-jobs) | CACI | Mclean, VA +3 more | $75,200–$158,100/yr | TS/SCI with polygraph, held already | Dec 16 |
 | [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-b39a0b903a1f?src=github-jobs) | Motive | Hybrid - San Francisco, California | $160,000–$200,000/yr |  | Dec 16 |
@@ -89,6 +96,7 @@
 | [Product Security Engineer / Architect – Email Security](https://cyberjobs.cc/jobs/product-security-engineer-architect-email-security-d9ff0591587d?src=github-jobs) | State Street | Boston, Massachusetts; Berwyn +4 more | $120,000–$202,500/yr |  | Dec 15 |
 | [Sr Application Security Engineer](https://cyberjobs.cc/jobs/sr-application-security-engineer-39f9826b678d?src=github-jobs) | Toyota Tsusho Systems US | Plano, Texas, United States |  |  | Dec 15 |
 | [DevSecOps Engineer, Configuration and Release Management SME (Remote Opportunity)](https://cyberjobs.cc/jobs/devsecops-engineer-configuration-and-release-management-sme-remote-opportunity-251eaf02c3e9?src=github-jobs) | VetsEZ | Remote (Atlanta, Georgia +3 more) |  | Public Trust, can be obtained; No visa sponsorship | Dec 15 |
+| [Senior Application and Product Security Engineer](https://cyberjobs.cc/jobs/senior-application-and-product-security-engineer-0adb95409e2f?src=github-jobs) | ZOLL | Chelmsford, MA; Broomfield, CO | $170,000–$200,000/yr |  | Dec 15 |
 | [DevSecOps Cyber Applications Engineer](https://cyberjobs.cc/jobs/devsecops-cyber-applications-engineer-6520b28e60b0?src=github-jobs) | Accenture Federal Services | Boston, MA | $100,200–$203,400/yr | TS/SCI, held already | Dec 14 |
 | [Mission Applications and DevSecOps Lead](https://cyberjobs.cc/jobs/mission-applications-and-devsecops-lead-24472a3a6399?src=github-jobs) | AGE Solutions | Washington, DC | $150,000/yr | TS/SCI, held already | Dec 14 |
 | [DevSecOps Engineer](https://cyberjobs.cc/jobs/devsecops-engineer-5ad26195b950?src=github-jobs) | Alpaca | Remote - Americas |  |  | Dec 14 |
@@ -97,7 +105,7 @@
 | [Member of Technical Staff (Application Security Engineer)](https://cyberjobs.cc/jobs/member-of-technical-staff-application-security-engineer-cb506ec72d69?src=github-jobs) | Perplexity | San Francisco | $220,000–$405,000/yr |  | Dec 13 |
 | [Staff Product Security Engineer](https://cyberjobs.cc/jobs/staff-product-security-engineer-e0e6918fa8cc?src=github-jobs) | Pure Storage | Santa Clara, California | $253,800–$310,000/yr |  | Dec 12 |
 | [Senior Product Security Engineer](https://cyberjobs.cc/jobs/senior-product-security-engineer-b4028f72ed61?src=github-jobs) | Virtuous | Remote, USA |  |  | Dec 12 |
-| [Digital Technology Senior Advisor - Product Security Engineer](https://cyberjobs.cc/jobs/digital-technology-senior-advisor-product-security-engineer-8023e31ed07f?src=github-jobs) | Baker Hughes | US-NV-MINDEN-1631 BENTLY PARKWAY SOUTH; US-NV-OTHER NEVADA;… | $105,160–$195,300/yr | No visa sponsorship | Dec 11 |
+| [Digital Technology Senior Advisor - Product Security Engineer](https://cyberjobs.cc/jobs/digital-technology-senior-advisor-product-security-engineer-8023e31ed07f?src=github-jobs) | Baker Hughes | Minden, NV +2 more | $105,160–$195,300/yr | No visa sponsorship | Dec 11 |
 | [DevSecOps Engineer](https://cyberjobs.cc/jobs/devsecops-engineer-59b7d7c51f65?src=github-jobs) | CACI | Tampa, FL +3 more | $98,500–$206,800/yr | TS/SCI with polygraph, held already | Dec 11 |
 | [Senior Application Security Principal](https://cyberjobs.cc/jobs/senior-application-security-principal-4777ee615431?src=github-jobs) | Caterpillar | East Peoria, Illinois; Nashville +2 more | $147,760–$240,110/yr | No visa sponsorship | Dec 11 |
 | [Application Security Architect, CNAPP & CSPM](https://cyberjobs.cc/jobs/application-security-architect-cnapp-cspm-7e09951a5287?src=github-jobs) | CLA | Hudson, WI; Nashville +6 more |  |  | Dec 11 |
@@ -226,7 +234,7 @@
 | [Senior Staff Security Engineer](https://cyberjobs.cc/jobs/senior-staff-security-engineer-5ef86c90e31b?src=github-jobs) | SolarWinds | Austin, Texas |  |  | Nov 16 |
 | [DevSecOps Lead](https://cyberjobs.cc/jobs/devsecops-lead-6bc885699f39?src=github-jobs) | GRAM | San Francisco Bay Area, California, United States |  |  | Nov 14 |
 | [Application Security Engineer](https://cyberjobs.cc/jobs/application-security-engineer-eabec0bcd6de?src=github-jobs) | Auto-Owners Insurance | Remote (Lansing, MI; Grand Rapids, MI) |  |  | Nov 13 |
-| [Product Security Engineer](https://cyberjobs.cc/jobs/product-security-engineer-bee376932dcb?src=github-jobs) | BD | USA CA - Irvine Laguna Canyon | $105,500–$168,800/yr |  | Nov 13 |
+| [Product Security Engineer](https://cyberjobs.cc/jobs/product-security-engineer-bee376932dcb?src=github-jobs) | BD | Irvine Laguna Canyon, CA, US | $105,500–$168,800/yr |  | Nov 13 |
 | [Security Developer](https://cyberjobs.cc/jobs/security-developer-3f26baac9b2d?src=github-jobs) | Geoprobe Systems | Salina, Kansas, United States |  |  | Nov 13 |
 | [Senior to Staff Application Security Engineer / Y Combinator Startup](https://cyberjobs.cc/jobs/senior-to-staff-application-security-engineer-y-combinator-startup-c77c2042b75e?src=github-jobs) | Motion Recruitment | Philadelphia, United States |  |  | Nov 13 |
 | [Associate DevSecOps Engineer (Python, CI/CD)](https://cyberjobs.cc/jobs/associate-devsecops-engineer-python-ci-cd-e592aeb51f15?src=github-jobs) | OpenDataJobs | Washington, District of Columbia, United States | $80,000–$95,000/yr | Public Trust, can be obtained | Nov 13 |
@@ -298,14 +306,6 @@
 | [Application Security, Specialist](https://cyberjobs.cc/jobs/application-security-specialist-00dce4045596?src=github-jobs) | hackajob | Malvern, United States |  | No visa sponsorship | Oct 24 |
 | [Principal Product Security Engineer](https://cyberjobs.cc/jobs/principal-product-security-engineer-2b0422a839fc?src=github-jobs) | Chainguard | Remote (United States - Remote) | $229,000–$258,000/yr |  | Oct 23 |
 | [Senior Software Engineer (Security Team)](https://cyberjobs.cc/jobs/senior-software-engineer-security-team-8faeb50bae2c?src=github-jobs) | Later | Boston, Massachusetts +3 more | $125,000–$205,000/yr |  | Oct 23 |
-| [DevOps/DevSecOps Cloud Engineer - Boston, MA](https://cyberjobs.cc/jobs/devops-devsecops-cloud-engineer-boston-ma-723ec30fa326?src=github-jobs) | Motion Recruitment | Boston, United States | $150,000–$160,000/yr |  | Oct 23 |
-| [DevSecOps Engineer](https://cyberjobs.cc/jobs/devsecops-engineer-1b46b0f0bf7d?src=github-jobs) | Alvys | United States |  |  | Oct 22 |
-| [DevSecOps Engineer](https://cyberjobs.cc/jobs/devsecops-engineer-b0de44c04170?src=github-jobs) | Anduril Industries | Costa Mesa, California, United States | $142,000–$188,000/yr | Top Secret, can be obtained | Oct 22 |
-| [DevSecOps Lead](https://cyberjobs.cc/jobs/devsecops-lead-3b9c7be175ae?src=github-jobs) | Data Systems Analysts | Bridgeport, WV | $120,000–$150,000/yr |  | Oct 22 |
-| [Lead DevSecOps Engineer and Application Administrator](https://cyberjobs.cc/jobs/lead-devsecops-engineer-and-application-administrator-1dc9c387d321?src=github-jobs) | IronMountain Solutions | Remote (Huntsville, AL) |  | Secret, held already | Oct 22 |
-| [Senior Product Security Engineer](https://cyberjobs.cc/jobs/senior-product-security-engineer-caed6b0192d7?src=github-jobs) | Tessera Labs | Remote in the U.S. | $180,000–$230,000/yr |  | Oct 21 |
-| [Senior Engineer, Security Engineering](https://cyberjobs.cc/jobs/senior-engineer-security-engineering-f279980dc422?src=github-jobs) | VTS | New York, New York, United States | $160,000–$200,000/yr |  | Oct 21 |
-| [Cybersecurity Engineer (Linux DevSecOps Engineer)](https://cyberjobs.cc/jobs/cybersecurity-engineer-linux-devsecops-engineer-5200846c2f64?src=github-jobs) | Warner Bros. Discovery | GA Atlanta 1050 Techwood Drive NW; DC Washington 820 1st St… | $91,000–$169,000/yr |  | Oct 21 |
 
 The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/roles/application-security?src=github-jobs).
 
@@ -371,7 +371,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Senior Software Engineer, Security](https://cyberjobs.cc/jobs/senior-software-engineer-security-fee9f57cb055?src=github-jobs) | Super.com | Remote (Canada) | $132,000–$192,000/yr |  | Aug 26 |
 | [Product Security Engineer](https://cyberjobs.cc/jobs/product-security-engineer-d0f3a01613c7?src=github-jobs) | Hightouch | Remote (North America) | $180,000–$400,000/yr |  | Apr 27 |
 
-## United Kingdom and Ireland (87)
+## United Kingdom and Ireland (86)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -456,14 +456,13 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [DevSecOps Engineer](https://cyberjobs.cc/jobs/devsecops-engineer-43588fba9303?src=github-jobs) | Methods | Worcester, England +5 more |  | Clearance | Sep 9 |
 | [Staff Application Security Engineer](https://cyberjobs.cc/jobs/staff-application-security-engineer-b678200f0e4a?src=github-jobs) | Samsara | United Kingdom |  |  | Sep 4 |
 | [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-1672f6d39dd4?src=github-jobs) | hackajob | Remote (Birmingham, United Kingdom) |  | Clearance, held already | Aug 12 |
-| [Staff Product Security Engineer, PSIRT](https://cyberjobs.cc/jobs/staff-product-security-engineer-psirt-8603ef684ccb?src=github-jobs) | Okta | Dublin | EUR 120,000–132,000/yr |  | Jul 29 |
 | [Product Security Engineer](https://cyberjobs.cc/jobs/product-security-engineer-e40bc34db679?src=github-jobs) | Action1 | Remote (Serbia) |  |  | Jul 22 |
 | [Application Security Engineer](https://cyberjobs.cc/jobs/application-security-engineer-664eb8a2b00c?src=github-jobs) | Solidgate | Remote (Warsaw) |  |  | Jan 21 |
 | [Information Security Engineer, Product](https://cyberjobs.cc/jobs/information-security-engineer-product-132bf728c5ef?src=github-jobs) | Aptos Labs | Remote Global (US, EU) |  |  | Jan 16 |
 | [Senior Application Security Engineer](https://cyberjobs.cc/jobs/senior-application-security-engineer-8a216e294e84?src=github-jobs) | Nebius | Remote - Europe |  |  | Feb 17 |
 | [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-0a9dad0451a5?src=github-jobs) | Wiz | Tel Aviv |  | No visa sponsorship | Dec 8 |
 
-## Europe (130)
+## Europe (131)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -479,6 +478,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Senior Staff Security Engineer](https://cyberjobs.cc/jobs/senior-staff-security-engineer-87f14a83a089?src=github-jobs) | Sysdig | Remote (Flexible - Italy) |  |  | Dec 23 |
 | [Senior DevSecOps Engineer](https://cyberjobs.cc/jobs/senior-devsecops-engineer-f31297cf720a?src=github-jobs) | RTB House | Poland |  |  | Dec 22 |
 | [Staff Software Engineer, Security Platform: Dependency Firewall and Build Security](https://cyberjobs.cc/jobs/staff-software-engineer-security-platform-dependency-firewall-and-build-security-6a46b52f966e?src=github-jobs) | GitLab | Remote, Poland |  |  | Dec 21 |
+| [Senior Platform Engineer – OpenShift & DevSecOps](https://cyberjobs.cc/jobs/senior-platform-engineer-openshift-devsecops-ab9969ef3d7e?src=github-jobs) | Sperton Global AS | Oslo, Norway |  |  | Dec 20 |
 | [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-ef88a56a9ec2?src=github-jobs) | Avanza | Stockholm, Sweden |  |  | Dec 18 |
 | [Software Engineer, Application Security](https://cyberjobs.cc/jobs/software-engineer-application-security-a9e7ba1bf6ea?src=github-jobs) | Cloudflare | Austin, TX +6 more |  |  | Dec 18 |
 | [Security Engineer - DevSecOps](https://cyberjobs.cc/jobs/security-engineer-devsecops-753496f920eb?src=github-jobs) | Rimes Technologies | Nicosia, Cyprus |  |  | Dec 18 |

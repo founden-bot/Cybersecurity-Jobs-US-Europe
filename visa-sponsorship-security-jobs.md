@@ -1,8 +1,8 @@
 # Cybersecurity jobs with visa sponsorship
 
-70 jobs whose posting says the employer sponsors a work visa. Most postings say nothing about it, so ask where you see no word. Updated December 26, 2026. [All lists](README.md).
+68 jobs whose posting says the employer sponsors a work visa. Most postings say nothing about it, so ask where you see no word. Updated December 26, 2026. [All lists](README.md).
 
-## United States (63)
+## United States (61)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -58,8 +58,6 @@
 | [Sr. Security Software Engineer - Security Operations](https://cyberjobs.cc/jobs/sr-security-software-engineer-security-operations-54c43e4aa38f?src=github-jobs) | General Motors | Warren, Michigan +3 more |  | Sponsors visas | Sep 9 |
 | [Staff Software Engineer, Identity & Access Management Platform](https://cyberjobs.cc/jobs/staff-software-engineer-identity-access-management-platform-55e34bbd62f0?src=github-jobs) | Verkada | San Mateo, CA United States | $200,000–$300,000/yr | Sponsors visas | Sep 2 |
 | [Staff+ Software Engineer, Security](https://cyberjobs.cc/jobs/staff-software-engineer-security-897e4e6e0011?src=github-jobs) | Verkada | San Mateo, CA United States | $200,000–$300,000/yr | Sponsors visas | Aug 30 |
-| [AI Security Researcher](https://cyberjobs.cc/jobs/ai-security-researcher-56e5a21876de?src=github-jobs) | Apollo Research | London & San Francisco | $214,000–$280,000/yr | Sponsors visas | Aug 28 |
-| [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-0f6a3ecc8983?src=github-jobs) | Apollo Research | London & San Francisco | $214,000–$280,000/yr | Sponsors visas | Aug 28 |
 | [Senior Cybersecurity & IT Controls Engineer](https://cyberjobs.cc/jobs/senior-cybersecurity-it-controls-engineer-03570c684666?src=github-jobs) | General Motors | Warren, Michigan +3 more |  | Sponsors visas | Aug 28 |
 | [MTS Lead, Technology & Security Engineering](https://cyberjobs.cc/jobs/mts-lead-technology-security-engineering-e5f4b7f6fa38?src=github-jobs) | Reflection AI | New York, NY |  | Sponsors visas | Jul 14 |
 | [Staff+ Security Engineer, Core Command](https://cyberjobs.cc/jobs/staff-security-engineer-core-command-bb222ecb737a?src=github-jobs) | Verkada | San Mateo, CA United States | $200,000–$300,000/yr | Sponsors visas | Jun 18 |
@@ -76,7 +74,7 @@
 | --- | --- | --- | --- | --- | --- |
 | [Senior Associate/Cybersecurity & Incident Response (Forensic Services practice)](https://cyberjobs.cc/jobs/senior-associate-cybersecurity-incident-response-forensic-services-practice-6dc9dc0aa2ab?src=github-jobs) | Charles River Associates | Toronto, ON, Canada | CAD 140,000–190,000/yr | Sponsors visas | Dec 22 |
 
-## United Kingdom and Ireland (7)
+## United Kingdom and Ireland (5)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -85,8 +83,6 @@
 | [Principal Forward Deployed Engineer (AI Security)](https://cyberjobs.cc/jobs/principal-forward-deployed-engineer-ai-security-e55b975a7460?src=github-jobs) | Palo Alto Networks | Remote (London, United Kingdom) |  | Sponsors visas | Dec 9 |
 | [Associate Principal/Cybersecurity & Incident Response (Forensic Services practice)](https://cyberjobs.cc/jobs/associate-principal-cybersecurity-incident-response-forensic-services-practice-49c677e1c5ad?src=github-jobs) | Charles River Associates | London, United Kingdom |  | Sponsors visas | Nov 19 |
 | [Senior Associate/Cybersecurity & Incident Response (Forensic Services practice)](https://cyberjobs.cc/jobs/senior-associate-cybersecurity-incident-response-forensic-services-practice-7766eeae5ce4?src=github-jobs) | Charles River Associates | London, United Kingdom |  | Sponsors visas | Nov 19 |
-| [AI Security Researcher](https://cyberjobs.cc/jobs/ai-security-researcher-56e5a21876de?src=github-jobs) | Apollo Research | London & San Francisco | $214,000–$280,000/yr | Sponsors visas | Aug 28 |
-| [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-0f6a3ecc8983?src=github-jobs) | Apollo Research | London & San Francisco | $214,000–$280,000/yr | Sponsors visas | Aug 28 |
 
 ## Europe (3)
 
