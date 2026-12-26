@@ -267,6 +267,7 @@ The newest 40 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 
 - [What each kind of security work pays](https://cyberjobs.cc/pay?src=github-jobs), from the ranges in open postings
 - [Which certifications employers ask for](https://cyberjobs.cc/cybersecurity-certifications?src=github-jobs)
-- The same jobs as a feed or an API: [npm package](https://www.npmjs.com/package/cyberjobs)
+- Mobile app for new-role alerts: [iOS](https://apps.apple.com/us/app/cyberjobs-cybersecurity-jobs/id6835935763) and [Android](https://play.google.com/store/apps/details?id=cc.cyberjobs.twa)
+- The same jobs as a feed, CLI or AI assistant tool: [npm](https://www.npmjs.com/package/cyberjobs), [PyPI](https://pypi.org/project/cyberjobs/), or [MCP server](https://cyberjobs.cc/api/mcp?src=github-jobs)
 
 Missing a job, or found one that has closed? [Tell us](https://cyberjobs.cc/contact?src=github-jobs).
