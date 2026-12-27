@@ -1,8 +1,8 @@
 # Cybersecurity jobs with visa sponsorship
 
-68 jobs whose posting says the employer sponsors a work visa. Most postings say nothing about it, so ask where you see no word. Updated December 26, 2026. [All lists](README.md).
+67 jobs whose posting says the employer sponsors a work visa. Most postings say nothing about it, so ask where you see no word. Updated December 27, 2026. [All lists](README.md).
 
-## United States (61)
+## United States (60)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -58,7 +58,6 @@
 | [Sr. Security Software Engineer - Security Operations](https://cyberjobs.cc/jobs/sr-security-software-engineer-security-operations-54c43e4aa38f?src=github-jobs) | General Motors | Warren, Michigan +3 more |  | Sponsors visas | Sep 9 |
 | [Staff Software Engineer, Identity & Access Management Platform](https://cyberjobs.cc/jobs/staff-software-engineer-identity-access-management-platform-55e34bbd62f0?src=github-jobs) | Verkada | San Mateo, CA United States | $200,000–$300,000/yr | Sponsors visas | Sep 2 |
 | [Staff+ Software Engineer, Security](https://cyberjobs.cc/jobs/staff-software-engineer-security-897e4e6e0011?src=github-jobs) | Verkada | San Mateo, CA United States | $200,000–$300,000/yr | Sponsors visas | Aug 30 |
-| [Senior Cybersecurity & IT Controls Engineer](https://cyberjobs.cc/jobs/senior-cybersecurity-it-controls-engineer-03570c684666?src=github-jobs) | General Motors | Warren, Michigan +3 more |  | Sponsors visas | Aug 28 |
 | [MTS Lead, Technology & Security Engineering](https://cyberjobs.cc/jobs/mts-lead-technology-security-engineering-e5f4b7f6fa38?src=github-jobs) | Reflection AI | New York, NY |  | Sponsors visas | Jul 14 |
 | [Staff+ Security Engineer, Core Command](https://cyberjobs.cc/jobs/staff-security-engineer-core-command-bb222ecb737a?src=github-jobs) | Verkada | San Mateo, CA United States | $200,000–$300,000/yr | Sponsors visas | Jun 18 |
 | [Staff+ Security Engineer, Product Security](https://cyberjobs.cc/jobs/staff-security-engineer-product-security-839a11acb1fe?src=github-jobs) | Verkada | San Mateo, CA United States | $200,000–$300,000/yr | Sponsors visas | Jun 18 |

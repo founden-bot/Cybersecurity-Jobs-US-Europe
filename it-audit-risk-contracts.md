@@ -1,6 +1,6 @@
 # IT, Audit & Risk contracts
 
-16 jobs with AI companies, most of them remote and paid by the hour or the task: solving and reviewing tasks from IT, audit and risk work, and checking what AI models say about it. Updated December 26, 2026. [All lists](README.md).
+16 jobs with AI companies, most of them remote and paid by the hour or the task: solving and reviewing tasks from IT, audit and risk work, and checking what AI models say about it. Updated December 27, 2026. [All lists](README.md).
 
 ## United States (5)
 
@@ -21,9 +21,9 @@
 | [Fraud Investigator - AI Evaluation](https://cyberjobs.cc/jobs/fraud-investigator-ai-evaluation-9be4707c09ee?src=github-jobs) | IXO | Remote (most countries) | $74–$90/hr |  | Nov 10 |
 | [Compliance Officer](https://cyberjobs.cc/jobs/compliance-officer-1790fae227b0?src=github-jobs) | IXO | Remote (most countries) | $79/hr |  | Oct 29 |
 | [Senior Internal Auditor (SOX and IT Audit)](https://cyberjobs.cc/jobs/senior-internal-auditor-sox-and-it-audit-16db4713e9e0?src=github-jobs) | AfterQuery | Remote (most countries) | $80/hr |  | Oct 19 |
-| [Fraud Investigator Expert](https://cyberjobs.cc/jobs/fraud-investigator-expert-3f6e06c87ed8?src=github-jobs) | AfterQuery | Remote (most countries) | $78/hr |  | Aug 27 |
-| [IT Support Specialist Expert](https://cyberjobs.cc/jobs/it-support-specialist-expert-2eb2901ad304?src=github-jobs) | AfterQuery | Remote (most countries) | $63/hr |  | Aug 27 |
-| [Network Engineer Expert](https://cyberjobs.cc/jobs/network-engineer-expert-a51f17298886?src=github-jobs) | AfterQuery | Remote (most countries) | $100/hr |  | Aug 27 |
+| [Fraud Investigator Expert](https://cyberjobs.cc/jobs/fraud-investigator-expert-3f6e06c87ed8?src=github-jobs) | AfterQuery | Remote (most countries) | $70–$85/hr |  | Aug 27 |
+| [IT Support Specialist Expert](https://cyberjobs.cc/jobs/it-support-specialist-expert-2eb2901ad304?src=github-jobs) | AfterQuery | Remote (most countries) | $45–$80/hr |  | Aug 27 |
+| [Network Engineer Expert](https://cyberjobs.cc/jobs/network-engineer-expert-a51f17298886?src=github-jobs) | AfterQuery | Remote (most countries) | $80–$120/hr |  | Aug 27 |
 | [Compliance Officer Expert](https://cyberjobs.cc/jobs/compliance-officer-expert-e9967d9fd383?src=github-jobs) | AfterQuery | Remote (most countries) | $75/hr |  | Feb 16 |
 | [IT System Manager](https://cyberjobs.cc/jobs/it-system-manager-7ded416c3420?src=github-jobs) | Turing | Remote (most countries) |  |  | Nov 7 |
 | [Public Compliance Officer](https://cyberjobs.cc/jobs/public-compliance-officer-6da2014ce9c6?src=github-jobs) | Turing | Remote (most countries) |  |  | Nov 7 |

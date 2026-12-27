@@ -1,6 +1,6 @@
 # Threat Intelligence & Security Research jobs
 
-144 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Updated December 26, 2026. [All lists](README.md).
+144 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Updated December 27, 2026. [All lists](README.md).
 
 ## United States (103)
 

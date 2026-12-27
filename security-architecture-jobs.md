@@ -1,8 +1,8 @@
 # Security Architecture & Consulting jobs
 
-579 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Updated December 26, 2026. [All lists](README.md).
+581 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Updated December 27, 2026. [All lists](README.md).
 
-## United States (325)
+## United States (327)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | [Managed Security Support Engineer II – DDoS](https://cyberjobs.cc/jobs/managed-security-support-engineer-ii-ddos-6fceedae8d20?src=github-jobs) | F5 | Seattle | $70,100–$105,100/yr |  | Dec 21 |
 | [Cybersecurity Architect Senior Principal](https://cyberjobs.cc/jobs/cybersecurity-architect-senior-principal-b54977856ba2?src=github-jobs) | GDIT | Remote (Any Location / Remote, United States) | $172,999–$234,057/yr | Secret, held already | Dec 21 |
 | [Senior Information Systems Security Engineer](https://cyberjobs.cc/jobs/senior-information-systems-security-engineer-f06439cf3a7d?src=github-jobs) | hackajob | Washington, United States |  | Top Secret, held already | Dec 21 |
+| [Security Architect](https://cyberjobs.cc/jobs/security-architect-8ba528daa931?src=github-jobs) | Leidos | Bethesda, MD | $158,650–$286,700/yr | TS/SCI with polygraph, held already | Dec 21 |
 | [Technical Consultant CyberSecurity](https://cyberjobs.cc/jobs/technical-consultant-cybersecurity-c3b95f3be2c7?src=github-jobs) | OneSpan | Remote (United States - Remote) | $130,000–$145,000/yr |  | Dec 21 |
 | [Sr. Security Engineer](https://cyberjobs.cc/jobs/sr-security-engineer-1fbf828b7f43?src=github-jobs) | Vectra AI | US - Arizona, US - California +2 more | $149,100–$250,600/yr |  | Dec 21 |
 | [Sr Principal Cybersecurity Architect (Cybersecurity & Technology Controls)](https://cyberjobs.cc/jobs/sr-principal-cybersecurity-architect-cybersecurity-technology-controls-8736cbda9359?src=github-jobs) | hackajob | McLean, United States |  |  | Dec 20 |
@@ -99,6 +100,7 @@
 | [Enterprise Architecture – Infrastructure and Security Architecture Senior Principal](https://cyberjobs.cc/jobs/enterprise-architecture-infrastructure-and-security-architecture-senior-e90d866db5be?src=github-jobs) | The Cigna Group | Bloomfield, CT; Morris Plains, NJ | $174,800–$291,300/yr |  | Dec 8 |
 | [Security Architect](https://cyberjobs.cc/jobs/security-architect-92902fedab7a?src=github-jobs) | Allworth Financial | Dallas, Texas, United States |  |  | Dec 7 |
 | [Principal IAM-Zero Trust Solutions Architect](https://cyberjobs.cc/jobs/principal-iam-zero-trust-solutions-architect-4739112c6170?src=github-jobs) | Leidos | Odenton, MD | $158,650–$286,700/yr | TS/SCI, held already | Dec 7 |
+| [Senior Security Architect](https://cyberjobs.cc/jobs/senior-security-architect-d164011033d3?src=github-jobs) | Leidos | Bethesda, MD | $135,250–$244,400/yr | TS/SCI with polygraph, held already | Dec 7 |
 | [Presales Solutions Engineer - Email Security](https://cyberjobs.cc/jobs/presales-solutions-engineer-email-security-889e4fd91b63?src=github-jobs) | SHI International | Remote (Home Office, FL +10 more) | $120,000–$230,000/yr |  | Dec 7 |
 | [Principal Security Architect](https://cyberjobs.cc/jobs/principal-security-architect-424f748b8951?src=github-jobs) | TransUnion | Chicago, Illinois | $168,750–$281,250/yr |  | Dec 7 |
 | [Cyber Resilience Architect (R-00286)](https://cyberjobs.cc/jobs/cyber-resilience-architect-r-00286-becbec8c102f?src=github-jobs) | True Zero Technologies | Washington DC |  |  | Dec 6 |
@@ -114,7 +116,7 @@
 | [Presales Solutions Consultant - Resilience & Security](https://cyberjobs.cc/jobs/presales-solutions-consultant-resilience-security-ae41a6a5dcaa?src=github-jobs) | Motorola Solutions | Remote (Chicago, IL; Texas Remote Work; Florida Remote Work… | $110,000–$130,000/yr |  | Dec 3 |
 | [Client Success Manager, Managed Security Services (MSSP / SOC)](https://cyberjobs.cc/jobs/client-success-manager-managed-security-services-mssp-soc-cf4839dd50cb?src=github-jobs) | Coretek Services | Remote (United States) |  |  | Dec 2 |
 | [C2C Forward Fellow, Data Infrastructure - Security Architect](https://cyberjobs.cc/jobs/c2c-forward-fellow-data-infrastructure-security-architect-93a5ee6381c6?src=github-jobs) | Foundation for California Community Col… | Remote (California Remote) | $114,000–$130,000/yr |  | Dec 2 |
-| [Sr. Cybersecurity Architect - Active Top Secret](https://cyberjobs.cc/jobs/sr-cybersecurity-architect-active-top-secret-f0d149352007?src=github-jobs) | GDIT | USA DC Washington | $178,500–$241,500/yr | TS/SCI, held already | Dec 2 |
+| [Sr. Cybersecurity Architect - Active Top Secret](https://cyberjobs.cc/jobs/sr-cybersecurity-architect-active-top-secret-f0d149352007?src=github-jobs) | GDIT | Washington, DC, US | $178,500–$241,500/yr | TS/SCI, held already | Dec 2 |
 | [Senior Agentic Security Engineer](https://cyberjobs.cc/jobs/senior-agentic-security-engineer-bc39810fc069?src=github-jobs) | The Voleon Group | Remote, United States | $240,000–$270,000/yr |  | Dec 2 |
 | [Lead Security Architect](https://cyberjobs.cc/jobs/lead-security-architect-97359e366caa?src=github-jobs) | xAI | San Francisco, CA | $225,000–$250,000/yr | No visa sponsorship | Dec 2 |
 | [Cybersecurity Solutions Engineer](https://cyberjobs.cc/jobs/cybersecurity-solutions-engineer-a5a45513d65e?src=github-jobs) | Blue Sky Innovators | Chantilly, VA | $100,000–$175,000/yr | TS/SCI with polygraph, held already | Dec 1 |
@@ -304,8 +306,6 @@
 | [Principal Security Field Engineer](https://cyberjobs.cc/jobs/principal-security-field-engineer-26417eddaa19?src=github-jobs) | Databricks | Remote - California | $270,300–$371,700/yr |  | Jul 6 |
 | [Principal AI Security Specialist - East](https://cyberjobs.cc/jobs/principal-ai-security-specialist-east-dc61cb0bdce9?src=github-jobs) | Zscaler | Remote - Massachusetts, USA; Remote - New Jersey +3 more | $175,875–$251,250/yr |  | Jun 28 |
 | [Principal AI Security Specialist - Federal](https://cyberjobs.cc/jobs/principal-ai-security-specialist-federal-09c838f0d509?src=github-jobs) | Zscaler | Remote (McLean, Virginia +2 more) | $175,875–$251,250/yr |  | Jun 28 |
-| [Staff Product Security Engineer, Secure Design (Kernel and Virtualization)](https://cyberjobs.cc/jobs/staff-product-security-engineer-secure-design-kernel-and-virtualization-49c8168832e8?src=github-jobs) | DigitalOcean | Remote (Seattle) | $175,000–$190,000/yr |  | Jun 24 |
-| [Staff Product Security Engineer, Secure Design (Kernel and Virtualization)](https://cyberjobs.cc/jobs/staff-product-security-engineer-secure-design-kernel-and-virtualization-b2583a2cb2f7?src=github-jobs) | DigitalOcean | Remote (Boston) | $180,000–$215,000/yr |  | Jun 24 |
 
 The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/roles/security-architecture?src=github-jobs).
 

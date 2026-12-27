@@ -1,6 +1,6 @@
 # AI red teaming and security contracts
 
-35 jobs with AI companies, most of them remote and paid by the hour or the task: breaking AI models, reproducing vulnerabilities, reviewing code and writing security tasks for AI labs. Updated December 26, 2026. [All lists](README.md).
+35 jobs with AI companies, most of them remote and paid by the hour or the task: breaking AI models, reproducing vulnerabilities, reviewing code and writing security tasks for AI labs. Updated December 27, 2026. [All lists](README.md).
 
 ## United States (10)
 
@@ -45,9 +45,9 @@
 | [Cloud Engineer](https://cyberjobs.cc/jobs/cloud-engineer-87c2285b5ef1?src=github-jobs) | IXO | Remote (most countries) | $90–$174/hr |  | Nov 1 |
 | [Applied Cryptography Researcher (Research Coding Tasks)](https://cyberjobs.cc/jobs/applied-cryptography-researcher-research-coding-tasks-1dea5dc80f52?src=github-jobs) | AfterQuery | Remote (most countries) | $50/hr |  | Oct 29 |
 | [Security Researcher (Research Coding Tasks)](https://cyberjobs.cc/jobs/security-researcher-research-coding-tasks-5a997d8ccbbe?src=github-jobs) | AfterQuery | Remote (most countries) | $50/hr |  | Oct 29 |
-| [Cloud Engineer Expert](https://cyberjobs.cc/jobs/cloud-engineer-expert-31ce281482bb?src=github-jobs) | AfterQuery | Remote (most countries) | $125/hr |  | Aug 27 |
-| [Information Security Analyst Expert](https://cyberjobs.cc/jobs/information-security-analyst-expert-da5b8dbbdbca?src=github-jobs) | AfterQuery | Remote (most countries) | $113/hr |  | Aug 27 |
+| [Cloud Engineer Expert](https://cyberjobs.cc/jobs/cloud-engineer-expert-31ce281482bb?src=github-jobs) | AfterQuery | Remote (most countries) | $85–$165/hr |  | Aug 27 |
+| [Information Security Analyst Expert](https://cyberjobs.cc/jobs/information-security-analyst-expert-da5b8dbbdbca?src=github-jobs) | AfterQuery | Remote (most countries) | $90–$135/hr |  | Aug 27 |
 | [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-ad4f70b3f136?src=github-jobs) | Sovrano AI | Remote (US, CA +2 more) | up to €150/hr |  | Aug 26 |
-| [Security Engineer - Cryptanalysis / Reverse Engineering](https://cyberjobs.cc/jobs/security-engineer-cryptanalysis-reverse-engineering-f52dacfa8ed3?src=github-jobs) | AfterQuery | Remote (most countries) | $135/hr |  | Aug 4 |
+| [Security Engineer - Cryptanalysis / Reverse Engineering](https://cyberjobs.cc/jobs/security-engineer-cryptanalysis-reverse-engineering-f52dacfa8ed3?src=github-jobs) | AfterQuery | Remote (most countries) | $100–$170/hr |  | Aug 4 |
 | [Fenrir Security Researcher](https://cyberjobs.cc/jobs/fenrir-security-researcher-2a7317c3a51c?src=github-jobs) | AfterQuery | Remote (most countries) | $100/hr |  | Jul 13 |
 | [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-7fb09ddc5556?src=github-jobs) | AfterQuery | Remote (most countries) | $75/hr |  | May 26 |

@@ -1,6 +1,6 @@
 # National Security & Intelligence contracts
 
-62 jobs with AI companies, most of them remote and paid by the hour or the task: solving and reviewing tasks from national security and intelligence work, and checking what AI models say about it. Updated December 26, 2026. [All lists](README.md).
+62 jobs with AI companies, most of them remote and paid by the hour or the task: solving and reviewing tasks from national security and intelligence work, and checking what AI models say about it. Updated December 27, 2026. [All lists](README.md).
 
 ## United States (17)
 

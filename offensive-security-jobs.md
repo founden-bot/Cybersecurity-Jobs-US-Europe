@@ -1,8 +1,8 @@
 # Penetration Testing & Red Team jobs
 
-336 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Updated December 26, 2026. [All lists](README.md).
+337 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Updated December 27, 2026. [All lists](README.md).
 
-## United States (229)
+## United States (230)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -18,7 +18,6 @@
 | [Lead Penetration Tester](https://cyberjobs.cc/jobs/lead-penetration-tester-8885b705d356?src=github-jobs) | Thomson Reuters | United States of America, Eagan +4 more | $118,400–$219,800/yr |  | Dec 22 |
 | [Senior Penetration Tester](https://cyberjobs.cc/jobs/senior-penetration-tester-4bad5f8ab552?src=github-jobs) | Thomson Reuters | United States of America, Eagan +4 more | $94,900–$176,300/yr |  | Dec 22 |
 | [Red Team Operator](https://cyberjobs.cc/jobs/red-team-operator-db8592a6c032?src=github-jobs) | CACI | Remote (Any State), United States | $75,200–$158,100/yr | Public Trust, held already | Dec 21 |
-| [Cyber/Electromagnetic Warfare Research Engineer – Summer 2027 Graduate Intern (Onsite)](https://cyberjobs.cc/jobs/cyber-electromagnetic-warfare-research-engineer-summer-2027-graduate-intern-3c84ec946416?src=github-jobs) | hackajob | Cambridge, United States | $42,000–$88,000/yr | Clearance | Dec 21 |
 | [Senior Offensive Security Engineer](https://cyberjobs.cc/jobs/senior-offensive-security-engineer-f37015db7dc8?src=github-jobs) | Motion Recruitment | Waltham, United States |  |  | Dec 21 |
 | [Security Testing Specialist- Penetration Tester](https://cyberjobs.cc/jobs/security-testing-specialist-penetration-tester-90641c42f1b5?src=github-jobs) | PNC | PA - Pittsburgh (15222); Denver - 12345 W Colfax (CO147); B… | $91,000–$185,900/yr | No visa sponsorship | Dec 21 |
 | [Offensive Security Consultant](https://cyberjobs.cc/jobs/offensive-security-consultant-c3c1023dd0cf?src=github-jobs) | SpecterOps | Remote, United States | $120,000–$150,000/yr |  | Dec 21 |
@@ -28,6 +27,7 @@
 | [Senior Penetration Tester & Assessments Lead](https://cyberjobs.cc/jobs/senior-penetration-tester-assessments-lead-d47d8bb6b3d8?src=github-jobs) | CACI | Remote (Any State), United States | $90,300–$189,600/yr | Public Trust, held already | Dec 18 |
 | [MTS - Research (Offensive Security)](https://cyberjobs.cc/jobs/mts-research-offensive-security-83eff9b6fec3?src=github-jobs) | Collinear AI | Sunnyvale, California | $150,000–$400,000/yr |  | Dec 18 |
 | [Threat Emulation Specialist](https://cyberjobs.cc/jobs/threat-emulation-specialist-6eadb869aaef?src=github-jobs) | hackajob | Dallas, United States |  | No visa sponsorship | Dec 18 |
+| [Cybersecurity Engineer](https://cyberjobs.cc/jobs/cybersecurity-engineer-fb6bb95568b8?src=github-jobs) | Impiricus | Atlanta, GA | $100,000–$145,000/yr |  | Dec 18 |
 | [Staff Engineer, Offensive Security](https://cyberjobs.cc/jobs/staff-engineer-offensive-security-ed1c3e301772?src=github-jobs) | Toast | Remote, US | $146,000–$234,000/yr |  | Dec 18 |
 | [Threat Emulation Specialist](https://cyberjobs.cc/jobs/threat-emulation-specialist-f36911b73813?src=github-jobs) | Vanguard | Dallas/Ft. Worth, TX; Charlotte +2 more |  | No visa sponsorship | Dec 18 |
 | [Staff Security Engineer](https://cyberjobs.cc/jobs/staff-security-engineer-f4de4dae2468?src=github-jobs) | Apollo GraphQL | Remote (US and Canada time zones (remote)) | $210,000–$255,000/yr |  | Dec 17 |
@@ -82,6 +82,7 @@
 | [Cybersecurity Intern - Security Consulting](https://cyberjobs.cc/jobs/cybersecurity-intern-security-consulting-ed8c976f7811?src=github-jobs) | ProArch | Remote (Atlanta, Georgia +3 more) |  |  | Dec 4 |
 | [Information Security Specialist (US) / Ethical Hacker](https://cyberjobs.cc/jobs/information-security-specialist-us-ethical-hacker-b8e85144377f?src=github-jobs) | TD Bank | Remote (Mount Laurel, New Jersey; Charlotte, North Carolina) | $98,160–$159,270/yr |  | Dec 4 |
 | [Cybersecurity Software Engineer III](https://cyberjobs.cc/jobs/cybersecurity-software-engineer-iii-c603a685e211?src=github-jobs) | Technergetics | Remote (Utica, New York, United States) | $110,000–$190,000/yr | TS/SCI, can be obtained; No visa sponsorship | Dec 3 |
+| [Penetration Tester - TS/SCI with Polygraph](https://cyberjobs.cc/jobs/penetration-tester-ts-sci-with-polygraph-fb4df9ae00df?src=github-jobs) | GDIT | McLean, VA, US | $122,230–$165,370/yr | TS/SCI with polygraph, held already | Dec 2 |
 | [Penetration Tester](https://cyberjobs.cc/jobs/penetration-tester-aaf1464b0df8?src=github-jobs) | MUFG | Jersey City, NJ; Tampa +2 more |  |  | Dec 1 |
 | [Cyber Threat Emulation Operator, Lead](https://cyberjobs.cc/jobs/cyber-threat-emulation-operator-lead-6819a1f8dc29?src=github-jobs) | Toyota North America | Plano, Texas |  |  | Dec 1 |
 | [Senior Security Engineer - Penetration Tester](https://cyberjobs.cc/jobs/senior-security-engineer-penetration-tester-11a1ffdc8119?src=github-jobs) | Truist | Charlotte, NC; Greensboro +4 more | $140,000–$180,000/yr | Top Secret; No visa sponsorship | Dec 1 |

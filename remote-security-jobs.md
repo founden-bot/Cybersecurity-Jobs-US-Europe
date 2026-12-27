@@ -1,8 +1,8 @@
 # Remote cybersecurity jobs
 
-1,771 jobs you can do from home, with the countries each one hires in. Updated December 26, 2026. [All lists](README.md).
+1,776 jobs you can do from home, with the countries each one hires in. Updated December 27, 2026. [All lists](README.md).
 
-## United States (1,244)
+## United States (1,249)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -11,6 +11,7 @@
 | [Director, DevSecOps and Security Operations](https://cyberjobs.cc/jobs/director-devsecops-and-security-operations-a8b1ef0aa890?src=github-jobs) | Baker Tilly | Remote (Chicago, IL +11 more) | $152,400–$247,300/yr |  | Dec 24 |
 | [Sr. Consultant, Identity, Threat Exposure Advisory (Remote)](https://cyberjobs.cc/jobs/sr-consultant-identity-threat-exposure-advisory-remote-e43b3735c47e?src=github-jobs) | CrowdStrike | Remote (USA - Remote) | $115,000–$165,000/yr |  | Dec 24 |
 | [Senior Cybersecurity Defense Operations Analyst](https://cyberjobs.cc/jobs/senior-cybersecurity-defense-operations-analyst-c2512d1dbe28?src=github-jobs) | Humana | Remote Kentucky; Remote North Carolina; Remote New York; Re… | $97,900–$133,500/yr |  | Dec 24 |
+| [Cloud Security Engineer (Senior)](https://cyberjobs.cc/jobs/cloud-security-engineer-senior-adb40e602647?src=github-jobs) | Leidos | Remote (6314 Remote/Teleworker US) | $89,700–$162,150/yr |  | Dec 24 |
 | [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-97c14bc7004a?src=github-jobs) | Prointegrate | Remote (United States) |  |  | Dec 24 |
 | [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-b24c76b596de?src=github-jobs) | AHEAD | Remote (United States) | $135,000–$165,000/yr |  | Dec 23 |
 | [SOC Engineer II](https://cyberjobs.cc/jobs/soc-engineer-ii-366ca1241065?src=github-jobs) | Aledade | Remote (Washington DC) |  |  | Dec 23 |
@@ -57,6 +58,7 @@
 | [Lead Digital Forensics & Incident Response](https://cyberjobs.cc/jobs/lead-digital-forensics-incident-response-b22f82206711?src=github-jobs) | Transamerica | Remote (Work From Home, USA) | $122,100–$160,050/yr |  | Dec 22 |
 | [Senior Digital Forensics & Incident Response Analyst](https://cyberjobs.cc/jobs/senior-digital-forensics-incident-response-analyst-cde9c2dc2a12?src=github-jobs) | Transamerica | Remote (Work From Home, USA) | $100,000–$130,000/yr |  | Dec 22 |
 | [Cybersecurity Monitoring Analyst](https://cyberjobs.cc/jobs/cybersecurity-monitoring-analyst-acd671449f1f?src=github-jobs) | University of Wisconsin-Madison | Remote (Madison, WI) | $95,000/yr |  | Dec 22 |
+| [IT / InfoSec Analyst](https://cyberjobs.cc/jobs/it-infosec-analyst-1eefecde1caf?src=github-jobs) | Veracross | Remote (Wakefield, Massachusetts, United States) | $85,000–$95,000/yr |  | Dec 22 |
 | [Information Systems Security Officer (ISSO1) (Government)](https://cyberjobs.cc/jobs/information-systems-security-officer-isso1-government-b9d41e569cc8?src=github-jobs) | AT&T | Remote (Columbia, Maryland) | $98,100–$149,100/yr | TS/SCI with polygraph, held already | Dec 21 |
 | [Principal, Cyber & IT Audit](https://cyberjobs.cc/jobs/principal-cyber-it-audit-5fddf5e2278f?src=github-jobs) | Avantor | Remote - United States; Remote - North Dakota; Remote - Nor… | $97,500–$156,975/yr |  | Dec 21 |
 | [Security Engineer, Detection and Response](https://cyberjobs.cc/jobs/security-engineer-detection-and-response-337062e5b6a0?src=github-jobs) | Baseten | Remote | $200,000–$300,000/yr |  | Dec 21 |
@@ -72,6 +74,8 @@
 | [Sr Director Analyst – SAP Security Strategy (Remote - U.S.)](https://cyberjobs.cc/jobs/sr-director-analyst-sap-security-strategy-remote-u-s-5a5b7045b6f3?src=github-jobs) | Gartner | Remote - United States | $172,000–$202,500/yr |  | Dec 21 |
 | [Cyber Systems Integration Engineer Senior Principal](https://cyberjobs.cc/jobs/cyber-systems-integration-engineer-senior-principal-2578bf20a337?src=github-jobs) | GDIT | Remote (Any Location / Remote, United States) | $172,999–$234,057/yr | Secret, held already | Dec 21 |
 | [Cybersecurity Architect Senior Principal](https://cyberjobs.cc/jobs/cybersecurity-architect-senior-principal-b54977856ba2?src=github-jobs) | GDIT | Remote (Any Location / Remote, United States) | $172,999–$234,057/yr | Secret, held already | Dec 21 |
+| [ICAM Project Manager – Identity Governance & Administration (IGA)](https://cyberjobs.cc/jobs/icam-project-manager-identity-governance-administration-iga-f789ca77b4d0?src=github-jobs) | GDIT | Remote (Any Location / Remote, United States) | $131,750–$178,250/yr | Secret, held already | Dec 21 |
+| [Zero Trust Network Engineer Senior Principal](https://cyberjobs.cc/jobs/zero-trust-network-engineer-senior-principal-7e97a6f885bc?src=github-jobs) | GDIT | Remote (Any Location / Remote, United States) | $172,999–$234,057/yr | Secret, held already | Dec 21 |
 | [Network Security Engineer](https://cyberjobs.cc/jobs/network-security-engineer-37b058bc65e7?src=github-jobs) | Google Fiber | Remote | $137,000–$222,000/yr |  | Dec 21 |
 | [Cyber Host Forensic Analyst IV](https://cyberjobs.cc/jobs/cyber-host-forensic-analyst-iv-1febbe9970fa?src=github-jobs) | hackajob | Remote (Arlington, United States) |  | TS/SCI, held already | Dec 21 |
 | [Principal, Cyber Threat Intelligence](https://cyberjobs.cc/jobs/principal-cyber-threat-intelligence-0082c1d34da7?src=github-jobs) | Humana | Remote (Louisville, KY; Charlotte +7 more) | $156,600–$215,400/yr |  | Dec 21 |
@@ -139,7 +143,6 @@
 | [Service Provider and Cloud Security SE](https://cyberjobs.cc/jobs/service-provider-and-cloud-security-se-05eb52bc8931?src=github-jobs) | Hewlett Packard Enterprise | Remote (Herndon, Virginia, United States of America) | $178,500–$420,000/yr |  | Dec 17 |
 | [Senior Cloud Information Security Engineer](https://cyberjobs.cc/jobs/senior-cloud-information-security-engineer-6d1664f59ecf?src=github-jobs) | Highmark Health | Remote (PA, Working at Home - Pennsylvania; MD +3 more) | $94,200/yr |  | Dec 17 |
 | [Senior Security Engineer - Secure SDLC](https://cyberjobs.cc/jobs/senior-security-engineer-secure-sdlc-63c665d47aeb?src=github-jobs) | Highmark Health | Remote (PA, Working at Home - Pennsylvania; MD +3 more) | $102,700/yr |  | Dec 17 |
-| [Manager, Cybersecurity Operations Center](https://cyberjobs.cc/jobs/manager-cybersecurity-operations-center-fb3a8223731f?src=github-jobs) | Humana | Remote (Louisville, KY) | $117,600–$161,700/yr |  | Dec 17 |
 | [Senior Cyber Security Engineer (PAM)](https://cyberjobs.cc/jobs/senior-cyber-security-engineer-pam-fa6be72dd6ec?src=github-jobs) | Humana | Remote (Louisville, KY) | $117,600–$161,700/yr |  | Dec 17 |
 | [Offensive Security Engineer, Adversary Emulation](https://cyberjobs.cc/jobs/offensive-security-engineer-adversary-emulation-4bd9a32ce5d8?src=github-jobs) | Lumin Digital | Remote - United States | $160,000–$180,000/yr |  | Dec 17 |
 | [Offensive Security Engineer, Agentic Tooling](https://cyberjobs.cc/jobs/offensive-security-engineer-agentic-tooling-33da404ff987?src=github-jobs) | Lumin Digital | Remote - United States | $170,000–$190,000/yr |  | Dec 17 |
@@ -191,13 +194,13 @@
 | [Accounting and CyberAccounting, Department of Operations, Innovation, and Leadership - Ad…](https://cyberjobs.cc/jobs/accounting-and-cyberaccounting-department-of-operations-innovation-and-a59d9a792998?src=github-jobs) | University of Maryland Global Campus | Remote ((North America) Remote) | $806 | No visa sponsorship | Dec 16 |
 | [Microsoft 365 Endpoint Administration, Department of Cybersecurity - Adjunct Faculty](https://cyberjobs.cc/jobs/microsoft-365-endpoint-administration-department-of-cybersecurity-adjunct-a1f65ca20c35?src=github-jobs) | University of Maryland Global Campus | Remote ((North America) Remote) | $806 | No visa sponsorship | Dec 16 |
 | [Security Risk and Compliance Analyst](https://cyberjobs.cc/jobs/security-risk-and-compliance-analyst-ed9c59a7875d?src=github-jobs) | Unqork | Remote (United States (Remote)) | $90,000–$110,000/yr |  | Dec 16 |
+| [Cloud Security Expert (3-months, part-time)](https://cyberjobs.cc/jobs/cloud-security-expert-3-months-part-time-23698505b59a?src=github-jobs) | Virtasant | Remote (Austin, United States) |  |  | Dec 16 |
 | [Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors](https://cyberjobs.cc/jobs/principal-specialist-sales-engineer-zero-trust-branch-south-east-majors-2548c71409f0?src=github-jobs) | Zscaler | Remote - USA | $175,875–$251,250/yr |  | Dec 16 |
 | [Sr. Staff Threat Hunter](https://cyberjobs.cc/jobs/sr-staff-threat-hunter-4ee076f9e54b?src=github-jobs) | Zscaler | Remote - California, USA; Remote - USA | $164,000–$205,000/yr |  | Dec 16 |
 | [VP, Head of Security](https://cyberjobs.cc/jobs/vp-head-of-security-7138999cfda1?src=github-jobs) | 6sense | Remote (New York City, NY, United States) | $255,750–$375,100/yr |  | Dec 15 |
 | [Director of Application Security](https://cyberjobs.cc/jobs/director-of-application-security-cfe5e8a6631e?src=github-jobs) | AlphaSense | Remote - United States | $230,000–$275,000/yr |  | Dec 15 |
 | [IAM Okta Administrator](https://cyberjobs.cc/jobs/iam-okta-administrator-6c70878a09cc?src=github-jobs) | Blue Cross and Blue Shield of Kansas | Remote (Topeka; Remote Missouri; Remote Kansas) | $84,080–$99,800/yr |  | Dec 15 |
 | [Manager Information Security Engineering](https://cyberjobs.cc/jobs/manager-information-security-engineering-6ce8803081ba?src=github-jobs) | Brown University Health | Remote (Brown University Health, United States) | $140,774.40–$232,273.60/yr |  | Dec 15 |
-| [Manager Cybersecurity](https://cyberjobs.cc/jobs/manager-cybersecurity-1ca30d5afae1?src=github-jobs) | Cleveland Clinic | Remote Location, United States |  |  | Dec 15 |
 | [Cloud Incident Response Consultant (Remote)](https://cyberjobs.cc/jobs/cloud-incident-response-consultant-remote-0204758f96d1?src=github-jobs) | CrowdStrike | Remote (USA - Remote) | $95,000–$140,000/yr |  | Dec 15 |
 | [Sr. AI Security Scientist II (Remote)](https://cyberjobs.cc/jobs/sr-ai-security-scientist-ii-remote-a22ce3cd8097?src=github-jobs) | CrowdStrike | Remote (USA - Remote) | $160,000–$260,000/yr |  | Dec 15 |
 | [Cyber Solutions Architect](https://cyberjobs.cc/jobs/cyber-solutions-architect-e994acc1aed5?src=github-jobs) | Darktrace | Remote (Toronto Office; Home Office - US) |  |  | Dec 15 |
@@ -303,9 +306,6 @@
 | [Staff Blockchain Security Engineer](https://cyberjobs.cc/jobs/staff-blockchain-security-engineer-d1d9bab99912?src=github-jobs) | Coinbase | Remote - USA | $218,025–$256,500/yr |  | Dec 10 |
 | [Customer Incident Response Manager](https://cyberjobs.cc/jobs/customer-incident-response-manager-a0308d223214?src=github-jobs) | ElevenLabs | Remote |  |  | Dec 10 |
 | [Manager, Governance, Risk & Compliance](https://cyberjobs.cc/jobs/manager-governance-risk-compliance-8c7caeae9854?src=github-jobs) | Funnel Leasing | Remote (United States) |  |  | Dec 10 |
-| [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-1f715d2210c1?src=github-jobs) | Funnel Leasing | Remote (United States) |  |  | Dec 10 |
-| [Principal Cybersecurity Analyst](https://cyberjobs.cc/jobs/principal-cybersecurity-analyst-3e20662852b0?src=github-jobs) | GDIT | Remote (Any Location / Remote, United States) | $112,840–$148,005/yr | Public Trust, held already | Dec 10 |
-| [Principal Software AI Engineer - Identity Access Management](https://cyberjobs.cc/jobs/principal-software-ai-engineer-identity-access-management-adf46ae72bec?src=github-jobs) | HHAeXchange | Remote (United States) | $165,000–$180,000/yr |  | Dec 10 |
 
 The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/remote-cybersecurity-jobs?src=github-jobs).
 

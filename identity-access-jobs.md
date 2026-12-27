@@ -1,8 +1,8 @@
 # Identity & Access Management jobs
 
-341 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Updated December 26, 2026. [All lists](README.md).
+343 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Updated December 27, 2026. [All lists](README.md).
 
-## United States (228)
+## United States (230)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -45,6 +45,7 @@
 | [Privileged Access Mgmt Analyst](https://cyberjobs.cc/jobs/privileged-access-mgmt-analyst-449487acaa73?src=github-jobs) | 3M | US, Minnesota, Maplewood | $95,591–$116,834/yr |  | Dec 14 |
 | [SAP GRC (Governance, Risk, & Compliance) Consultant](https://cyberjobs.cc/jobs/sap-grc-governance-risk-compliance-consultant-1af501b35b14?src=github-jobs) | Accenture Federal Services | Kansas City, KS | $103,200–$196,400/yr | Clearance, can be obtained | Dec 14 |
 | [Senior/Lead Identity Engineer (AI)](https://cyberjobs.cc/jobs/senior-lead-identity-engineer-ai-c16ea0b50b9b?src=github-jobs) | Ameren | St. Louis, MO | $107,500–$209,100/yr |  | Dec 14 |
+| [AI - Identity and Access Management EngineerSoftware Engineering - Sr Advisor I](https://cyberjobs.cc/jobs/ai-identity-and-access-management-engineersoftware-engineering-sr-advisor-i-9c5cc7f512b8?src=github-jobs) | Fiserv | Sunnyvale, California | $183,000–$290,400/yr |  | Dec 14 |
 | [Expert PAM Engineer](https://cyberjobs.cc/jobs/expert-pam-engineer-62dd13f6f4b5?src=github-jobs) | Huntington Bank | Remote (Columbus, OH; Detroit +6 more) | $70,000–$140,000/yr |  | Dec 14 |
 | [Senior PAM Engineer](https://cyberjobs.cc/jobs/senior-pam-engineer-65201f83c531?src=github-jobs) | Huntington Bank | Remote (Columbus, OH; Detroit +6 more) | $57,000–$113,000/yr | No visa sponsorship | Dec 14 |
 | [Sr Lead, PAM CyberArk](https://cyberjobs.cc/jobs/sr-lead-pam-cyberark-918ca3487e2c?src=github-jobs) | Northern Trust | Tempe, AZ | $108,775–$184,965/yr | No visa sponsorship | Dec 14 |
@@ -84,6 +85,7 @@
 | [Senior Identity Access Management Engineer](https://cyberjobs.cc/jobs/senior-identity-access-management-engineer-c8d8cba00f40?src=github-jobs) | Wintrust | Rosemont, IL | $121,000–$164,000/yr |  | Dec 3 |
 | [Staff IAM Security Engineer](https://cyberjobs.cc/jobs/staff-iam-security-engineer-9ca39aa17ac4?src=github-jobs) | Xometry | Remote (North Bethesda, MD) | $190,000–$220,000/yr |  | Dec 3 |
 | [SAP Success Factors Security Lead](https://cyberjobs.cc/jobs/sap-success-factors-security-lead-fa47a5415228?src=github-jobs) | Accenture Federal Services | Remote (Washington, DC) | $124,000–$246,400/yr | Clearance, can be obtained | Dec 2 |
+| [Identity Access Management (IAM) Architect](https://cyberjobs.cc/jobs/identity-access-management-iam-architect-e82c05174b90?src=github-jobs) | GDIT | Washington, DC, US | $186,542–$252,380/yr | TS/SCI, held already | Dec 2 |
 | [Application Developer- Identity & Access Management (IAM)](https://cyberjobs.cc/jobs/application-developer-identity-access-management-iam-18144929e896?src=github-jobs) | Portland General Electric | Portland, Oregon |  | No visa sponsorship | Dec 2 |
 | [Senior Software Engineer - IAM](https://cyberjobs.cc/jobs/senior-software-engineer-iam-f383938d59c6?src=github-jobs) | Roblox | San Mateo, CA, United States | $200,690–$274,550/yr |  | Dec 2 |
 | [Identity Security Engineer (CrowdStrike Identity Protection)](https://cyberjobs.cc/jobs/identity-security-engineer-crowdstrike-identity-protection-6d7abb33e5d7?src=github-jobs) | Vailexa | Remote (Plano, Texas, United States) |  |  | Dec 2 |

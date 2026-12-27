@@ -1,12 +1,13 @@
 # Cloud Security jobs
 
-256 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Updated December 26, 2026. [All lists](README.md).
+262 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Updated December 27, 2026. [All lists](README.md).
 
-## United States (182)
+## United States (188)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [Cybersecurity Cloud Ops Threat and Incident Response Lead](https://cyberjobs.cc/jobs/cybersecurity-cloud-ops-threat-and-incident-response-lead-f9bea94dbfc5?src=github-jobs) | Booz Allen Hamilton | McLean, VA | $86,800–$198,000/yr | Secret, held already | Dec 24 |
+| [Cloud Security Engineer (Senior)](https://cyberjobs.cc/jobs/cloud-security-engineer-senior-adb40e602647?src=github-jobs) | Leidos | Remote (6314 Remote/Teleworker US) | $89,700–$162,150/yr |  | Dec 24 |
 | [Cloud Security Engineer](https://cyberjobs.cc/jobs/cloud-security-engineer-cbda7ee0cc29?src=github-jobs) | The Pokémon Company International | Bellevue, Washington, United States | $130,000/yr |  | Dec 24 |
 | [Lead, Information Security - Endpoint, Mobile, and Cloud Security](https://cyberjobs.cc/jobs/lead-information-security-endpoint-mobile-and-cloud-security-bd23dfe67c4f?src=github-jobs) | Prudential Financial | Newark, NJ, USA | $114,500–$188,900/yr |  | Dec 23 |
 | [Software Engineer, Cloud Security](https://cyberjobs.cc/jobs/software-engineer-cloud-security-b15a67d04895?src=github-jobs) | T-Mobile | Frisco, Texas; Atlanta, Georgia | $92,500–$166,800/yr |  | Dec 23 |
@@ -33,6 +34,7 @@
 | [GDI - Oracle Cloud/Cybersecurity Engineer](https://cyberjobs.cc/jobs/gdi-oracle-cloud-cybersecurity-engineer-165ad92cb8c3?src=github-jobs) | hackajob | Washington, United States | $102,300–$209,500/yr |  | Dec 16 |
 | [Senior Cloud & Infrastructure Security Engineer](https://cyberjobs.cc/jobs/senior-cloud-infrastructure-security-engineer-3ddb0e1744c1?src=github-jobs) | Harvard University | Cambridge, MA, United States |  | No visa sponsorship | Dec 16 |
 | [Cloud Technologies, Department of Cybersecurity - Adjunct Faculty](https://cyberjobs.cc/jobs/cloud-technologies-department-of-cybersecurity-adjunct-faculty-f68752fb5df0?src=github-jobs) | University of Maryland Global Campus | (North America) San Diego - San Diego, CA | $806 | No visa sponsorship | Dec 16 |
+| [Cloud Security Expert (3-months, part-time)](https://cyberjobs.cc/jobs/cloud-security-expert-3-months-part-time-23698505b59a?src=github-jobs) | Virtasant | Remote (Austin, United States) |  |  | Dec 16 |
 | [Senior Infra, Cloud & Cybersecurity Architect](https://cyberjobs.cc/jobs/senior-infra-cloud-cybersecurity-architect-20f29e5b030e?src=github-jobs) | GE Vernova | Remote, United States | $141,600–$212,400/yr |  | Dec 15 |
 | [Cloud Information Systems Security Engineer](https://cyberjobs.cc/jobs/cloud-information-systems-security-engineer-e531b2c37cf4?src=github-jobs) | Booz Allen Hamilton | McLean, VA; Fort Belvoir, VA | $62,000–$141,000/yr | Top Secret, held already | Dec 14 |
 | [Cloud Security Engineer](https://cyberjobs.cc/jobs/cloud-security-engineer-d696aefc9107?src=github-jobs) | Ignite IT | Suitland, Maryland, United States |  | Clearance | Dec 14 |
@@ -53,9 +55,13 @@
 | [Security Engineer 5 - CORE Technologies (Enterprise Platforms, Cloud Security)](https://cyberjobs.cc/jobs/security-engineer-5-core-technologies-enterprise-platforms-cloud-security-97aef5924cde?src=github-jobs) | Capital One | McLean, VA; Richmond +4 more | $209,000–$238,500/yr | No visa sponsorship | Dec 9 |
 | [Sr Lead, Cloud Security Engineering](https://cyberjobs.cc/jobs/sr-lead-cloud-security-engineering-23c13577ace8?src=github-jobs) | Northern Trust | Chicago, IL; Tempe, AZ | $114,500–$194,700/yr | No visa sponsorship | Dec 9 |
 | [Staff Cloud Security Engineer](https://cyberjobs.cc/jobs/staff-cloud-security-engineer-af516deb1919?src=github-jobs) | Unite Us | Remote (United States) | $170,000–$215,000/yr |  | Dec 9 |
+| [Senior Cloud Security Engineer](https://cyberjobs.cc/jobs/senior-cloud-security-engineer-96f52f768b66?src=github-jobs) | Hewlett Packard Enterprise | Sunnyvale, California, United States of America | $143,000–$290,500/yr |  | Dec 8 |
 | [Principal Security Engineer](https://cyberjobs.cc/jobs/principal-security-engineer-77bd36e03452?src=github-jobs) | Snowflake | US-CA-Dublin | $249,000–$374,000/yr |  | Dec 8 |
 | [Sr. Cloud Security Engineer](https://cyberjobs.cc/jobs/sr-cloud-security-engineer-76bd90942a03?src=github-jobs) | Zoro | Chicago, Illinois, United States | $102,800–$171,300/yr |  | Dec 8 |
 | [AWS Cloud Security Engineer](https://cyberjobs.cc/jobs/aws-cloud-security-engineer-a61e76b6f193?src=github-jobs) | Digital Global Connectors | McLean, Virginia | $145,000–$160,000/yr | Clearance, can be obtained | Dec 7 |
+| [Cloud Security Administrator](https://cyberjobs.cc/jobs/cloud-security-administrator-d4f75f48a561?src=github-jobs) | Leidos | Adelphi, MD | $89,700–$162,150/yr | TS/SCI, can be obtained | Dec 7 |
+| [Senior AWS Cyber Engineer](https://cyberjobs.cc/jobs/senior-aws-cyber-engineer-d71af17c1707?src=github-jobs) | Leidos | Bedford, MA; Montgomery, AL | $111,150–$200,925/yr | Secret, held already | Dec 7 |
+| [Senior Azure Cyber Engineer](https://cyberjobs.cc/jobs/senior-azure-cyber-engineer-84769593fd20?src=github-jobs) | Leidos | Bedford, MA; Montgomery, AL | $111,150–$200,925/yr | Secret, held already | Dec 7 |
 | [Senior Network Security Engineer - DGX Cloud](https://cyberjobs.cc/jobs/senior-network-security-engineer-dgx-cloud-84c9623fbe79?src=github-jobs) | NVIDIA | Remote (US, CA +2 more) | $172,500–$338,000/yr |  | Dec 7 |
 | [Managing Engineer - Cloud Security Engineering](https://cyberjobs.cc/jobs/managing-engineer-cloud-security-engineering-a81c0ab5613a?src=github-jobs) | Allstate | Remote (US - Remote) | $110,000–$190,000/yr | No visa sponsorship | Dec 6 |
 | [Staff Cloud Security Engineer](https://cyberjobs.cc/jobs/staff-cloud-security-engineer-50655288ed56?src=github-jobs) | Serve Robotics | Remote (USA (remote)) | $210,000–$250,000/yr |  | Dec 5 |
