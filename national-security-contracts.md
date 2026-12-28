@@ -1,6 +1,6 @@
 # National Security & Intelligence contracts
 
-61 jobs with AI companies, most of them remote and paid by the hour or the task: solving and reviewing tasks from national security and intelligence work, and checking what AI models say about it. Updated December 27, 2026. [All lists](README.md).
+58 jobs with AI companies, most of them remote and paid by the hour or the task: solving and reviewing tasks from national security and intelligence work, and checking what AI models say about it. Updated December 28, 2026. [All lists](README.md).
 
 ## United States (17)
 
@@ -60,7 +60,7 @@
 | [Explosives & Energetic Materials Expert for AI Safety Audit](https://cyberjobs.cc/jobs/explosives-energetic-materials-expert-for-ai-safety-audit-5e909e64f8d4?src=github-jobs) | SuperAnnotate | Remote (Latvia (Remote)) | up to $70/hr |  | Sep 19 |
 | [Nuclear & Radiological Safety Expert for AI Model Audit](https://cyberjobs.cc/jobs/nuclear-radiological-safety-expert-for-ai-model-audit-7aafb6df417f?src=github-jobs) | SuperAnnotate | Remote (Sweden (Remote)) | up to $74/hr |  | Sep 19 |
 
-## Remote, open in all of these places (38)
+## Remote, open in all of these places (35)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -98,7 +98,4 @@
 | [National Security Technology Expert](https://cyberjobs.cc/jobs/national-security-technology-expert-3c2c0ddc8fe9?src=github-jobs) | micro1 | Remote | $80–$170/hr |  | Dec 2 |
 | [군사작전 전문가 – 대한민국 \| Military Operations Expert – Korean speaker](https://cyberjobs.cc/jobs/military-operations-expert-korean-speaker-c183185546d7?src=github-jobs) | micro1 | Remote | $80–$170/hr |  | Dec 2 |
 | [군사정보 및 국가안보 정보 전문가 – 대한민국 \| Military & National Security Expert – Korean speaker](https://cyberjobs.cc/jobs/military-national-security-expert-korean-speaker-5086cec14b68?src=github-jobs) | micro1 | Remote | $80–$170/hr |  | Dec 2 |
-| [Military Operations & IHL Expert](https://cyberjobs.cc/jobs/military-operations-ihl-expert-efa897ffc75f?src=github-jobs) | micro1 | Remote | $50–$90/hr |  | Oct 28 |
-| [Senior Intelligence Analyst – National Security](https://cyberjobs.cc/jobs/senior-intelligence-analyst-national-security-5d823eb356d1?src=github-jobs) | micro1 | Remote | $80–$170/hr |  | Oct 28 |
 | [Defense Analyst](https://cyberjobs.cc/jobs/defense-analyst-4548121289c0?src=github-jobs) | micro1 | Remote | $80–$170/hr |  | Oct 24 |
-| [Special Operations SME](https://cyberjobs.cc/jobs/special-operations-sme-7cc00832a1d1?src=github-jobs) | micro1 | Remote | $80–$170/hr |  | Oct 24 |

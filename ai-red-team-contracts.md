@@ -1,6 +1,6 @@
 # AI red teaming and security contracts
 
-35 jobs with AI companies, most of them remote and paid by the hour or the task: breaking AI models, reproducing vulnerabilities, reviewing code and writing security tasks for AI labs. Updated December 27, 2026. [All lists](README.md).
+35 jobs with AI companies, most of them remote and paid by the hour or the task: breaking AI models, reproducing vulnerabilities, reviewing code and writing security tasks for AI labs. Updated December 28, 2026. [All lists](README.md).
 
 ## United States (10)
 

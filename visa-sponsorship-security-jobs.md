@@ -1,6 +1,6 @@
 # Cybersecurity jobs with visa sponsorship
 
-115 jobs whose posting says the employer sponsors a work visa, then the [US employers that sponsored the most](#us-employers-that-sponsored-the-most) in the past year. Most postings say nothing about it, so ask where you see no word. Updated December 27, 2026. [All lists](README.md).
+114 jobs whose posting says the employer sponsors a work visa, then the [US employers that sponsored the most](#us-employers-that-sponsored-the-most) in the past year. Most postings say nothing about it, so ask where you see no word. Updated December 28, 2026. [All lists](README.md).
 
 ## United States (97)
 
@@ -129,11 +129,10 @@
 | [Software Security Operations Engineer, Staff- Cork, Ireland](https://cyberjobs.cc/jobs/software-security-operations-engineer-staff-cork-ireland-c526ddec5717?src=github-jobs) | Qualcomm | Cork, Ireland |  | Sponsors visas | Sep 10 |
 | [Staff Software Security Engineer](https://cyberjobs.cc/jobs/staff-software-security-engineer-e54696b5ea14?src=github-jobs) | Anthropic | London, UK | GBP 255,000–325,000/yr | Sponsors visas | Dec 11 |
 
-## Europe (6)
+## Europe (5)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Product Analyst, Product Security](https://cyberjobs.cc/jobs/product-analyst-product-security-0d4f7680bad6?src=github-jobs) | Merck | CZE - Central Bohemian - Prague (IT Riverview) |  | Sponsors visas | Dec 14 |
 | [Principal Consultant, Incident Response (Unit 42)](https://cyberjobs.cc/jobs/principal-consultant-incident-response-unit-42-bc8b3855a48c?src=github-jobs) | Palo Alto Networks | Remote (Riyadh, Saudi Arabia) |  | Sponsors visas | Dec 7 |
 | [Senior Consultant, Penetration Testing (Unit 42)](https://cyberjobs.cc/jobs/senior-consultant-penetration-testing-unit-42-4202a0b39a99?src=github-jobs) | Palo Alto Networks | Remote (Madrid, Spain) |  | Sponsors visas | Oct 30 |
 | [Senior/Staff Security Engineer, Detection & Response](https://cyberjobs.cc/jobs/senior-staff-security-engineer-detection-response-0a5c27a82627?src=github-jobs) | Anthropic | Zürich, CH |  | Sponsors visas | Oct 9 |
