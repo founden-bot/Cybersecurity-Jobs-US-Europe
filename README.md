@@ -2,6 +2,8 @@
 
 8,583 jobs open now, read from employers' own job boards and hiring platforms, and updated twice a day, last on **December 28, 2026**. A job that closes leaves the list.
 
+[Follow new openings by country and specialty](subscriptions/README.md) in your feed reader. Choose security engineering, security operations or governance, risk and compliance.
+
 | Kind of work | Open jobs |
 | --- | --- |
 | [Security Engineering](security-engineering-jobs.md) | 2,136 |

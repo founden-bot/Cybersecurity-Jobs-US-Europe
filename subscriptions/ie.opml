@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<opml version="2.0">
+  <head>
+    <title>CyberJobs.cc · Ireland Cybersecurity Job Feeds</title>
+    <dateCreated>Tue, 29 Dec 2026 01:33:08 GMT</dateCreated>
+    <docs>https://cyberjobs.cc/job-feed</docs>
+  </head>
+  <body>
+    <outline text="CyberJobs.cc · Ireland Cybersecurity Jobs" title="CyberJobs.cc · Ireland Cybersecurity Jobs">
+      <outline type="rss" text="CyberJobs.cc · Ireland: Security Operations &amp; Incident Response" title="CyberJobs.cc · Ireland: Security Operations &amp; Incident Response" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?source=github-watch&amp;country=ie&amp;specialty=security-operations" htmlUrl="https://cyberjobs.cc/roles/security-operations" />
+      <outline type="rss" text="CyberJobs.cc · Ireland: Security Engineering" title="CyberJobs.cc · Ireland: Security Engineering" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?source=github-watch&amp;country=ie&amp;specialty=security-engineering" htmlUrl="https://cyberjobs.cc/roles/security-engineering" />
+      <outline type="rss" text="CyberJobs.cc · Ireland: Governance, Risk &amp; Compliance (GRC)" title="CyberJobs.cc · Ireland: Governance, Risk &amp; Compliance (GRC)" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?source=github-watch&amp;country=ie&amp;specialty=governance-risk-compliance" htmlUrl="https://cyberjobs.cc/roles/governance-risk-compliance" />
+    </outline>
+  </body>
+</opml>

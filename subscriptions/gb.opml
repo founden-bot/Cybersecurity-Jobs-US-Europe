@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<opml version="2.0">
+  <head>
+    <title>CyberJobs.cc · United Kingdom Cybersecurity Job Feeds</title>
+    <dateCreated>Tue, 29 Dec 2026 01:33:08 GMT</dateCreated>
+    <docs>https://cyberjobs.cc/job-feed</docs>
+  </head>
+  <body>
+    <outline text="CyberJobs.cc · United Kingdom Cybersecurity Jobs" title="CyberJobs.cc · United Kingdom Cybersecurity Jobs">
+      <outline type="rss" text="CyberJobs.cc · United Kingdom: Security Operations &amp; Incident Response" title="CyberJobs.cc · United Kingdom: Security Operations &amp; Incident Response" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?source=github-watch&amp;country=gb&amp;specialty=security-operations" htmlUrl="https://cyberjobs.cc/roles/security-operations" />
+      <outline type="rss" text="CyberJobs.cc · United Kingdom: Security Engineering" title="CyberJobs.cc · United Kingdom: Security Engineering" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?source=github-watch&amp;country=gb&amp;specialty=security-engineering" htmlUrl="https://cyberjobs.cc/roles/security-engineering" />
+      <outline type="rss" text="CyberJobs.cc · United Kingdom: Governance, Risk &amp; Compliance (GRC)" title="CyberJobs.cc · United Kingdom: Governance, Risk &amp; Compliance (GRC)" xmlUrl="https://cyberjobs.cc/feeds/rss.xml?source=github-watch&amp;country=gb&amp;specialty=governance-risk-compliance" htmlUrl="https://cyberjobs.cc/roles/governance-risk-compliance" />
+    </outline>
+  </body>
+</opml>
