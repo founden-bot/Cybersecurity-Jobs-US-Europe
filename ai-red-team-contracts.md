@@ -1,29 +1,44 @@
 # AI red teaming and security contracts
 
-35 jobs with AI companies, most of them remote and paid by the hour or the task. These involve breaking AI models, reproducing vulnerabilities, reviewing code and writing security tasks for AI labs. Follow all openings on each platform worldwide by RSS. [AfterQuery](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=afterquery) · [Anyone AI](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=anyone-ai) · [Applied Work](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=appliedwork) · [IXO](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=ixo) · [Mercor](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=mercor) · [micro1](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=micro1) · [Sovrano AI](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=sovrano-ai) · [SuperAnnotate](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=superannotate) · [Turing](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=turing). Updated December 29, 2026. [All lists](README.md).
+36 jobs with AI companies, most of them remote and paid by the hour or the task. These involve breaking AI models, reproducing vulnerabilities, reviewing code and writing security tasks for AI labs. Follow all openings on each platform worldwide by RSS. [AfterQuery](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=afterquery) · [Anyone AI](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=anyone-ai) · [Applied Work](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=appliedwork) · [IXO](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=ixo) · [Mercor](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=mercor) · [micro1](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=micro1) · [Sovrano AI](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=sovrano-ai) · [SuperAnnotate](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=superannotate) · [Turing](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=turing). Updated December 29, 2026. [All lists](README.md).
 
-## United States (10)
+## United States (14)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Offensive Security SME](https://cyberjobs.cc/jobs/offensive-security-sme-947a9293762c?src=github-jobs) | micro1 | Remote | $50–$200/hr |  | Dec 29 |
 | [IT Operations Engineer](https://cyberjobs.cc/jobs/it-operations-engineer-64dded091713?src=github-jobs) | micro1 | Remote | $125,000–$150,000/yr |  | Dec 5 |
 | [Cybersecurity Expert (Junior to Mid-Level, US)](https://cyberjobs.cc/jobs/cybersecurity-expert-junior-to-mid-level-us-8a3ff2540c4c?src=github-jobs) | Applied Work | Remote (United States) |  |  | Dec 4 |
 | [Principal Cybersecurity Expert (US)](https://cyberjobs.cc/jobs/principal-cybersecurity-expert-us-ee497ebf225f?src=github-jobs) | Applied Work | Remote (United States) |  |  | Dec 4 |
 | [Senior Cybersecurity Expert (US)](https://cyberjobs.cc/jobs/senior-cybersecurity-expert-us-202f7bba02be?src=github-jobs) | Applied Work | Remote (United States) |  |  | Dec 4 |
 | [GRC Engineer](https://cyberjobs.cc/jobs/grc-engineer-54f098a34ad5?src=github-jobs) | micro1 | Remote | $200,000–$250,000/yr |  | Dec 3 |
+| [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-28e971c90131?src=github-jobs) | Turing | Remote (United States, United Arab Emirates +6 more) |  |  | Nov 20 |
+| [Senior Cybersecurity Expert](https://cyberjobs.cc/jobs/senior-cybersecurity-expert-fa4d34ac26e4?src=github-jobs) | Turing | Remote (United States, United Arab Emirates +6 more) |  |  | Nov 20 |
+| [Principal Cybersecurity Expert](https://cyberjobs.cc/jobs/principal-cybersecurity-expert-66860820a6af?src=github-jobs) | Turing | Remote (United States, United Arab Emirates +6 more) |  |  | Nov 19 |
 | [Responsible AI / Security Specialist](https://cyberjobs.cc/jobs/responsible-ai-security-specialist-1d68bb4ed280?src=github-jobs) | Mercor | Remote (United States) | $90–$140/hr |  | Nov 9 |
 | [AWS Serverless & Infrastructure-as-Code Task Auditor](https://cyberjobs.cc/jobs/aws-serverless-infrastructure-as-code-task-auditor-226bb0eded53?src=github-jobs) | Mercor | Remote (United States) | $70–$90/hr |  | Aug 28 |
 | [CVE Vulnerability Expert](https://cyberjobs.cc/jobs/cve-vulnerability-expert-d953c07a48ca?src=github-jobs) | Mercor | Remote (United States) | $70–$90/hr |  | Aug 25 |
 | [Member of Technical Staff, Vulnerability Researcher](https://cyberjobs.cc/jobs/member-of-technical-staff-vulnerability-researcher-4a519fd151d3?src=github-jobs) | micro1 | Remote | $150,000–$200,000/yr |  | Jul 20 |
 | [Red-Teaming Quality Assurance Lead (QAL)](https://cyberjobs.cc/jobs/red-teaming-quality-assurance-lead-qal-d426b4b83a90?src=github-jobs) | SuperAnnotate | Remote (United States (Remote)) | up to $100/hr |  | Jun 16 |
 
-## Europe (1)
+## Canada (3)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-28e971c90131?src=github-jobs) | Turing | Remote (United States, United Arab Emirates +6 more) |  |  | Nov 20 |
+| [Senior Cybersecurity Expert](https://cyberjobs.cc/jobs/senior-cybersecurity-expert-fa4d34ac26e4?src=github-jobs) | Turing | Remote (United States, United Arab Emirates +6 more) |  |  | Nov 20 |
+| [Principal Cybersecurity Expert](https://cyberjobs.cc/jobs/principal-cybersecurity-expert-66860820a6af?src=github-jobs) | Turing | Remote (United States, United Arab Emirates +6 more) |  |  | Nov 19 |
+
+## Europe (4)
+
+| Job | Employer | Where | Pay | Clearance or visa | Posted |
+| --- | --- | --- | --- | --- | --- |
+| [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-28e971c90131?src=github-jobs) | Turing | Remote (United States, United Arab Emirates +6 more) |  |  | Nov 20 |
+| [Senior Cybersecurity Expert](https://cyberjobs.cc/jobs/senior-cybersecurity-expert-fa4d34ac26e4?src=github-jobs) | Turing | Remote (United States, United Arab Emirates +6 more) |  |  | Nov 20 |
+| [Principal Cybersecurity Expert](https://cyberjobs.cc/jobs/principal-cybersecurity-expert-66860820a6af?src=github-jobs) | Turing | Remote (United States, United Arab Emirates +6 more) |  |  | Nov 19 |
 | [Application Security Engineer – CVE & Vulnerability Research](https://cyberjobs.cc/jobs/application-security-engineer-cve-vulnerability-research-f15a0a29d34a?src=github-jobs) | Anyone AI | Remote (Argentina - Fully Remote) | $65/hr |  | Oct 10 |
 
-## Jobs spanning all four regions (24)
+## Jobs spanning all four regions (21)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -37,9 +52,6 @@
 | [Senior AI Security Engineer, LLM Vulnerability](https://cyberjobs.cc/jobs/senior-ai-security-engineer-llm-vulnerability-a4d198bf0a19?src=github-jobs) | Applied Work | Remote (worldwide) |  |  | Dec 4 |
 | [Software Security Engineer](https://cyberjobs.cc/jobs/software-security-engineer-aa55bd103c50?src=github-jobs) | Applied Work | Remote (worldwide) |  |  | Dec 4 |
 | [Cybersecurity & Reverse Engineering (Must own MacBook)](https://cyberjobs.cc/jobs/cybersecurity-reverse-engineering-must-own-macbook-4388b6d5e0e5?src=github-jobs) | Mercor | Remote (most countries) | $40–$140/hr |  | Nov 20 |
-| [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-28e971c90131?src=github-jobs) | Turing | Remote (most countries) |  |  | Nov 20 |
-| [Senior Cybersecurity Expert](https://cyberjobs.cc/jobs/senior-cybersecurity-expert-fa4d34ac26e4?src=github-jobs) | Turing | Remote (most countries) |  |  | Nov 20 |
-| [Principal Cybersecurity Expert](https://cyberjobs.cc/jobs/principal-cybersecurity-expert-66860820a6af?src=github-jobs) | Turing | Remote (most countries) |  |  | Nov 19 |
 | [Cyber Engineer (3+ Years Experience)](https://cyberjobs.cc/jobs/cyber-engineer-3-years-experience-1f3b8ebeec50?src=github-jobs) | Mercor | Remote (most countries) | $400/task |  | Nov 15 |
 | [Security Onion Specialist](https://cyberjobs.cc/jobs/security-onion-specialist-82baea46333d?src=github-jobs) | IXO | Remote (most countries) | $95–$184/hr |  | Nov 8 |
 | [Cloud Engineer](https://cyberjobs.cc/jobs/cloud-engineer-87c2285b5ef1?src=github-jobs) | IXO | Remote (most countries) | $90–$174/hr |  | Nov 1 |

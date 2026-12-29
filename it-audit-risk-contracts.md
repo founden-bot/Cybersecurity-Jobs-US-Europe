@@ -2,7 +2,7 @@
 
 15 jobs with AI companies, most of them remote and paid by the hour or the task. These involve solving and reviewing tasks from IT, audit and risk work, and checking what AI models say about it. Updated December 29, 2026. [All lists](README.md).
 
-## United States (4)
+## United States (6)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -10,8 +10,10 @@
 | [Compliance Experts: AI Training Tasks](https://cyberjobs.cc/jobs/compliance-experts-ai-training-tasks-74d89f77271a?src=github-jobs) | Terac | Remote (United States) | $100/hr |  | Nov 30 |
 | [Agency Management System Administrator / Technology Lead – Paid Research Interview](https://cyberjobs.cc/jobs/agency-management-system-administrator-technology-lead-paid-research-interview-a756f2816b6a?src=github-jobs) | Mercor | Remote (United States) | $380 |  | Nov 15 |
 | [Kubernetes Task Auditor](https://cyberjobs.cc/jobs/kubernetes-task-auditor-0d809d750ed6?src=github-jobs) | Mercor | Remote (United States) | $70–$90/hr |  | Aug 28 |
+| [IT System Manager](https://cyberjobs.cc/jobs/it-system-manager-7ded416c3420?src=github-jobs) | Turing | Remote (United States) |  |  | Nov 7 |
+| [Public Compliance Officer](https://cyberjobs.cc/jobs/public-compliance-officer-6da2014ce9c6?src=github-jobs) | Turing | Remote (United States) |  |  | Nov 7 |
 
-## Jobs spanning all four regions (11)
+## Jobs spanning all four regions (9)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -24,5 +26,3 @@
 | [IT Support Specialist Expert](https://cyberjobs.cc/jobs/it-support-specialist-expert-2eb2901ad304?src=github-jobs) | AfterQuery | Remote (most countries) | $45–$80/hr |  | Aug 27 |
 | [Network Engineer Expert](https://cyberjobs.cc/jobs/network-engineer-expert-a51f17298886?src=github-jobs) | AfterQuery | Remote (most countries) | $80–$120/hr |  | Aug 27 |
 | [Compliance Officer Expert](https://cyberjobs.cc/jobs/compliance-officer-expert-e9967d9fd383?src=github-jobs) | AfterQuery | Remote (most countries) | $75/hr |  | Feb 16 |
-| [IT System Manager](https://cyberjobs.cc/jobs/it-system-manager-7ded416c3420?src=github-jobs) | Turing | Remote (most countries) |  |  | Nov 7 |
-| [Public Compliance Officer](https://cyberjobs.cc/jobs/public-compliance-officer-6da2014ce9c6?src=github-jobs) | Turing | Remote (most countries) |  |  | Nov 7 |

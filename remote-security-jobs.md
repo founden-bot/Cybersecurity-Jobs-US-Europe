@@ -1,12 +1,28 @@
 # Remote cybersecurity jobs
 
-1,898 jobs you can do from home, with the countries each one hires in. Updated December 29, 2026. [All lists](README.md).
+1,900 jobs you can do from home, with the countries each one hires in. Updated December 29, 2026. [All lists](README.md).
 
 ## United States (1,346)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Senior Incident Response Engagement Manager](https://cyberjobs.cc/jobs/senior-incident-response-engagement-manager-ad20536067bd?src=github-jobs) | Arctic Wolf | Remote, United States; Remote, Canada | $130,200–$240,000/yr |  | Dec 29 |
+| [ABMS-DI ICAM Privileged Access Management PAM Engineering Lead](https://cyberjobs.cc/jobs/abms-di-icam-privileged-access-management-pam-engineering-lead-54fb251661ec?src=github-jobs) | CACI | Remote (Any State), United States | $114,600–$252,100/yr | Secret, held already | Dec 29 |
+| [Lead Offensive Security Engineer (Specular)](https://cyberjobs.cc/jobs/lead-offensive-security-engineer-specular-40c628d783a6?src=github-jobs) | Cogent Security | Remote, US | $100,000–$300,000/yr |  | Dec 29 |
+| [Vice President, Security Engineering](https://cyberjobs.cc/jobs/vice-president-security-engineering-28b1e0487972?src=github-jobs) | Fanatics Betting & Gaming | Remote (New York, NY, United States) | $271,700–$357,500/yr |  | Dec 29 |
+| [Vice President, Security GRC & Regulatory](https://cyberjobs.cc/jobs/vice-president-security-grc-regulatory-7432fe3375f6?src=github-jobs) | Fanatics Betting & Gaming | Remote (New York, NY, United States) | $271,700–$357,500/yr |  | Dec 29 |
+| [Black Lotus Labs Threat Researcher - APT Research](https://cyberjobs.cc/jobs/black-lotus-labs-threat-researcher-apt-research-b82b276e2479?src=github-jobs) | Lumen Technologies | Remote, OR, United States | $129,639–$172,852/yr | TS/SCI, held already | Dec 29 |
+| [Network Security Test Engineer](https://cyberjobs.cc/jobs/network-security-test-engineer-96ae0bbdb12f?src=github-jobs) | Lumen Technologies | Remote, OR, United States | $103,711–$138,281/yr | Clearance, can be obtained | Dec 29 |
+| [Senior Lead Cloud Security & Identity Architect](https://cyberjobs.cc/jobs/senior-lead-cloud-security-identity-architect-31168d152ca5?src=github-jobs) | Lumen Technologies | Remote, OR, United States | $129,639–$172,852/yr |  | Dec 29 |
+| [Senior Systems Security Engineer](https://cyberjobs.cc/jobs/senior-systems-security-engineer-593f0682873d?src=github-jobs) | Lumen Technologies | Remote, OR, United States | $82,969–$110,625/yr |  | Dec 29 |
+| [Director, GRC](https://cyberjobs.cc/jobs/director-grc-a6ceaff7c9e2?src=github-jobs) | Lyra Health | Remote (United States) | $180,000–$247,500/yr |  | Dec 29 |
+| [Field CISO](https://cyberjobs.cc/jobs/field-ciso-b20fd04a108e?src=github-jobs) | NinjaOne | Remote (United States) | $140,000–$180,000/yr | No visa sponsorship | Dec 29 |
+| [Insider Threat Investigator](https://cyberjobs.cc/jobs/insider-threat-investigator-a344bb93eff4?src=github-jobs) | Robinhood | Remote (US, Remote) | $140,000–$165,000/yr |  | Dec 29 |
+| [Head of CISO Strategy & Operations](https://cyberjobs.cc/jobs/head-of-ciso-strategy-operations-9597af8941c2?src=github-jobs) | WTW | Remote (Stamford, CT +2 more) | $180,000–$250,000/yr |  | Dec 29 |
 | [IT Security Architect II](https://cyberjobs.cc/jobs/it-security-architect-ii-448ff2cf5da7?src=github-jobs) | Allegiant | Remote (Las Vegas, NV) | $151,600–$181,900/yr |  | Dec 28 |
+| [Lead Consultant – Exposure & Vulnerability Mgmt. Platform](https://cyberjobs.cc/jobs/lead-consultant-exposure-vulnerability-mgmt-platform-f30daf991f3f?src=github-jobs) | Allstate | Remote (US - Remote) |  | No visa sponsorship | Dec 28 |
+| [Product Security - Container & Runtime Security Engineer](https://cyberjobs.cc/jobs/product-security-container-runtime-security-engineer-52d007f0f192?src=github-jobs) | Allstate | Remote (USA - IL (Remote)) | $90,700–$190,000/yr | No visa sponsorship | Dec 28 |
+| [Application Security Developer III](https://cyberjobs.cc/jobs/application-security-developer-iii-0925d3788bc9?src=github-jobs) | CareSource | Remote, United States | $94,100–$164,800/yr |  | Dec 28 |
 | [Security Engineer, Telco](https://cyberjobs.cc/jobs/security-engineer-telco-f4b143c17173?src=github-jobs) | Check Point | Remote, United States | $121,000–$190,000/yr | No visa sponsorship | Dec 28 |
 | [Cyber Infrastructure Engineer 2](https://cyberjobs.cc/jobs/cyber-infrastructure-engineer-2-bc7fd884f0aa?src=github-jobs) | Darktrace | Remote (New York Office, United States; Rhode Island (Remot… |  |  | Dec 28 |
 | [Principal Security Architect](https://cyberjobs.cc/jobs/principal-security-architect-63145b0a5671?src=github-jobs) | Engine | Remote - US | $210,800–$248,000/yr |  | Dec 28 |
@@ -14,10 +30,10 @@
 | [Lead Cyber Defense Analyst](https://cyberjobs.cc/jobs/lead-cyber-defense-analyst-2900ea7c30f2?src=github-jobs) | Lincoln Financial | Remote (Charlotte, NC, United States) | $120,375–$192,600/yr |  | Dec 28 |
 | [Lead Cyber IR Analyst](https://cyberjobs.cc/jobs/lead-cyber-ir-analyst-3044fec4b710?src=github-jobs) | Lincoln Financial | Remote (Greensboro, NC, United States) | $120,375–$192,600/yr |  | Dec 28 |
 | [Cybersecurity Research Expert - Offensive Security & Vulnerability Research](https://cyberjobs.cc/jobs/cybersecurity-research-expert-offensive-security-vulnerability-research-a057094a256a?src=github-jobs) | Prointegrate | Remote (United States) |  |  | Dec 28 |
-| [Director, Security Operations](https://cyberjobs.cc/jobs/director-security-operations-da12a4092f1a?src=github-jobs) | Zeta Global | Remote - United States | $250,000–$300,000/yr |  | Dec 28 |
+| [ARC-AMPE Security Assessor](https://cyberjobs.cc/jobs/arc-ampe-security-assessor-138aa1b6201d?src=github-jobs) | Virtasant | Remote (Austin, United States) |  |  | Dec 28 |
+| [Director, Global Security Operations](https://cyberjobs.cc/jobs/director-global-security-operations-da12a4092f1a?src=github-jobs) | Zeta Global | Remote - United States | $250,000–$350,000/yr |  | Dec 28 |
 | [Senior Cyber Defense Engineer](https://cyberjobs.cc/jobs/senior-cyber-defense-engineer-f13022d692e2?src=github-jobs) | Arrow Electronics | Remote, CO 80112-3879, United States | $121,300.00–$192,692.50/yr |  | Dec 27 |
 | [Cyber Defense Full Stack Engineer](https://cyberjobs.cc/jobs/cyber-defense-full-stack-engineer-5de7cf4e9c17?src=github-jobs) | BAE Systems | Remote (El Paso, TX, United States) | $79,370–$134,929/yr | Clearance, can be obtained | Dec 27 |
-| [Security Systems Engineer (Remote)](https://cyberjobs.cc/jobs/security-systems-engineer-remote-edbfda84ba02?src=github-jobs) | BAE Systems | Remote (Fort Walton Beach, FL +3 more) | $108,787–$184,937/yr | Secret | Dec 27 |
 | [Lead Engineer – Operational Technology Network Security](https://cyberjobs.cc/jobs/lead-engineer-operational-technology-network-security-bae2cabf1546?src=github-jobs) | Cencora | Remote (Conshohocken, PA +5 more) |  |  | Dec 25 |
 | [Security AI Engineer](https://cyberjobs.cc/jobs/security-ai-engineer-4ae3838e838d?src=github-jobs) | Crowe | Remote (Chicago, IL +7 more) | $106,000–$217,000/yr | No visa sponsorship | Dec 25 |
 | [Principal Architect – Customer Identity & Access Management (Remote)](https://cyberjobs.cc/jobs/principal-architect-customer-identity-access-management-remote-3a1775fcef0f?src=github-jobs) | United Airlines | Remote (Chicago, IL, United States) | $143,450–$186,600/yr | No visa sponsorship | Dec 25 |
@@ -109,8 +125,6 @@
 | [Intermediate Fraud & Privacy Analyst](https://cyberjobs.cc/jobs/intermediate-fraud-privacy-analyst-985fe6317c0f?src=github-jobs) | Transamerica | Remote (Work From Home, USA) | $64,000–$89,000/yr | No visa sponsorship | Dec 21 |
 | [Senior Fraud & Privacy Analyst](https://cyberjobs.cc/jobs/senior-fraud-privacy-analyst-96f036adffc5?src=github-jobs) | Transamerica | Remote (Work From Home, USA) | $83,000–$115,500/yr | No visa sponsorship | Dec 21 |
 | [Senior Red Team Operations & Penetration Testing Analyst](https://cyberjobs.cc/jobs/senior-red-team-operations-penetration-testing-analyst-1986703fe92d?src=github-jobs) | Transamerica | Remote (Work From Home, USA) | $120,000–$135,000/yr | No visa sponsorship | Dec 21 |
-| [Incident Response Analyst](https://cyberjobs.cc/jobs/incident-response-analyst-6905e9ce2920?src=github-jobs) | UltraViolet Cyber | Remote | $120,000–$140,000/yr |  | Dec 21 |
-| [Senior Incident Response Analyst](https://cyberjobs.cc/jobs/senior-incident-response-analyst-32fdf5551535?src=github-jobs) | UltraViolet Cyber | Remote | $140,000–$170,000/yr |  | Dec 21 |
 | [System Engineer - Incident Response Support Team](https://cyberjobs.cc/jobs/system-engineer-incident-response-support-team-dfa8884e8f2e?src=github-jobs) | Unisys | Remote (USA Remote) |  |  | Dec 21 |
 | [Systems Engineer - Incident Response Support Team (OVERNIGHT SHIFT)](https://cyberjobs.cc/jobs/systems-engineer-incident-response-support-team-overnight-shift-10b2d4276b2a?src=github-jobs) | Unisys | Remote (USA Remote) |  |  | Dec 21 |
 | [Segment Information Security Officer - SISO - MN](https://cyberjobs.cc/jobs/segment-information-security-officer-siso-mn-314772710238?src=github-jobs) | UnitedHealth Group | Remote (Eden Prairie, MN, United States; Remote) | $112,700–$193,200/yr |  | Dec 21 |
@@ -171,6 +185,7 @@
 | [Director of Security Engineering](https://cyberjobs.cc/jobs/director-of-security-engineering-623362bc23ed?src=github-jobs) | Everlywell | Remote (Austin, TX or Nationwide) | $220,000–$260,000/yr |  | Dec 17 |
 | [Chief Information Security Officer (CISO)](https://cyberjobs.cc/jobs/chief-information-security-officer-ciso-b300d1d24552?src=github-jobs) | Fortive | Remote, United States |  |  | Dec 17 |
 | [Staff Security Operations Engineer](https://cyberjobs.cc/jobs/staff-security-operations-engineer-db60b9ca2454?src=github-jobs) | Gravie | Remote | $201,000–$268,000/yr |  | Dec 17 |
+| [Security Architect - DevSecOps and Exposure Management Presales - Northeast region](https://cyberjobs.cc/jobs/security-architect-devsecops-and-exposure-management-presales-northeast-region-982990fe50d7?src=github-jobs) | GuidePoint Security | Remote |  | No visa sponsorship | Dec 17 |
 | [Service Provider and Cloud Security SE](https://cyberjobs.cc/jobs/service-provider-and-cloud-security-se-05eb52bc8931?src=github-jobs) | Hewlett Packard Enterprise | Remote (Herndon, Virginia, United States of America) | $178,500–$420,000/yr |  | Dec 17 |
 | [Senior Cloud Information Security Engineer](https://cyberjobs.cc/jobs/senior-cloud-information-security-engineer-6d1664f59ecf?src=github-jobs) | Highmark Health | Remote (PA, Working at Home - Pennsylvania; MD +3 more) | $94,200/yr |  | Dec 17 |
 | [Senior Security Engineer - Secure SDLC](https://cyberjobs.cc/jobs/senior-security-engineer-secure-sdlc-63c665d47aeb?src=github-jobs) | Highmark Health | Remote (PA, Working at Home - Pennsylvania; MD +3 more) | $102,700/yr |  | Dec 17 |
@@ -179,7 +194,7 @@
 | [Offensive Security Engineer, Agentic Tooling](https://cyberjobs.cc/jobs/offensive-security-engineer-agentic-tooling-33da404ff987?src=github-jobs) | Lumin Digital | Remote - United States | $170,000–$190,000/yr |  | Dec 17 |
 | [Security Software Engineer](https://cyberjobs.cc/jobs/security-software-engineer-86dc00c6c742?src=github-jobs) | Lumin Digital | Remote - United States | $170,000–$190,000/yr |  | Dec 17 |
 | [Cybersecurity Incident Response Lead](https://cyberjobs.cc/jobs/cybersecurity-incident-response-lead-aeeeb2ee48cd?src=github-jobs) | M&T Bank | Remote, USA | $116,400–$194,000/yr |  | Dec 17 |
-| [Information Security Engineer](https://cyberjobs.cc/jobs/information-security-engineer-80c4b8fcedd1?src=github-jobs) | Motion Recruitment | Remote (Tysons, United States) | $50–$55/hr | Public Trust, can be obtained | Dec 17 |
+| [Information Security Engineer](https://cyberjobs.cc/jobs/information-security-engineer-80c4b8fcedd1?src=github-jobs) | Motion Recruitment | Remote (Tysons, VA, United States) | $50–$55/hr | Public Trust, can be obtained | Dec 17 |
 | [Cyber Security Architect - TSIII - Digital and Technology Partners - Remote](https://cyberjobs.cc/jobs/cyber-security-architect-tsiii-digital-and-technology-partners-remote-eb4de34592b8?src=github-jobs) | Mount Sinai Health System | Remote (United States) | $113,011.58–$202,155.00/yr |  | Dec 17 |
 | [Senior Security Engineer (ISSO/Infrastructure)](https://cyberjobs.cc/jobs/senior-security-engineer-isso-infrastructure-35640ed5e00d?src=github-jobs) | Nava | Remote US | $135,900–$153,000/yr | Clearance | Dec 17 |
 | [Security Engineer, Security Incident Response Team (AppSec Focused)](https://cyberjobs.cc/jobs/security-engineer-security-incident-response-team-appsec-focused-f11c755e2f71?src=github-jobs) | Netflix | Remote, United States | $400,000–$680,000/yr |  | Dec 17 |
@@ -238,7 +253,9 @@
 | [Senior Cybersecurity Analyst Tenable & VM](https://cyberjobs.cc/jobs/senior-cybersecurity-analyst-tenable-vm-9114dd9ecabd?src=github-jobs) | Cherokee Federal | Remote (United States) | $145,000–$150,000/yr |  | Dec 15 |
 | [Senior Security Analyst](https://cyberjobs.cc/jobs/senior-security-analyst-6e50956289c3?src=github-jobs) | Cherokee Federal | Remote (United States) | $153,000–$160,000/yr |  | Dec 15 |
 | [Principal Security Engineer - API Security](https://cyberjobs.cc/jobs/principal-security-engineer-api-security-7f5edc6f5f42?src=github-jobs) | Citizens Bank | Remote (United States) |  | No visa sponsorship | Dec 15 |
+| [Senior Engineer - Information Security](https://cyberjobs.cc/jobs/senior-engineer-information-security-d86bc59b759c?src=github-jobs) | Commvault | Remote (United States) | $72,250–$156,400/yr |  | Dec 15 |
 | [Cloud Incident Response Consultant (Remote)](https://cyberjobs.cc/jobs/cloud-incident-response-consultant-remote-0204758f96d1?src=github-jobs) | CrowdStrike | Remote (USA - Remote) | $95,000–$140,000/yr |  | Dec 15 |
+| [Principal AI Security Scientist (Remote)](https://cyberjobs.cc/jobs/principal-ai-security-scientist-remote-63a21b8121e8?src=github-jobs) | CrowdStrike | Remote (USA - Remote) | $195,000–$310,000/yr |  | Dec 15 |
 | [Sr. AI Security Scientist II (Remote)](https://cyberjobs.cc/jobs/sr-ai-security-scientist-ii-remote-a22ce3cd8097?src=github-jobs) | CrowdStrike | Remote (USA - Remote) | $160,000–$260,000/yr |  | Dec 15 |
 | [Cyber Solutions Architect](https://cyberjobs.cc/jobs/cyber-solutions-architect-e994acc1aed5?src=github-jobs) | Darktrace | Remote (Toronto Office; Home Office - US) |  |  | Dec 15 |
 | [Senior Manager, Security Operations](https://cyberjobs.cc/jobs/senior-manager-security-operations-acf49cb1998c?src=github-jobs) | Delinea | Remote (U.S. Remote) | $190,000–$225,000/yr |  | Dec 15 |
@@ -289,30 +306,15 @@
 | [Production Support Engineer – Enterprise Cryptography Platforms](https://cyberjobs.cc/jobs/production-support-engineer-enterprise-cryptography-platforms-fe2282d29cec?src=github-jobs) | New Era Technology | Remote (North America) | $80–$110/hr |  | Dec 14 |
 | [Lead Information Security Engineer, Insider Threat](https://cyberjobs.cc/jobs/lead-information-security-engineer-insider-threat-f12cbbef5885?src=github-jobs) | Nike | Remote (Beaverton, Oregon) | $126,700/yr |  | Dec 14 |
 | [Senior Network Security Engineer](https://cyberjobs.cc/jobs/senior-network-security-engineer-94365957a0bc?src=github-jobs) | Onebrief | Remote (United States \| Remote) | $180,000–$220,000/yr |  | Dec 14 |
-| [Senior Security Analyst](https://cyberjobs.cc/jobs/senior-security-analyst-3b364a91e5bd?src=github-jobs) | Onebrief | Remote (United States \| Remote) | $180,000–$220,000/yr |  | Dec 14 |
-| [IT & Security Engineer](https://cyberjobs.cc/jobs/it-security-engineer-7e397c79fb55?src=github-jobs) | People Data Labs | Remote | $150,000–$170,000/yr |  | Dec 14 |
-| [Senior Information Systems Engineer (Endpoint Security & C&A)](https://cyberjobs.cc/jobs/senior-information-systems-engineer-endpoint-security-c-a-98ecf912923a?src=github-jobs) | RIVA Solutions | Remote (Reston, VA (Remote)) | $95,000–$110,000/yr | Public Trust, can be obtained | Dec 14 |
-| [Staff Security Engineer](https://cyberjobs.cc/jobs/staff-security-engineer-880a2aa7a4ce?src=github-jobs) | Socket | Remote (United States) |  |  | Dec 14 |
-| [Security Operations Engineer](https://cyberjobs.cc/jobs/security-operations-engineer-23c9234449cf?src=github-jobs) | Tailscale | Remote (United States) | $163,000–$204,000/yr |  | Dec 14 |
-| [Enterprise Security Engineer](https://cyberjobs.cc/jobs/enterprise-security-engineer-526dfa6ed7e6?src=github-jobs) | TRM Labs | Remote (United States) | $200,000–$250,000/yr |  | Dec 14 |
-| [Information Security Officer - Remote](https://cyberjobs.cc/jobs/information-security-officer-remote-105738b00d6b?src=github-jobs) | UnitedHealth Group | Remote (Eden Prairie, MN, United States; Remote) | $91,700–$163,700/yr | Top Secret, can be obtained | Dec 14 |
-| [Staff Security Operations Engineer, Detection & Response](https://cyberjobs.cc/jobs/staff-security-operations-engineer-detection-response-a02f4b9955d9?src=github-jobs) | You.com | Remote (San Francisco (Remote)) | $250,000–$300,000/yr |  | Dec 14 |
-| [Manager, Threat Intelligence Enablement](https://cyberjobs.cc/jobs/manager-threat-intelligence-enablement-1c3d3fde4954?src=github-jobs) | Dragos | Remote (United States) | $175,000/yr |  | Dec 13 |
-| [IAM Senior Engineer Public Key Infrastructure (PKI)](https://cyberjobs.cc/jobs/iam-senior-engineer-public-key-infrastructure-pki-4e01d11f72bd?src=github-jobs) | Hewlett Packard Enterprise | Remote (Frisco, Texas, United States of America) | $126,500–$290,500/yr |  | Dec 13 |
-| [Principal Cybersecurity - Threat Hunter (Government)](https://cyberjobs.cc/jobs/principal-cybersecurity-threat-hunter-government-859ced4d8f4b?src=github-jobs) | AT&T | Remote (Chantilly, Virginia) | $130,700–$205,000/yr | TS/SCI with polygraph, held already | Dec 12 |
-| [Senior Security Solution Specialist](https://cyberjobs.cc/jobs/senior-security-solution-specialist-a3ff624812a9?src=github-jobs) | Cohesity | Remote (San Francisco, CA - USA (Office)) | $270,000–$300,000/yr |  | Dec 12 |
-| [Senior Security Solution Specialist (CO/AZ)](https://cyberjobs.cc/jobs/senior-security-solution-specialist-co-az-38b33f33a7c9?src=github-jobs) | Cohesity | Remote (Denver Metro Area - Colorado - USA (Remote); Phoeni… | $240,000–$300,000/yr |  | Dec 12 |
-| [Senior Security Engineer (SSE/SASE) - Northeast region (Remote)](https://cyberjobs.cc/jobs/senior-security-engineer-sse-sase-northeast-region-remote-09cffff22ab1?src=github-jobs) | GuidePoint Security | Remote |  | No visa sponsorship | Dec 12 |
-| [Senior Product Security Engineer](https://cyberjobs.cc/jobs/senior-product-security-engineer-b4028f72ed61?src=github-jobs) | Virtuous | Remote, USA |  |  | Dec 12 |
-| [Cyber Security Program Lead](https://cyberjobs.cc/jobs/cyber-security-program-lead-e121c0b4a78f?src=github-jobs) | Accenture Federal Services | Remote (Washington, DC) | $109,500–$194,700/yr | Clearance, can be obtained; No visa sponsorship | Dec 11 |
-| [SAP Payroll Success Factors Security Support](https://cyberjobs.cc/jobs/sap-payroll-success-factors-security-support-63dee0e3a9d3?src=github-jobs) | Accenture Federal Services | Remote (Washington, DC) | $91,700–$178,700/yr | Clearance, can be obtained; No visa sponsorship | Dec 11 |
 
 The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/remote-cybersecurity-jobs?src=github-jobs).
 
-## Canada (184)
+## Canada (182)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Senior Incident Response Engagement Manager](https://cyberjobs.cc/jobs/senior-incident-response-engagement-manager-ad20536067bd?src=github-jobs) | Arctic Wolf | Remote, United States; Remote, Canada | $130,200–$240,000/yr |  | Dec 29 |
+| [Specialist III-IC Information Security Consulting](https://cyberjobs.cc/jobs/specialist-iii-ic-information-security-consulting-b73d139c0f50?src=github-jobs) | BMO | REMOTE/TELETRAVAIL, ON +2 more | $70,000–$150,000/yr |  | Dec 29 |
 | [Senior Technical Program Manager, Cybersecurity](https://cyberjobs.cc/jobs/senior-technical-program-manager-cybersecurity-c589d392f616?src=github-jobs) | Marqeta | Remote - Canada | CAD 107,100–133,900/yr |  | Dec 28 |
 | [Cyber Defense Engineer](https://cyberjobs.cc/jobs/cyber-defense-engineer-cddfe46547dc?src=github-jobs) | BeyondTrust | Remote United States \| Remote Canada |  |  | Dec 23 |
 | [Offensive Security Engineer](https://cyberjobs.cc/jobs/offensive-security-engineer-dcf1e70679d8?src=github-jobs) | Censys | Remote (US/Canada) | $205,000–$250,000/yr |  | Dec 23 |
@@ -354,7 +356,6 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Senior Security & Systems Engineer](https://cyberjobs.cc/jobs/senior-security-systems-engineer-d0fcd14a1777?src=github-jobs) | Tonal | Remote (Toronto, ON) | CAD 140,000–175,000/yr |  | Dec 8 |
 | [DevSecOps Engineer \| Protein Metrics](https://cyberjobs.cc/jobs/devsecops-engineer-protein-metrics-13cefa1b9706?src=github-jobs) | Dotmatics | Remote - Canada |  |  | Dec 7 |
 | [Staff Security Engineer, IAM](https://cyberjobs.cc/jobs/staff-security-engineer-iam-fe99b311d27e?src=github-jobs) | GitLab | Remote, Canada; Remote, United States | $168,000–$238,000/yr |  | Dec 7 |
-| [Cybersecurity Specialist](https://cyberjobs.cc/jobs/cybersecurity-specialist-170baf0da404?src=github-jobs) | Technitask | Remote (Winnipeg (Remote)) | CAD 80–100/hr |  | Dec 7 |
 | [Vice President, Information Security \*Newly Relisted Remote\*](https://cyberjobs.cc/jobs/vice-president-information-security-newly-relisted-remote-5d408c002853?src=github-jobs) | Docebo | Remote USA |  |  | Dec 5 |
 | [Staff Cloud Security Engineer](https://cyberjobs.cc/jobs/staff-cloud-security-engineer-50655288ed56?src=github-jobs) | Serve Robotics | Remote (USA (remote)) | $210,000–$250,000/yr |  | Dec 5 |
 | [Staff Information Security Engineer](https://cyberjobs.cc/jobs/staff-information-security-engineer-d6f7f02290c8?src=github-jobs) | Serve Robotics | Remote (USA (remote)) | $210,000–$250,000/yr |  | Dec 5 |
@@ -387,7 +388,6 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Principal Incident Response Forensics Analyst](https://cyberjobs.cc/jobs/principal-incident-response-forensics-analyst-126672be3502?src=github-jobs) | Arctic Wolf | Remote, United States; Remote, Canada | $86,000–$269,700/yr |  | Nov 23 |
 | [Senior Incident Response Forensic Analyst](https://cyberjobs.cc/jobs/senior-incident-response-forensic-analyst-79a1ab538b33?src=github-jobs) | Arctic Wolf | Remote, United States; Remote, Canada | $86,000–$269,700/yr |  | Nov 23 |
 | [Cyber Security Analyst](https://cyberjobs.cc/jobs/cyber-security-analyst-df77bbe3c202?src=github-jobs) | Megaport | Remote (Vancouver) |  |  | Nov 23 |
-| [Senior Backend Engineer, Identity and Access Management](https://cyberjobs.cc/jobs/senior-backend-engineer-identity-and-access-management-94dd531b95e1?src=github-jobs) | ClickUp | Remote (Canada) | $160,000–$210,000/yr | No visa sponsorship | Nov 20 |
 | [Manager, Incident Response](https://cyberjobs.cc/jobs/manager-incident-response-ad834f99cefd?src=github-jobs) | Kroll | Remote (Canada) | CAD 150,000–175,000/yr |  | Nov 20 |
 | [Software Engineer, Application Security (all levels)](https://cyberjobs.cc/jobs/software-engineer-application-security-all-levels-1f906f01ae5d?src=github-jobs) | Render | Remote (SF or Remote (US/Canada)) | $170,000–$290,000/yr |  | Nov 20 |
 | [Senior Security Engineer (Data Security)](https://cyberjobs.cc/jobs/senior-security-engineer-data-security-de559dbbd7ad?src=github-jobs) | ResMed | Remote (CA Canada (ResMed Halifax - Remote)) |  |  | Nov 20 |
@@ -418,7 +418,6 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Senior Security Engineer, AI Security](https://cyberjobs.cc/jobs/senior-security-engineer-ai-security-e9641885a956?src=github-jobs) | Dropbox | Remote - Canada: Select locations | CAD 205,700–278,300/yr |  | Nov 10 |
 | [SOC Security Architect, Principal](https://cyberjobs.cc/jobs/soc-security-architect-principal-48eb3fbfe0c0?src=github-jobs) | Positron AI | Remote (United States), Canada | $200,000–$350,000/yr | No visa sponsorship | Nov 10 |
 | [Senior Security Engineer - Insider Threat](https://cyberjobs.cc/jobs/senior-security-engineer-insider-threat-17baf26bf2f5?src=github-jobs) | Affirm | Remote Canada | CAD 153,000–213,000/yr |  | Nov 6 |
-| [Principal DevSecOps Developer](https://cyberjobs.cc/jobs/principal-devsecops-developer-a699a6fbbb21?src=github-jobs) | Upgrade | Remote (Canada (Remote)) | CAD 170,000–240,000/yr |  | Nov 6 |
 | [Security Software Engineer](https://cyberjobs.cc/jobs/security-software-engineer-1f366b270854?src=github-jobs) | Tailscale | Remote (Canada) | CAD 218,420–302,840/yr |  | Nov 5 |
 | [Senior Director, Product Security](https://cyberjobs.cc/jobs/senior-director-product-security-eb2445a5f0ea?src=github-jobs) | 1Password | Remote (United States \| Canada) | $272,000–$408,000/yr |  | Nov 4 |
 | [Staff Security Engineer](https://cyberjobs.cc/jobs/staff-security-engineer-297af2cddb23?src=github-jobs) | Trolley | Remote (Canada) | CAD 162,000/yr |  | Nov 4 |
@@ -477,7 +476,6 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Senior Application Security Engineer](https://cyberjobs.cc/jobs/senior-application-security-engineer-0045017d1f83?src=github-jobs) | Forward Financing | Remote - Alberta, Canada | $145,000–$183,000/yr |  | Sep 1 |
 | [Senior Director, Information Security and Compliance](https://cyberjobs.cc/jobs/senior-director-information-security-and-compliance-4ff3c56d2186?src=github-jobs) | Foundant | Remote (Canada, Remote (United States)) |  |  | Aug 27 |
 | [Senior Software Engineer, Security](https://cyberjobs.cc/jobs/senior-software-engineer-security-fee9f57cb055?src=github-jobs) | Super.com | Remote (Canada) | $132,000–$192,000/yr |  | Aug 26 |
-| [Software Engineer, Enterprise Security](https://cyberjobs.cc/jobs/software-engineer-enterprise-security-c471dd13102b?src=github-jobs) | Warp | Remote within US & Canada | $230,000–$290,000/yr |  | Aug 26 |
 | [Security Operations Analyst II](https://cyberjobs.cc/jobs/security-operations-analyst-ii-86119b34e264?src=github-jobs) | AlphaSense | Remote (- Vancouver Office; Remote - Canada) | CAD 65,000–90,000/yr |  | Aug 20 |
 | [Senior Security Engineer, Device/Hardware](https://cyberjobs.cc/jobs/senior-security-engineer-device-hardware-1738ff7f5e63?src=github-jobs) | Motive | Remote (Canada - Remote) | CAD 150,000–200,000/yr |  | Aug 14 |
 | [Staff Security Engineer, Walrus](https://cyberjobs.cc/jobs/staff-security-engineer-walrus-c5ee91ebcf4c?src=github-jobs) | Mysten Labs | Remote (USA (Remote)) | $180,000–$264,000/yr |  | Aug 13 |
@@ -498,10 +496,12 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Machine Learning Manager, Security & Research](https://cyberjobs.cc/jobs/machine-learning-manager-security-research-2f8400783532?src=github-jobs) | Intuition Machines | Remote (Buenos Aires, Buenos Aires +3 more) |  |  | Jul 1 |
 | [Cyber Defender (SOC Analyst)](https://cyberjobs.cc/jobs/cyber-defender-soc-analyst-f66d851f9fad?src=github-jobs) | Ontinue | Remote (London, Greater London, United Kingdom) |  |  | Oct 3 |
 
-## United Kingdom and Ireland (209)
+## United Kingdom and Ireland (211)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Senior Security Engineer - Detection & Response (m/f/x)](https://cyberjobs.cc/jobs/senior-security-engineer-detection-response-m-f-x-55a4f7422e2a?src=github-jobs) | FINN | Remote (Europe) | EUR 81,000–94,000/yr |  | Dec 29 |
+| [Head of CISO Strategy & Operations](https://cyberjobs.cc/jobs/head-of-ciso-strategy-operations-9597af8941c2?src=github-jobs) | WTW | Remote (Stamford, CT +2 more) | $180,000–$250,000/yr |  | Dec 29 |
 | [Offensive Security Manager (Hive Leader) - UK / Europe](https://cyberjobs.cc/jobs/offensive-security-manager-hive-leader-uk-europe-452ed86b6884?src=github-jobs) | CovertSwarm | Remote (United Kingdom) |  |  | Dec 28 |
 | [Security Researcher - Rapid Response](https://cyberjobs.cc/jobs/security-researcher-rapid-response-50a656d59d11?src=github-jobs) | Censys | Remote (EMEA) | $125,000–$150,000/yr |  | Dec 23 |
 | [Principal AI Security Consultant](https://cyberjobs.cc/jobs/principal-ai-security-consultant-f623803ca9a9?src=github-jobs) | ControlPlane | Remote and/or London (right to work in UK or EU required) |  |  | Dec 23 |
@@ -533,7 +533,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Senior Threat Detection Specialist](https://cyberjobs.cc/jobs/senior-threat-detection-specialist-359fef716891?src=github-jobs) | Computershare | Remote (Edinburgh, United Kingdom; Bristol, United Kingdom) |  |  | Dec 14 |
 | [Threat Detection Specialist](https://cyberjobs.cc/jobs/threat-detection-specialist-968cad6024c5?src=github-jobs) | Computershare | Remote (Edinburgh, United Kingdom) |  |  | Dec 14 |
 | [Vulnerability Remediation Management Analyst](https://cyberjobs.cc/jobs/vulnerability-remediation-management-analyst-f2e474861c46?src=github-jobs) | Computershare | Remote (Edinburgh, United Kingdom; Bristol, United Kingdom) |  |  | Dec 14 |
-| [Senior Consultant: DFIR](https://cyberjobs.cc/jobs/senior-consultant-dfir-3b5a58fc5e39?src=github-jobs) | Cyderes | Remote (Reading, UK) | GBP 85,000–100,000/yr |  | Dec 14 |
+| [Senior Consultant: DFIR](https://cyberjobs.cc/jobs/senior-consultant-dfir-3b5a58fc5e39?src=github-jobs) | Cyderes | Remote (United Kingdom) | GBP 85,000–100,000/yr |  | Dec 14 |
 | [Senior Sales Engineer / Solutions Architect – Cybersecurity](https://cyberjobs.cc/jobs/senior-sales-engineer-solutions-architect-cybersecurity-c98c9fd2561e?src=github-jobs) | Cyderes | Remote (Reading, UK) | GBP 100,000–120,000/yr |  | Dec 14 |
 | [Senior Cyber Incident Response Analyst](https://cyberjobs.cc/jobs/senior-cyber-incident-response-analyst-118ea2f840e8?src=github-jobs) | Integrity360 | Remote (Stockholm, Sweden) |  | No visa sponsorship | Dec 14 |
 | [Senior Systems Security Engineer](https://cyberjobs.cc/jobs/senior-systems-security-engineer-08952ad5b5b0?src=github-jobs) | Volta | Remote (United Kingdom - Remote) |  |  | Dec 14 |
@@ -611,7 +611,6 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Mobile Security Engineer - RASP](https://cyberjobs.cc/jobs/mobile-security-engineer-rasp-f31c621ab243?src=github-jobs) | Ditto | Remote (United Kingdom) |  |  | Nov 13 |
 | [Application Security Engineer - Agents platform](https://cyberjobs.cc/jobs/application-security-engineer-agents-platform-976e25d57967?src=github-jobs) | ElevenLabs | Remote (United Kingdom) |  |  | Nov 13 |
 | [Field CISO](https://cyberjobs.cc/jobs/field-ciso-98221d138209?src=github-jobs) | Illumio | Remote (United Kingdom) | GBP 133,000–159,000/yr |  | Nov 13 |
-| [Security Engineer \*EU/UK remote\* (m/f/d)](https://cyberjobs.cc/jobs/security-engineer-eu-uk-remote-m-f-d-1b28ed0b29bf?src=github-jobs) | Pliant | Remote (European Union) |  |  | Nov 13 |
 | [Compliance & Security Lead](https://cyberjobs.cc/jobs/compliance-security-lead-d1034e5772fa?src=github-jobs) | Trigger.dev | Remote or Hybrid UK |  |  | Nov 13 |
 | [Security Advisor II, Falcon Complete](https://cyberjobs.cc/jobs/security-advisor-ii-falcon-complete-726a04fb2589?src=github-jobs) | CrowdStrike | Remote (United Kingdom - Remote; Ireland - Remote) |  |  | Nov 12 |
 | [Senior Governance, Risk, and Compliance (GRC) Specialist](https://cyberjobs.cc/jobs/senior-governance-risk-and-compliance-grc-specialist-4ee87ed1bdec?src=github-jobs) | Glia | Remote (Estonia - Remote) |  |  | Nov 12 |
@@ -635,6 +634,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Member of Technical Staff, Security](https://cyberjobs.cc/jobs/member-of-technical-staff-security-3d30ab5ea42e?src=github-jobs) | Cohere | Remote (Toronto) | $160,000–$260,000/yr |  | Oct 31 |
 | [Director Analyst, Audit Planning, Risk Coverage & IT Audit (Remote EU)](https://cyberjobs.cc/jobs/director-analyst-audit-planning-risk-coverage-it-audit-remote-eu-b96ccd9b7dc1?src=github-jobs) | Gartner | Remote - United Kingdom; Remote - Ireland |  |  | Oct 30 |
 | [Security Engineer (EU Remote)](https://cyberjobs.cc/jobs/security-engineer-eu-remote-26dab1d5d26a?src=github-jobs) | Gurobi | Remote (Germany, Spain, United Kingdom) |  |  | Oct 30 |
+| [Lead Security Engineer](https://cyberjobs.cc/jobs/lead-security-engineer-37c110ba661a?src=github-jobs) | Buffer | Remote | $192,000–$238,933/yr |  | Oct 29 |
 | [Senior Data Security Engineer (DLP and Information Protection)](https://cyberjobs.cc/jobs/senior-data-security-engineer-dlp-and-information-protection-7f1c9b109e76?src=github-jobs) | Deciphex | Remote (Ireland or UK, Ireland) |  | No visa sponsorship | Oct 28 |
 | [Staff Product Security Engineer](https://cyberjobs.cc/jobs/staff-product-security-engineer-764d3f7908e9?src=github-jobs) | Doxy.me | Remote (Poland) |  |  | Oct 28 |
 | [Senior DevSecOps Engineer](https://cyberjobs.cc/jobs/senior-devsecops-engineer-d3a64ca517e1?src=github-jobs) | JustMarkets | Remote (Europe) |  |  | Oct 27 |
@@ -712,13 +712,14 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Cyber Defender (SOC Analyst)](https://cyberjobs.cc/jobs/cyber-defender-soc-analyst-f66d851f9fad?src=github-jobs) | Ontinue | Remote (London, Greater London, United Kingdom) |  |  | Oct 3 |
 | [Engineering Manager for IAM (Identity and Access Management)](https://cyberjobs.cc/jobs/engineering-manager-for-iam-identity-and-access-management-ac247059fedc?src=github-jobs) | Canonical | Remote (Home based - EMEA) |  |  | May 20 |
 
-## Europe (335)
+## Europe (338)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Security Engineer - Purple team](https://cyberjobs.cc/jobs/security-engineer-purple-team-f295b87c85e2?src=github-jobs) | Alan | Remote (Anywhere in France, Belgium, Spain) |  |  | Dec 29 |
 | [Browser Vulnerability Specialist](https://cyberjobs.cc/jobs/browser-vulnerability-specialist-6adc590335ac?src=github-jobs) | Dataflow Security | Remote (Bassano del Grappa, Vicenza +5 more) |  |  | Dec 29 |
-| [Compliance Operations Specialist, Bug Bounty](https://cyberjobs.cc/jobs/compliance-operations-specialist-bug-bounty-99ceaa0ee6aa?src=github-jobs) | Dataflow Security | Remote (Bassano del Grappa, Vicenza +3 more) |  |  | Dec 29 |
 | [Web Application Vulnerability Specialist](https://cyberjobs.cc/jobs/web-application-vulnerability-specialist-5ed082b0d26a?src=github-jobs) | Dataflow Security | Remote (Bassano del Grappa, Vicenza +5 more) |  |  | Dec 29 |
+| [Senior Security Engineer - Detection & Response (m/f/x)](https://cyberjobs.cc/jobs/senior-security-engineer-detection-response-m-f-x-55a4f7422e2a?src=github-jobs) | FINN | Remote (Europe) | EUR 81,000–94,000/yr |  | Dec 29 |
 | [Senior Infrastructure Security Engineer](https://cyberjobs.cc/jobs/senior-infrastructure-security-engineer-778ac208531b?src=github-jobs) | Filigran | Remote (France) |  |  | Dec 28 |
 | [Threat Researcher](https://cyberjobs.cc/jobs/threat-researcher-23d4858b40cb?src=github-jobs) | SOCRadar | Remote (Spain) |  |  | Dec 25 |
 | [Security Researcher - Rapid Response](https://cyberjobs.cc/jobs/security-researcher-rapid-response-50a656d59d11?src=github-jobs) | Censys | Remote (EMEA) | $125,000–$150,000/yr |  | Dec 23 |
@@ -730,6 +731,8 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-f98a078d726a?src=github-jobs) | Unleash | Remote |  |  | Dec 23 |
 | [AI Security Manager / Senior Manager \| Generative AI & Cybersecurity](https://cyberjobs.cc/jobs/ai-security-manager-senior-manager-generative-ai-cybersecurity-28d9ec793ea6?src=github-jobs) | Accenture | Remote (Madrid, Torre Chamartin) |  |  | Dec 22 |
 | [Cybersecurity IAM Manager](https://cyberjobs.cc/jobs/cybersecurity-iam-manager-4432ff55533b?src=github-jobs) | Accenture | Remote (Madrid, Torre Chamartin) |  |  | Dec 22 |
+| [Cloud Security Engineer - Infrastructure as Code](https://cyberjobs.cc/jobs/cloud-security-engineer-infrastructure-as-code-70a187a9557a?src=github-jobs) | InventYOU AB | Remote (Greece) |  |  | Dec 22 |
+| [Cybersecurity Forward Deployed Engineer - Agentic Security Platforms](https://cyberjobs.cc/jobs/cybersecurity-forward-deployed-engineer-agentic-security-platforms-684de3fe0da6?src=github-jobs) | InventYOU AB | Remote (Athens, Attica +3 more) |  |  | Dec 22 |
 | [Security GRC Specialist m/f/d](https://cyberjobs.cc/jobs/security-grc-specialist-m-f-d-09aa443df8ba?src=github-jobs) | SAP Fioneer | Remote (Germany) |  |  | Dec 22 |
 | [Incident Response Forensics Analyst (all genders)](https://cyberjobs.cc/jobs/incident-response-forensics-analyst-all-genders-0331508df88c?src=github-jobs) | Arctic Wolf | Remote, Germany |  |  | Dec 21 |
 | [Administrador/a de Seguridad Mainframe z/OS (RACF)](https://cyberjobs.cc/jobs/administrador-a-de-seguridad-mainframe-z-os-racf-0558db521cfa?src=github-jobs) | CONVOTIS Iberia | Remote (Alicante, Spain; Madrid +3 more) |  |  | Dec 21 |
@@ -740,6 +743,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [System Administrator (IT & Security Operations)](https://cyberjobs.cc/jobs/system-administrator-it-security-operations-514e84380eb3?src=github-jobs) | Zeely | Remote |  |  | Dec 21 |
 | [Staff Security Engineer](https://cyberjobs.cc/jobs/staff-security-engineer-8b2547ded98e?src=github-jobs) | WorkMotion | Remote (Romania; Bulgaria; Croatia; Poland; Czechia; Hungar… |  |  | Dec 20 |
 | [CISO & Security Evangelist](https://cyberjobs.cc/jobs/ciso-security-evangelist-6b576397e771?src=github-jobs) | Valis | Remote (United Kingdom) |  |  | Dec 19 |
+| [Security Architect II with French](https://cyberjobs.cc/jobs/security-architect-ii-with-french-10db7c03176a?src=github-jobs) | Akamai | Remote (Poland) |  |  | Dec 18 |
 | [SOC Analyst L1 (N1) (100% Remoto)](https://cyberjobs.cc/jobs/soc-analyst-l1-n1-100-remoto-6960f6e3f635?src=github-jobs) | knowmad mood | Remote (Madrid, Spain) |  |  | Dec 18 |
 | [SOC Analyst L2 (N2) (100% Remoto)](https://cyberjobs.cc/jobs/soc-analyst-l2-n2-100-remoto-7d165704fa55?src=github-jobs) | knowmad mood | Remote (Madrid, Spain) |  |  | Dec 18 |
 | [Member of Technical Staff (Detection & Response Engineer)](https://cyberjobs.cc/jobs/member-of-technical-staff-detection-response-engineer-e8bbee1482e9?src=github-jobs) | Perplexity | Remote (United States) | $220,000–$405,000/yr |  | Dec 18 |
@@ -799,7 +803,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Técnico/a Seguridad Perimetral Senior](https://cyberjobs.cc/jobs/tecnico-a-seguridad-perimetral-senior-41fdb99800d9?src=github-jobs) | Logicalis Spain | Remote (Madrid, Spain) |  |  | Dec 10 |
 | [Senior Data Engineer (Cybersecurity)](https://cyberjobs.cc/jobs/senior-data-engineer-cybersecurity-38312e208ab4?src=github-jobs) | Sigma Software | Remote, Poland |  |  | Dec 10 |
 | [(Senior) Security Analyst (gn) - Analyse & Automatisierung](https://cyberjobs.cc/jobs/senior-security-analyst-gn-analyse-automatisierung-0200878596c9?src=github-jobs) | The Quality Group | remote, Germany |  |  | Dec 10 |
-| [Senior Security Analyst](https://cyberjobs.cc/jobs/senior-security-analyst-37d826df4c3d?src=github-jobs) | VFX Financial | Remote (Portimão, Portugal) |  |  | Dec 10 |
+| [Security Analyst](https://cyberjobs.cc/jobs/security-analyst-37d826df4c3d?src=github-jobs) | VFX Financial | Remote (Portimão, Portugal) |  |  | Dec 10 |
 | [Vulnerability Management Analyst \| Cybersecurity ⭐](https://cyberjobs.cc/jobs/vulnerability-management-analyst-cybersecurity-e180edbcff2c?src=github-jobs) | Accenture | Remote (Madrid, Torre Chamartin) |  |  | Dec 9 |
 | [Lead Blockchain Security Engineer, Product Security](https://cyberjobs.cc/jobs/lead-blockchain-security-engineer-product-security-a9389269d85c?src=github-jobs) | Circle | Remote (London - remote first in UK; Switzerland; Spain) |  |  | Dec 9 |
 | [AI Staff Application Security Engineer \| UK \| Remote](https://cyberjobs.cc/jobs/ai-staff-application-security-engineer-uk-remote-dfc917e5aa72?src=github-jobs) | Grafana Labs | Remote (United Kingdom (Remote)) |  |  | Dec 9 |
@@ -855,7 +859,6 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Cloud DevSecOps Engineer – Kubernetes & Automation (m/w/d)](https://cyberjobs.cc/jobs/cloud-devsecops-engineer-kubernetes-automation-m-w-d-aac4c90b4fd9?src=github-jobs) | virtual7 | Remote (Bonn, Nordrhein-Westfalen, Germany) |  |  | Nov 26 |
 | [Cloud DevSecOps Engineer – Kubernetes & Golang (m/w/d)](https://cyberjobs.cc/jobs/cloud-devsecops-engineer-kubernetes-golang-m-w-d-d6c651538cc0?src=github-jobs) | virtual7 | Remote (Bonn, Nordrhein-Westfalen, Germany) |  |  | Nov 26 |
 | [Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)](https://cyberjobs.cc/jobs/cloud-devsecops-engineer-software-supply-chain-security-m-w-d-2c00c5e8ebe2?src=github-jobs) | virtual7 | Remote (Bonn, Nordrhein-Westfalen, Germany) |  |  | Nov 26 |
-| [Cloud Cybersecurity Engineer](https://cyberjobs.cc/jobs/cloud-cybersecurity-engineer-2a06776f84af?src=github-jobs) | 3Y Health | Remote |  |  | Nov 25 |
 | [Cybersecurity Engineer](https://cyberjobs.cc/jobs/cybersecurity-engineer-67b30bce0bad?src=github-jobs) | FeverUp | Remote Spain |  |  | Nov 25 |
 | [GRC Engineer](https://cyberjobs.cc/jobs/grc-engineer-49edc72b80d3?src=github-jobs) | FeverUp | Remote Spain |  |  | Nov 25 |
 | [Senior Infrastructure (Cloud) Security Engineer](https://cyberjobs.cc/jobs/senior-infrastructure-cloud-security-engineer-22fec2faaa09?src=github-jobs) | Nebius | Remote - Europe |  |  | Nov 25 |
@@ -892,7 +895,6 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Security Culture & Engagement Analyst (f/m)](https://cyberjobs.cc/jobs/security-culture-engagement-analyst-f-m-3d1f64f68597?src=github-jobs) | Jabil | Remote - Poland; HUN - Remote |  |  | Nov 13 |
 | [Técnico/a Seguridad Perimetral](https://cyberjobs.cc/jobs/tecnico-a-seguridad-perimetral-0ba45d96dfdf?src=github-jobs) | Logicalis Spain | Remote (Barcelona, Spain) |  |  | Nov 13 |
 | [Security Compliance Analyst](https://cyberjobs.cc/jobs/security-compliance-analyst-7f4f16136d7e?src=github-jobs) | Masabi | Remote (Romania) |  |  | Nov 13 |
-| [Security Engineer \*EU/UK remote\* (m/f/d)](https://cyberjobs.cc/jobs/security-engineer-eu-uk-remote-m-f-d-1b28ed0b29bf?src=github-jobs) | Pliant | Remote (European Union) |  |  | Nov 13 |
 | [Senior Governance, Risk, and Compliance (GRC) Specialist](https://cyberjobs.cc/jobs/senior-governance-risk-and-compliance-grc-specialist-4ee87ed1bdec?src=github-jobs) | Glia | Remote (Estonia - Remote) |  |  | Nov 12 |
 | [Domain Consultant - Next-Gen Trust Security](https://cyberjobs.cc/jobs/domain-consultant-next-gen-trust-security-d8339b7c09e8?src=github-jobs) | Palo Alto Networks | Remote (Office - Switzerland - Zurich; Remote - Switzerland… |  | No visa sponsorship | Nov 12 |
 | [Senior Incident Response Forensics Analyst](https://cyberjobs.cc/jobs/senior-incident-response-forensics-analyst-70f4adab14e5?src=github-jobs) | Arctic Wolf | Remote, United Kingdom |  |  | Nov 11 |
@@ -929,6 +931,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Security Engineer (EU Remote)](https://cyberjobs.cc/jobs/security-engineer-eu-remote-26dab1d5d26a?src=github-jobs) | Gurobi | Remote (Germany, Spain, United Kingdom) |  |  | Oct 30 |
 | [Security Engineer (100% remoto)](https://cyberjobs.cc/jobs/security-engineer-100-remoto-8790fbb4e46f?src=github-jobs) | Logicalis Spain | Remote (Madrid, Spain) |  |  | Oct 30 |
 | [Senior Consultant, Penetration Testing (Unit 42)](https://cyberjobs.cc/jobs/senior-consultant-penetration-testing-unit-42-4202a0b39a99?src=github-jobs) | Palo Alto Networks | Remote (Madrid, Spain) |  | Sponsors visas | Oct 30 |
+| [Lead Security Engineer](https://cyberjobs.cc/jobs/lead-security-engineer-37c110ba661a?src=github-jobs) | Buffer | Remote | $192,000–$238,933/yr |  | Oct 29 |
 | [Senior Incident Response Analyst](https://cyberjobs.cc/jobs/senior-incident-response-analyst-861deec71c58?src=github-jobs) | Sophos | Remote (India) |  |  | Oct 29 |
 | [Staff Product Security Engineer](https://cyberjobs.cc/jobs/staff-product-security-engineer-764d3f7908e9?src=github-jobs) | Doxy.me | Remote (Poland) |  |  | Oct 28 |
 | [Operations Manager, IT & Security](https://cyberjobs.cc/jobs/operations-manager-it-security-80e1e67cea7b?src=github-jobs) | Joko | Remote (Paris) | EUR 41,200–79,800/yr |  | Oct 27 |
@@ -1013,13 +1016,10 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Offensive Security Lead](https://cyberjobs.cc/jobs/offensive-security-lead-f78823b2aa67?src=github-jobs) | Nebius | Remote - Europe |  |  | Jul 15 |
 | [Senior Platform Security Engineer - AI Resilience & Security Enhancements (Contract)](https://cyberjobs.cc/jobs/senior-platform-security-engineer-ai-resilience-security-enhancements-contract-a2a8fbb52e0f?src=github-jobs) | Form3 | Remote (100% Remote (Europe\*)) |  |  | Jul 14 |
 | [Cyber Defense Manager](https://cyberjobs.cc/jobs/cyber-defense-manager-67b474d8f4a0?src=github-jobs) | JustMarkets | Remote, Europe |  |  | Jul 13 |
-| [Head of Security Operations Center (Head of SOC)](https://cyberjobs.cc/jobs/head-of-security-operations-center-head-of-soc-0a958fb0fd91?src=github-jobs) | JustMarkets | Remote, Europe |  |  | Jul 9 |
-| [Offensive Security Engineer](https://cyberjobs.cc/jobs/offensive-security-engineer-990dbeaadee5?src=github-jobs) | Sporty Group | Remote (Europe - Remote) |  |  | Jul 7 |
-| [Detection & Response Engineer](https://cyberjobs.cc/jobs/detection-response-engineer-441851638fb0?src=github-jobs) | Nebius | Remote - Europe |  |  | Jul 6 |
 
 The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/remote-cybersecurity-jobs?src=github-jobs).
 
-## Jobs spanning all four regions (65)
+## Jobs spanning all four regions (64)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -1040,7 +1040,6 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Redteam Attack Researcher](https://cyberjobs.cc/jobs/redteam-attack-researcher-3754923e8911?src=github-jobs) | FAR.AI | Remote (International) | $40–$60/hr |  | Dec 2 |
 | [Senior Software Engineer (Security)](https://cyberjobs.cc/jobs/senior-software-engineer-security-be224bc94325?src=github-jobs) | Wikimedia Foundation | Remote | $116,633–$170,765/yr |  | Dec 2 |
 | [Senior SecOps Engineer](https://cyberjobs.cc/jobs/senior-secops-engineer-bd148ce4b90c?src=github-jobs) | Lido | Remote (Worldwide) |  |  | Dec 1 |
-| [Senior Software Development Manager, CRM Engineering & Application Security](https://cyberjobs.cc/jobs/senior-software-development-manager-crm-engineering-application-security-0ca59bc62eac?src=github-jobs) | Day Translations | Remote |  |  | Nov 30 |
 | [Security Architect](https://cyberjobs.cc/jobs/security-architect-288f35365a81?src=github-jobs) | BJAK | Remote (Global) |  |  | Nov 26 |
 | [Product Security Engineer](https://cyberjobs.cc/jobs/product-security-engineer-0dad070f5d36?src=github-jobs) | Supabase | Remote, Global |  |  | Nov 25 |
 | [Incident Response Engagement Manager](https://cyberjobs.cc/jobs/incident-response-engagement-manager-c36b05fe9a1a?src=github-jobs) | Arctic Wolf | Remote, Canada; Remote, United States |  |  | Nov 23 |
