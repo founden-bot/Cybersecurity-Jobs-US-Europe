@@ -1,6 +1,6 @@
 # AI red teaming and security contracts
 
-35 jobs with AI companies, most of them remote and paid by the hour or the task: breaking AI models, reproducing vulnerabilities, reviewing code and writing security tasks for AI labs. Updated December 29, 2026. [All lists](README.md).
+35 jobs with AI companies, most of them remote and paid by the hour or the task. These involve breaking AI models, reproducing vulnerabilities, reviewing code and writing security tasks for AI labs. Follow all openings on each platform worldwide by RSS. [AfterQuery](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=afterquery) · [Anyone AI](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=anyone-ai) · [Applied Work](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=appliedwork) · [IXO](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=ixo) · [Mercor](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=mercor) · [micro1](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=micro1) · [Sovrano AI](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=sovrano-ai) · [SuperAnnotate](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=superannotate) · [Turing](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&platform=turing). Updated December 29, 2026. [All lists](README.md).
 
 ## United States (10)
 

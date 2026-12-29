@@ -1,8 +1,8 @@
 # Cloud Security jobs
 
-300 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=cloud-security) or [choose a country and specialty](subscriptions/README.md). Updated December 29, 2026. [All lists](README.md).
+297 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=cloud-security) or [choose a country and specialty](subscriptions/README.md). Updated December 29, 2026. [All lists](README.md).
 
-## United States (214)
+## United States (211)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -13,7 +13,6 @@
 | [Cloud Security Engineer (Senior)](https://cyberjobs.cc/jobs/cloud-security-engineer-senior-adb40e602647?src=github-jobs) | Leidos | Remote (6314 Remote/Teleworker US) | $89,700–$162,150/yr |  | Dec 24 |
 | [Cloud Security Engineer](https://cyberjobs.cc/jobs/cloud-security-engineer-cbda7ee0cc29?src=github-jobs) | The Pokémon Company International | Bellevue, Washington, United States | $130,000/yr |  | Dec 24 |
 | [SAP NS2 Cloud Security Engineer (AWS) – Active TS/SCI with Polygraph](https://cyberjobs.cc/jobs/sap-ns2-cloud-security-engineer-aws-active-ts-sci-with-polygraph-74c0687c6d13?src=github-jobs) | SAP | Herndon, VA, United States | $131,000–$271,600/yr | TS/SCI with polygraph | Dec 23 |
-| [Software Engineer, Cloud Security](https://cyberjobs.cc/jobs/software-engineer-cloud-security-b15a67d04895?src=github-jobs) | T-Mobile | Frisco, Texas; Atlanta, Georgia | $92,500–$166,800/yr |  | Dec 23 |
 | [Senior Cloud Security Engineer](https://cyberjobs.cc/jobs/senior-cloud-security-engineer-0f070a9ea69e?src=github-jobs) | Temporal | Remote (United States (Remote)) | $144,000–$229,500/yr |  | Dec 23 |
 | [Cloud Security Architect](https://cyberjobs.cc/jobs/cloud-security-architect-daea9c5f034b?src=github-jobs) | Booz Allen Hamilton | Lexington, MA | $99,000–$225,000/yr | Secret, held already | Dec 22 |
 | [Staff Cloud Security Engineer #5070](https://cyberjobs.cc/jobs/staff-cloud-security-engineer-5070-1edaedd1a8fc?src=github-jobs) | GRAIL | Sunnyvale, CA | $169,000–$224,000/yr |  | Dec 22 |
@@ -140,7 +139,6 @@
 | [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-70d12fb90407?src=github-jobs) | Vibes | Chicago, IL (Hybrid) | $110,000–$120,000/yr |  | Nov 5 |
 | [AVP-Cybersecurity Engineer (AI Security)](https://cyberjobs.cc/jobs/avp-cybersecurity-engineer-ai-security-7c0a79f1cab0?src=github-jobs) | Moody's Corporation via hackajob | Charlotte, United States | $140,200–$230,900/yr |  | Nov 4 |
 | [Cloud Security Engineer - part-time (R-00250)](https://cyberjobs.cc/jobs/cloud-security-engineer-part-time-r-00250-51c67a0f9d99?src=github-jobs) | True Zero Technologies | Remote (United States) |  |  | Nov 3 |
-| [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-fd6fbca1bbe9?src=github-jobs) | M9 Solutions | Washington, DC - TS/SCI clearance required | $125,000–$140,000/yr | TS/SCI, held already | Nov 2 |
 | [Senior/Staff Platform Engineer, Infrastructure & Security](https://cyberjobs.cc/jobs/senior-staff-platform-engineer-infrastructure-security-84c296189085?src=github-jobs) | Quilter | Remote - US | $180,000–$200,000/yr |  | Nov 2 |
 | [Paranoids Senior Container Security Engineer](https://cyberjobs.cc/jobs/paranoids-senior-container-security-engineer-d2e34adf5133?src=github-jobs) | Yahoo | United States of America | $128,250–$266,875/yr |  | Nov 2 |
 | [Senior Cloud Systems Engineer - Cyber Security](https://cyberjobs.cc/jobs/senior-cloud-systems-engineer-cyber-security-79ad8d18da58?src=github-jobs) | Penske | Reading, PA, United States |  |  | Oct 30 |
@@ -168,7 +166,6 @@
 | [Cloud Security Engineer](https://cyberjobs.cc/jobs/cloud-security-engineer-978ba1a2d3d5?src=github-jobs) | DPR Construction | Atlanta, GA; Greenville +7 more |  |  | Oct 13 |
 | [AWS DevSecOps Engineer](https://cyberjobs.cc/jobs/aws-devsecops-engineer-2043e47d7d6e?src=github-jobs) | Inalab | Tinker AFB, OK |  | Secret, can be obtained | Oct 13 |
 | [Senior Engineer, Platform Security and Reliability](https://cyberjobs.cc/jobs/senior-engineer-platform-security-and-reliability-f3235030da47?src=github-jobs) | Kairos Power | Remote or Alameda, CA | $140,611–$165,425/yr |  | Oct 13 |
-| [Cloud Cyber Security Assessor](https://cyberjobs.cc/jobs/cloud-cyber-security-assessor-dc7179654f4f?src=github-jobs) | MUFG | Jersey City, NJ | $115,000–$153,000/yr |  | Oct 13 |
 | [Porter - Founding Security Engineer](https://cyberjobs.cc/jobs/porter-founding-security-engineer-1edbb49fee54?src=github-jobs) | deCircle | New York, New York, United States | $220,000–$320,000/yr |  | Oct 12 |
 | [DevSecOps Engineer (Cloud)](https://cyberjobs.cc/jobs/devsecops-engineer-cloud-d422787a4933?src=github-jobs) | ICF | Remote (Reston, VA) | $98,614–$167,644/yr |  | Oct 12 |
 | [Senior Site Reliability Engineer, Infrastructure Security](https://cyberjobs.cc/jobs/senior-site-reliability-engineer-infrastructure-security-4e80fbe50f0e?src=github-jobs) | MongoDB | Austin; Boston; Chicago; Dallas; Denver; New York City; San… | $126,000–$248,000/yr |  | Oct 12 |
@@ -321,7 +318,7 @@
 | [Cloud Security & Identity Engineer](https://cyberjobs.cc/jobs/cloud-security-identity-engineer-c1535d0f9f8d?src=github-jobs) | Qualco Group | Athens, Attica, Greece |  |  | Oct 29 |
 | [Cloud and Automation Security Engineer](https://cyberjobs.cc/jobs/cloud-and-automation-security-engineer-7a31026d9259?src=github-jobs) | Euroclear | Poland; Belgium |  |  | Oct 2 |
 | [Senior Cloud Security Engineer](https://cyberjobs.cc/jobs/senior-cloud-security-engineer-b13fb80ec79d?src=github-jobs) | Bloomreach | Remote (Czechia) |  |  | Oct 1 |
-| [Cloud Security Engineer](https://cyberjobs.cc/jobs/cloud-security-engineer-3f04e3bf076b?src=github-jobs) | YGO | Remote (Potsdam, Brandenburg) |  |  | Oct 1 |
+| [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-3f04e3bf076b?src=github-jobs) | YGO | Remote (Potsdam, Brandenburg) |  |  | Oct 1 |
 | [Cloud Security & Compliance Engineer (m/w/x)](https://cyberjobs.cc/jobs/cloud-security-compliance-engineer-m-w-x-74c025d788bd?src=github-jobs) | VertiGIS Group | Berlin, Berlin +7 more |  |  | Sep 29 |
 | [Mid DevOps Engineer (Security and Reliability)](https://cyberjobs.cc/jobs/mid-devops-engineer-security-and-reliability-a126d957c7a3?src=github-jobs) | Physitrack | Remote (Poland) |  |  | Sep 8 |
 | [Cloud Security Architect](https://cyberjobs.cc/jobs/cloud-security-architect-8656ae112fc3?src=github-jobs) | Conclusion Services | Nieuwegein, Utrecht, Netherlands |  |  | Sep 3 |

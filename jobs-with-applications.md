@@ -6,6 +6,8 @@
 
 [Follow new openings with job-specific application links worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&apply=direct).
 
+Or follow one platform worldwide. [AfterQuery](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&apply=direct&platform=afterquery) · [Applied Work](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&apply=direct&platform=appliedwork) · [IXO](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&apply=direct&platform=ixo) · [micro1](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&apply=direct&platform=micro1) · [Turing](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&apply=direct&platform=turing)
+
 ## United States (6)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |

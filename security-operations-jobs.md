@@ -1,8 +1,8 @@
 # Security Operations & Incident Response jobs
 
-1,221 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=security-operations) or [choose a country and specialty](subscriptions/README.md). Updated December 29, 2026. [All lists](README.md).
+1,224 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=security-operations) or [choose a country and specialty](subscriptions/README.md). Updated December 29, 2026. [All lists](README.md).
 
-## United States (861)
+## United States (866)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -14,7 +14,9 @@
 | [Security Engineer (Blue Team)](https://cyberjobs.cc/jobs/security-engineer-blue-team-c90da363bfa0?src=github-jobs) | SpaceX | Redmond, WA | $140,000–$165,000/yr |  | Dec 28 |
 | [Senior Incident Response Analyst](https://cyberjobs.cc/jobs/senior-incident-response-analyst-b1e9ab0959a3?src=github-jobs) | Western Governors University | Raleigh, NC; Salt Lake City, UT | $130,900–$196,300/yr | No visa sponsorship | Dec 28 |
 | [Senior Cyber Defense Engineer](https://cyberjobs.cc/jobs/senior-cyber-defense-engineer-f13022d692e2?src=github-jobs) | Arrow Electronics | Remote, CO 80112-3879, United States | $121,300.00–$192,692.50/yr |  | Dec 27 |
+| [Cyber Analyst II](https://cyberjobs.cc/jobs/cyber-analyst-ii-7f976990d794?src=github-jobs) | BAE Systems | Merrimack, NH, United States | $79,365–$134,921/yr | TS/SCI with polygraph, can be obtained | Dec 27 |
 | [Information Security Analyst III - Cybersecurity Incident Response Team (CSIRT)](https://cyberjobs.cc/jobs/information-security-analyst-iii-cybersecurity-incident-response-team-csirt-c4af484ffc4e?src=github-jobs) | Frost Bank | San Antonio, TX, United States |  |  | Dec 27 |
+| [Senior Specialist - Cyber Security Incident Response](https://cyberjobs.cc/jobs/senior-specialist-cyber-security-incident-response-b5a56c03726b?src=github-jobs) | Marsh McLennan | Phoenix, AZ, United States |  |  | Dec 27 |
 | [Cyber Security Analyst](https://cyberjobs.cc/jobs/cyber-security-analyst-b861d34144fe?src=github-jobs) | BAE Systems | Sterling, VA, United States | $149,603–$254,317/yr |  | Dec 26 |
 | [IT Security Analyst I](https://cyberjobs.cc/jobs/it-security-analyst-i-4f488f9f296f?src=github-jobs) | Sprouts Farmers Market | Phoenix, AZ, United States |  |  | Dec 25 |
 | [IS Security Sr Analyst](https://cyberjobs.cc/jobs/is-security-sr-analyst-f7203dfe1110?src=github-jobs) | Zimmer Biomet | Austin, TX, United States | $100,000–$130,000/yr |  | Dec 25 |
@@ -29,6 +31,8 @@
 | [Principal Cybersecurity Analyst - Roy Utah](https://cyberjobs.cc/jobs/principal-cybersecurity-analyst-roy-utah-35b854b7a0f1?src=github-jobs) | Northrop Grumman | United States-Utah-Roy | $101,500–$152,500/yr | Top Secret, held already | Dec 24 |
 | [Sr Principal Cybersecurity Analyst - Roy Utah](https://cyberjobs.cc/jobs/sr-principal-cybersecurity-analyst-roy-utah-f2bb77ebbfbe?src=github-jobs) | Northrop Grumman | United States-Utah-Roy | $127,000–$191,000/yr | TS/SCI with polygraph, held already | Dec 24 |
 | [Information Security Incident Response Engineer](https://cyberjobs.cc/jobs/information-security-incident-response-engineer-0433f098c889?src=github-jobs) | The Pokémon Company International | Bellevue, Washington, United States | $130,000/yr |  | Dec 24 |
+| [Senior Cyber Threat Analyst-Incident Response Forensics](https://cyberjobs.cc/jobs/senior-cyber-threat-analyst-incident-response-forensics-c7428d82dc84?src=github-jobs) | TJX | Marlborough, MA 01752 | $104,500–$135,900/yr |  | Dec 24 |
+| [Senior Cybersecurity Threat Analyst - Insider Threat Operations](https://cyberjobs.cc/jobs/senior-cybersecurity-threat-analyst-insider-threat-operations-684ad4799602?src=github-jobs) | TJX | Framingham, MA 01701 | $104,500–$135,900/yr |  | Dec 24 |
 | [Cybersecurity Intern](https://cyberjobs.cc/jobs/cybersecurity-intern-7007f0552af1?src=github-jobs) | Advance Auto Parts | Raleigh, NC |  |  | Dec 23 |
 | [SOC Engineer II](https://cyberjobs.cc/jobs/soc-engineer-ii-366ca1241065?src=github-jobs) | Aledade | Remote (Washington DC) |  |  | Dec 23 |
 | [Security Specialist(CIRC/SOC)](https://cyberjobs.cc/jobs/security-specialist-circ-soc-d9a02017f171?src=github-jobs) | American Electric Power | Columbus, OH | $74,551.00–$93,188.50/yr | Secret, can be obtained | Dec 23 |
@@ -49,7 +53,6 @@
 | [Federal SecOps Analyst](https://cyberjobs.cc/jobs/federal-secops-analyst-ffa910dbbe97?src=github-jobs) | Hitachi | Reston, VA, United States | $90,000–$120,000/yr | TS/SCI with polygraph, held already | Dec 23 |
 | [Information Security Analyst (Remote)](https://cyberjobs.cc/jobs/information-security-analyst-remote-f53ffb0a2945?src=github-jobs) | Kohl's | Remote (Menomonee Falls, WI, United States) |  |  | Dec 23 |
 | [Security Engineer III](https://cyberjobs.cc/jobs/security-engineer-iii-da8c2b040994?src=github-jobs) | LexisNexis via hackajob | Raleigh, United States | $71,600–$119,400/yr |  | Dec 23 |
-| [Senior Workday Security Analyst](https://cyberjobs.cc/jobs/senior-workday-security-analyst-57a1e0612180?src=github-jobs) | Lineage | Remote (Novi, MI (Humboldt Drive)) |  | No visa sponsorship | Dec 23 |
 | [Cybersecurity Analyst - 1-3 Yrs Experience - Philadelphia, PA](https://cyberjobs.cc/jobs/cybersecurity-analyst-1-3-yrs-experience-philadelphia-pa-32efe20c5a69?src=github-jobs) | Marshall Dennehey | Philadelphia, Pennsylvania, United States |  |  | Dec 23 |
 | [Security Operations (SecOps) Engineer](https://cyberjobs.cc/jobs/security-operations-secops-engineer-70d38815ce98?src=github-jobs) | OpenArt AI | San Carlos, California, USA | $100,000–$150,000/yr |  | Dec 23 |
 | [Lead, Attack Surface Management - Vulnerability Response and Automation](https://cyberjobs.cc/jobs/lead-attack-surface-management-vulnerability-response-and-automation-d36733e6ed35?src=github-jobs) | Prudential Financial | Newark, NJ, USA | $123,700–$204,100/yr |  | Dec 23 |
@@ -64,7 +67,6 @@
 | [Security Analyst](https://cyberjobs.cc/jobs/security-analyst-d8df71ceebfb?src=github-jobs) | Arctiq | Duluth, Georgia | $36–$42/hr |  | Dec 22 |
 | [Threat Hunting Engineer Lead](https://cyberjobs.cc/jobs/threat-hunting-engineer-lead-bbd096d0deea?src=github-jobs) | Cencora | Remote, TX +3 more |  |  | Dec 22 |
 | [Senior Cyber Defense Analyst - Digital Assets & Blockchain Security, VP](https://cyberjobs.cc/jobs/senior-cyber-defense-analyst-digital-assets-blockchain-security-vp-323700e1026a?src=github-jobs) | Citi | New Castle, DE +7 more | $125,760–$188,640/yr |  | Dec 22 |
-| [Senior Research Integrity and Security Analyst](https://cyberjobs.cc/jobs/senior-research-integrity-and-security-analyst-bf0f6fa13fd4?src=github-jobs) | Colorado School of Mines | Colorado | $75,000–$85,000/yr | No visa sponsorship | Dec 22 |
 | [Security Monitoring Analyst](https://cyberjobs.cc/jobs/security-monitoring-analyst-e7480b340489?src=github-jobs) | ESET | San Diego | $80,000/yr |  | Dec 22 |
 | [Cybersecurity Engineer](https://cyberjobs.cc/jobs/cybersecurity-engineer-ac3b20bd806c?src=github-jobs) | Formlabs | Somerville, MA | $101,000–$132,000/yr |  | Dec 22 |
 | [Senior Cybersecurity Engineer](https://cyberjobs.cc/jobs/senior-cybersecurity-engineer-c63ff9959849?src=github-jobs) | Formlabs | Somerville, MA | $115,000–$169,000/yr |  | Dec 22 |
@@ -136,7 +138,6 @@
 | [Consultant, Digital Forensic (East Coast)](https://cyberjobs.cc/jobs/consultant-digital-forensic-east-coast-32e1cf5c6c00?src=github-jobs) | Rimkus | Remote (United States) |  |  | Dec 21 |
 | [Senior Security Operations Engineer](https://cyberjobs.cc/jobs/senior-security-operations-engineer-784af8694d6b?src=github-jobs) | SambaNova | Austin, Texas +3 more | $150,000–$200,000/yr |  | Dec 21 |
 | [Senior Cybersecurity Incident Response Analyst](https://cyberjobs.cc/jobs/senior-cybersecurity-incident-response-analyst-21fdcc0a85b1?src=github-jobs) | Sonos | Boston, MA; Seattle, WA | $137,000/yr | No visa sponsorship | Dec 21 |
-| [cybersecurity threat detection and response engineer, senior (Remote, US)](https://cyberjobs.cc/jobs/cybersecurity-threat-detection-and-response-engineer-senior-remote-us-6d6e20b6ff0d?src=github-jobs) | Starbucks | Seattle, WA, United States; Remote | $112,400–$211,800/yr |  | Dec 21 |
 | [Security Analyst](https://cyberjobs.cc/jobs/security-analyst-1a675ef9b568?src=github-jobs) | State of Oklahoma | Oklahoma County | up to $70,000/yr | No visa sponsorship | Dec 21 |
 | [Senior Security Analyst](https://cyberjobs.cc/jobs/senior-security-analyst-a23f8bf0a787?src=github-jobs) | State of Oregon | Salem \| ODOT \| Transportation Building, United States | $6,846–$10,344 | No visa sponsorship | Dec 21 |
 | [Incident Response Analyst](https://cyberjobs.cc/jobs/incident-response-analyst-6905e9ce2920?src=github-jobs) | UltraViolet Cyber | Remote | $120,000–$140,000/yr |  | Dec 21 |
@@ -215,6 +216,7 @@
 | [Staff Security Engineer - Incident Response](https://cyberjobs.cc/jobs/staff-security-engineer-incident-response-e7126cf71fe8?src=github-jobs) | Moloco | Menlo Park, California, United States | $211,200–$291,456/yr |  | Dec 16 |
 | [Cyber Security External Attack Surface Response Lead – Vice President](https://cyberjobs.cc/jobs/cyber-security-external-attack-surface-response-lead-vice-president-4f4484eeaa67?src=github-jobs) | Morgan Stanley | Baltimore, Maryland, United States of America | $140,000/yr |  | Dec 16 |
 | [Lead Incident Response Engineer](https://cyberjobs.cc/jobs/lead-incident-response-engineer-e672353bc14f?src=github-jobs) | Motive | Hybrid - Seattle | $155,000–$190,000/yr |  | Dec 16 |
+| [Threat Detection & Response, Associate / Assistant Vice President](https://cyberjobs.cc/jobs/threat-detection-response-associate-assistant-vice-president-7c9097d51a54?src=github-jobs) | MUFG | Jersey City, NJ | $102,000–$141,000/yr |  | Dec 16 |
 | [Classified Cybersecurity Analyst 3/4 - TS/SCI](https://cyberjobs.cc/jobs/classified-cybersecurity-analyst-3-4-ts-sci-aa77334cc7d8?src=github-jobs) | Northrop Grumman | United States-California-Manhattan Beach | $114,000–$171,000/yr | TS/SCI with polygraph, held already | Dec 16 |
 | [Prinicpal Classified Cybersecurity Analyst - TS/SCI](https://cyberjobs.cc/jobs/prinicpal-classified-cybersecurity-analyst-ts-sci-1d3f8968ec56?src=github-jobs) | Northrop Grumman | United States-California-Redondo Beach | $114,000–$171,000/yr | TS/SCI with polygraph, held already | Dec 16 |
 | [Sr Principal Classified Cybersecurity Analyst - Secret](https://cyberjobs.cc/jobs/sr-principal-classified-cybersecurity-analyst-secret-f809802b7ede?src=github-jobs) | Northrop Grumman | United States-Colorado-Colorado Springs | $129,300–$193,900/yr | Top Secret, held already | Dec 16 |
@@ -244,7 +246,6 @@
 | [Cybersecurity Exercise Planner](https://cyberjobs.cc/jobs/cybersecurity-exercise-planner-8010b391ca25?src=github-jobs) | GDIT | MacDill AFB, FL, US | $110,500–$149,500/yr | TS/SCI, held already | Dec 15 |
 | [Information Security Analyst Sr. Advisor](https://cyberjobs.cc/jobs/information-security-analyst-sr-advisor-66204e941bfc?src=github-jobs) | GDIT | Washington, DC, US | $157,250–$212,750/yr | Secret, held already | Dec 15 |
 | [Senior Cyber Threat Hunting Engineer](https://cyberjobs.cc/jobs/senior-cyber-threat-hunting-engineer-b26dfa52577a?src=github-jobs) | GEICO | Bethesda, MD; Palo Alto +3 more | $100,000–$215,000/yr | No visa sponsorship | Dec 15 |
-| [Security Operations Center Analyst I](https://cyberjobs.cc/jobs/security-operations-center-analyst-i-92ad1a94977a?src=github-jobs) | Hy-Vee | Corporate Office, Westown Pkwy. +2 more |  |  | Dec 15 |
 | [Senior Security Analyst](https://cyberjobs.cc/jobs/senior-security-analyst-88d748e78c09?src=github-jobs) | Intellistack | Remote/United States | $132,000–$165,000/yr |  | Dec 15 |
 | [Senior Info Security Analyst Attack Surface Lead](https://cyberjobs.cc/jobs/senior-info-security-analyst-attack-surface-lead-1b76db740d33?src=github-jobs) | Mass General Brigham | Somerville-MA, United States | $93,953.60–$136,739.20/yr |  | Dec 15 |
 | [Security Operations Center (SOC) Operator](https://cyberjobs.cc/jobs/security-operations-center-soc-operator-8f067e53a952?src=github-jobs) | Mayo Clinic | Rochester, MN, United States | $27.99–$37.78/hr | No visa sponsorship | Dec 15 |
@@ -273,8 +274,6 @@
 | [SOC Support Specialist- Central Time Zone](https://cyberjobs.cc/jobs/soc-support-specialist-central-time-zone-ffff4905776b?src=github-jobs) | Huntress | Remote (United States of America) | $50,000–$65,000/yr |  | Dec 14 |
 | [Security Engineer, Vulnerability Management](https://cyberjobs.cc/jobs/security-engineer-vulnerability-management-f747c5cd57ac?src=github-jobs) | IXL Learning | San Mateo, CA | $140,000–$160,000/yr |  | Dec 14 |
 | [Cyber Defense Analyst – 12 Hour Weekend Shifts](https://cyberjobs.cc/jobs/cyber-defense-analyst-12-hour-weekend-shifts-c37f70dba781?src=github-jobs) | Leidos | Suitland, MD | $89,700–$162,150/yr | TS/SCI, held already | Dec 14 |
-| [Lead Security Analyst](https://cyberjobs.cc/jobs/lead-security-analyst-2b94117ef266?src=github-jobs) | Lennar | Miami, FL (Job Posting Location); Irving, TX (Job Posting L… |  |  | Dec 14 |
-| [Senior Security Analyst, Legal](https://cyberjobs.cc/jobs/senior-security-analyst-legal-b9113a222a87?src=github-jobs) | Manhattan Associates | Atlanta, GA |  |  | Dec 14 |
 | [Detection Engineer - MITRE ATT&ACK/Detection-as-Code](https://cyberjobs.cc/jobs/detection-engineer-mitre-att-ack-detection-as-code-24aa9114f3f6?src=github-jobs) | Motion Recruitment | Boston, United States | $50–$70/hr |  | Dec 14 |
 | [Cyber Defense Analyst](https://cyberjobs.cc/jobs/cyber-defense-analyst-bab744764e8e?src=github-jobs) | Motorola Solutions | Chicago, IL | $106,808–$131,800/yr |  | Dec 14 |
 | [Senior Security Analyst](https://cyberjobs.cc/jobs/senior-security-analyst-3b364a91e5bd?src=github-jobs) | Onebrief | Remote (United States \| Remote) | $180,000–$220,000/yr |  | Dec 14 |
@@ -306,6 +305,7 @@
 | [Lead Security Engineer, Detection Engineering & Threat Hunting](https://cyberjobs.cc/jobs/lead-security-engineer-detection-engineering-threat-hunting-e6e952d9cbf4?src=github-jobs) | Genworth | Remote (Richmond, Virginia; Remote (Maryland); Remote (Nort… | $120,900–$187,000/yr | No visa sponsorship | Dec 11 |
 | [Vulnerability Management Consultant (Qualys/TruRisk/CTEM)](https://cyberjobs.cc/jobs/vulnerability-management-consultant-qualys-trurisk-ctem-494ef0164742?src=github-jobs) | Kalles Group | Seattle, WA | $130,000–$185,000/yr |  | Dec 11 |
 | [Cyber Security Help Desk Specialist](https://cyberjobs.cc/jobs/cyber-security-help-desk-specialist-76a14af187b3?src=github-jobs) | Kravet | Woodbury, New York, United States | $55,000–$65,000/yr |  | Dec 11 |
+| [Senior Vulnerability Assessment Specialist](https://cyberjobs.cc/jobs/senior-vulnerability-assessment-specialist-49126e4b119c?src=github-jobs) | M&T Bank | Buffalo, NY | $116,400–$194,000/yr |  | Dec 11 |
 
 The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/roles/security-operations?src=github-jobs).
 
@@ -502,11 +502,12 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Incident Responder](https://cyberjobs.cc/jobs/incident-responder-c65a1d611c55?src=github-jobs) | Wiz | London, UK |  | No visa sponsorship | Jun 30 |
 | [Cyber Defender (SOC Analyst)](https://cyberjobs.cc/jobs/cyber-defender-soc-analyst-f66d851f9fad?src=github-jobs) | Ontinue | Remote (London, Greater London, United Kingdom) |  |  | Oct 3 |
 
-## Europe (215)
+## Europe (213)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [IT Security Analyst \| SOC & Microsoft Security](https://cyberjobs.cc/jobs/it-security-analyst-soc-microsoft-security-f1140a2b2ecd?src=github-jobs) | Inetum | Antwerp, Flanders, Belgium |  |  | Dec 28 |
+| [IT Security Analyst \| SOC & Microsoft Security](https://cyberjobs.cc/jobs/it-security-analyst-soc-microsoft-security-04c2e55509fd?src=github-jobs) | Inetum | Antwerp, Flanders, Belgium |  |  | Dec 29 |
+| [SIEM Content Development Specialist](https://cyberjobs.cc/jobs/siem-content-development-specialist-eda47074ca82?src=github-jobs) | Vodafone | Lisbon, Lisbon, Portugal |  |  | Dec 29 |
 | [Security Analyst (w/m/d)](https://cyberjobs.cc/jobs/security-analyst-w-m-d-381fb835e8bb?src=github-jobs) | Volkswagen Group | Salzburg, Austria |  |  | Dec 28 |
 | [Senior Information Security Analyst](https://cyberjobs.cc/jobs/senior-information-security-analyst-8780a3852613?src=github-jobs) | DHL | Prague, Czechia |  | Clearance | Dec 25 |
 | [Triage Security Engineer 2 (m/w/d)](https://cyberjobs.cc/jobs/triage-security-engineer-2-m-w-d-5aeca6d59288?src=github-jobs) | Arctic Wolf | Frankfurt, DEU |  |  | Dec 23 |
@@ -544,9 +545,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Member of Technical Staff (Detection & Response Engineer)](https://cyberjobs.cc/jobs/member-of-technical-staff-detection-response-engineer-e8bbee1482e9?src=github-jobs) | Perplexity | Remote (United States) | $220,000–$405,000/yr |  | Dec 18 |
 | [Cybersecurity Analyst (Senior)](https://cyberjobs.cc/jobs/cybersecurity-analyst-senior-c701b9555710?src=github-jobs) | Quality & Reliability S.A. (QnR) | Warsaw, Masovian Voivodeship, Poland |  |  | Dec 18 |
 | [2nd Line Threat Hunter & Detection Engineer](https://cyberjobs.cc/jobs/2nd-line-threat-hunter-detection-engineer-62952cf5a813?src=github-jobs) | Vattenfall | Stockholm |  |  | Dec 18 |
-| [Cyber Security Specialist](https://cyberjobs.cc/jobs/cyber-security-specialist-314ccc869598?src=github-jobs) | Vodafone | Lisbon, Lisbon, Portugal |  |  | Dec 18 |
 | [Cybersecurity Specialist](https://cyberjobs.cc/jobs/cybersecurity-specialist-81b6eb1a8879?src=github-jobs) | Accenture | Athens; Thessaloniki |  |  | Dec 17 |
-| [DLP Security Analyst (Level 2)](https://cyberjobs.cc/jobs/dlp-security-analyst-level-2-a03e2164c6fb?src=github-jobs) | Axians Portugal Group | Lisboa, Portugal |  |  | Dec 17 |
 | [Technology - Cyber Security, Full Time Analyst, Warsaw 2027](https://cyberjobs.cc/jobs/technology-cyber-security-full-time-analyst-warsaw-2027-5a543d2f8990?src=github-jobs) | Citi | Warsaw, Masovian Voivodeship, Poland |  | No visa sponsorship | Dec 17 |
 | [Cybersikkerhetsanalytikere: bli med på å håndtere alvorlige digitale angrep mot Norge](https://cyberjobs.cc/jobs/cybersikkerhetsanalytikere-bli-med-pa-a-handtere-alvorlige-digitale-angrep-mot-325e92d795c1?src=github-jobs) | Cruit AS | Oslo, Norway |  |  | Dec 17 |
 | [Senior Cybersikkerhetsanalytikere: bli med på å håndtere alvorlige digitale angrep mot No…](https://cyberjobs.cc/jobs/senior-cybersikkerhetsanalytikere-bli-med-pa-a-handtere-alvorlige-digitale-95ef4bf84f6b?src=github-jobs) | Cruit AS | Oslo, Norway |  |  | Dec 17 |
@@ -710,7 +709,6 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Cyber Security Detection Engineer & SOC Escalation Analyst](https://cyberjobs.cc/jobs/cyber-security-detection-engineer-soc-escalation-analyst-cdc6cb53acb4?src=github-jobs) | Spektrum | Mons, Belgium |  | Secret | Sep 3 |
 | [DFIR / XDR Tools Engineer – Digital Forensics & Incident Response](https://cyberjobs.cc/jobs/dfir-xdr-tools-engineer-digital-forensics-incident-response-8112ff40d39f?src=github-jobs) | Spektrum | Mons, Belgium |  | Top Secret | Sep 3 |
 | [Security Analyst (compliance and controls)](https://cyberjobs.cc/jobs/security-analyst-compliance-and-controls-22233e1a0b11?src=github-jobs) | Nebius | Prague, Czech Republic |  |  | Sep 2 |
-| [SOC Digital IT Engineer (German & English Speaker)](https://cyberjobs.cc/jobs/soc-digital-it-engineer-german-english-speaker-0371be06fca5?src=github-jobs) | Securitas | Vienna, Austria |  |  | Aug 31 |
 | [Prinicipal (L3) SOC Analyst](https://cyberjobs.cc/jobs/prinicipal-l3-soc-analyst-9f16bbb955b9?src=github-jobs) | Integrity360 | Paris, Courbevoie |  |  | Aug 20 |
 | [L3 SOC Analyst - Brussels](https://cyberjobs.cc/jobs/l3-soc-analyst-brussels-99464929ad43?src=github-jobs) | Integrity360 | Brussels, Auderghem |  |  | Aug 14 |
 | [Blue Team Coordinator](https://cyberjobs.cc/jobs/blue-team-coordinator-1dd04748697e?src=github-jobs) | Inetum | Remote, Portugal |  |  | Jul 17 |

@@ -1,17 +1,14 @@
 # Threat Intelligence & Security Research jobs
 
-188 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=threat-intelligence) or [choose a country and specialty](subscriptions/README.md). Updated December 29, 2026. [All lists](README.md).
+183 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=threat-intelligence) or [choose a country and specialty](subscriptions/README.md). Updated December 29, 2026. [All lists](README.md).
 
-## United States (138)
+## United States (133)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [Cyber Threat Intelligence, SIEM, EDR](https://cyberjobs.cc/jobs/cyber-threat-intelligence-siem-edr-da8b24a3fed7?src=github-jobs) | FIS | Jacksonville, FL +5 more |  | No visa sponsorship | Dec 27 |
 | [Cyber/Technical Targeting Officer](https://cyberjobs.cc/jobs/cyber-technical-targeting-officer-cfd1d9e7ad53?src=github-jobs) | BAE Systems | McLean, VA, United States | $149,603–$254,317/yr | Clearance, held already | Dec 26 |
 | [Cyber Security Systems Integrator - Expert - TS/SCI FSP](https://cyberjobs.cc/jobs/cyber-security-systems-integrator-expert-ts-sci-fsp-f6e796d4b941?src=github-jobs) | Leading Path Consulting | Herndon, Virginia, United States |  | TS/SCI | Dec 24 |
-| [Senior Cyber Threat Analyst-Incident Response Forensics](https://cyberjobs.cc/jobs/senior-cyber-threat-analyst-incident-response-forensics-c7428d82dc84?src=github-jobs) | TJX | Marlborough, MA 01752 | $104,500–$135,900/yr |  | Dec 24 |
-| [Senior Cybersecurity Threat Analyst - Insider Threat Operations](https://cyberjobs.cc/jobs/senior-cybersecurity-threat-analyst-insider-threat-operations-684ad4799602?src=github-jobs) | TJX | Framingham, MA 01701 | $104,500–$135,900/yr |  | Dec 24 |
-| [Senior Staff Cybersecurity Threat Analyst - Threat Actor Emulation](https://cyberjobs.cc/jobs/senior-staff-cybersecurity-threat-analyst-threat-actor-emulation-e875d08713f1?src=github-jobs) | TJX | Remote (Framingham, MA 01701) | $128,600–$167,200/yr |  | Dec 23 |
 | [Security Specialist Lead - Counterintelligence Analyst](https://cyberjobs.cc/jobs/security-specialist-lead-counterintelligence-analyst-a6131c941bd3?src=github-jobs) | American Electric Power | Columbus, OH | $116,255.00–$151,132.50/yr | Clearance, can be obtained | Dec 22 |
 | [Cyber Reverse Engineer, Expert](https://cyberjobs.cc/jobs/cyber-reverse-engineer-expert-23742f5e7cb8?src=github-jobs) | CACI | Sterling, VA, US | $131,800–$290,000/yr | TS/SCI with polygraph, held already | Dec 21 |
 | [Adversary Cyber Threats Analyst 4.29](https://cyberjobs.cc/jobs/adversary-cyber-threats-analyst-4-29-27173ba4db05?src=github-jobs) | Credence | Shaw Air Force Base, South Carolina, United States |  | Clearance | Dec 21 |
@@ -70,7 +67,6 @@
 | [Manager, Threat Intelligence](https://cyberjobs.cc/jobs/manager-threat-intelligence-8f011a423f2c?src=github-jobs) | The Coca-Cola Company | Atlanta, GA, US | $124,600–$148,200/yr | No visa sponsorship | Dec 2 |
 | [Threat Intelligence Specialist (Part-Time Contract)](https://cyberjobs.cc/jobs/threat-intelligence-specialist-part-time-contract-3033b62de037?src=github-jobs) | Outtake | New York City |  |  | Dec 1 |
 | [Principal Analyst – Information Security – Fraud Threat Intelligence](https://cyberjobs.cc/jobs/principal-analyst-information-security-fraud-threat-intelligence-6bafe401bd45?src=github-jobs) | Target | 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 | $149,000–$268,000/yr |  | Dec 1 |
-| [Undergraduate / Graduate (Spring / Summer) Intern - Cyber Security Research – 5G](https://cyberjobs.cc/jobs/undergraduate-graduate-spring-summer-intern-cyber-security-research-5g-94b5fab1ce12?src=github-jobs) | National Laboratory of the Rockies | Golden, CO | $57,900–$95,500/yr |  | Nov 30 |
 | [Cyber Threat Analyst](https://cyberjobs.cc/jobs/cyber-threat-analyst-cd14c5402cc3?src=github-jobs) | Peraton | Linthicum, MD, United States | $135,000–$216,000/yr | TS/SCI, held already | Nov 30 |
 | [Cybersecurity Threat Intelligence Analyst](https://cyberjobs.cc/jobs/cybersecurity-threat-intelligence-analyst-44f5ee737f82?src=github-jobs) | MANTECH via hackajob | Herndon, United States |  | TS/SCI, held already | Nov 26 |
 | [AVP, Threat Intel](https://cyberjobs.cc/jobs/avp-threat-intel-096d2852c5c3?src=github-jobs) | Travelers | CT - Hartford; US - Nationwide | $173,700–$286,600/yr |  | Nov 25 |
@@ -113,7 +109,6 @@
 | [Sr. Cyber Threat Intel Technical Analyst](https://cyberjobs.cc/jobs/sr-cyber-threat-intel-technical-analyst-bbba5d108559?src=github-jobs) | Bank of America | Washington; Charlotte; Denver; Chicago | $145,000–$192,500/yr |  | Oct 21 |
 | [Digital Network Exploitation Analyst 2](https://cyberjobs.cc/jobs/digital-network-exploitation-analyst-2-a863a57b0739?src=github-jobs) | GRVTY | Fort Meade, Maryland, United States | $115,000–$145,000/yr | TS/SCI with polygraph, held already | Oct 20 |
 | [Security Research, Intern](https://cyberjobs.cc/jobs/security-research-intern-a694d1c10407?src=github-jobs) | Illumio | Sunnyvale, California - HQ | $37/hr | No visa sponsorship | Oct 20 |
-| [Principal DFIR & Threat Intelligence Analyst](https://cyberjobs.cc/jobs/principal-dfir-threat-intelligence-analyst-99d2f3008994?src=github-jobs) | ModMed | Boca Raton, FL |  |  | Oct 19 |
 | [Cyber Threat Intelligence Analyst](https://cyberjobs.cc/jobs/cyber-threat-intelligence-analyst-bbe0c41da953?src=github-jobs) | MANTECH via hackajob | Doral, United States |  | TS/SCI, held already | Oct 15 |
 | [Senior Cyber Fraud Threat Intelligence Investigator](https://cyberjobs.cc/jobs/senior-cyber-fraud-threat-intelligence-investigator-6a75ff438acd?src=github-jobs) | Overwatch | Remote (Boston, Remote) |  |  | Oct 15 |
 | [Insider Threat Analyst](https://cyberjobs.cc/jobs/insider-threat-analyst-7bc4bf4be0f9?src=github-jobs) | SpaceX | Hawthorne, CA | $85,000–$110,000/yr | TS/SCI, can be obtained | Oct 14 |

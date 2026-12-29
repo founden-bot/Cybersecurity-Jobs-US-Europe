@@ -1,11 +1,12 @@
 # Penetration Testing & Red Team jobs
 
-398 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=offensive-security) or [choose a country and specialty](subscriptions/README.md). Updated December 29, 2026. [All lists](README.md).
+402 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=offensive-security) or [choose a country and specialty](subscriptions/README.md). Updated December 29, 2026. [All lists](README.md).
 
-## United States (278)
+## United States (280)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Cybersecurity Research Expert - Offensive Security & Vulnerability Research](https://cyberjobs.cc/jobs/cybersecurity-research-expert-offensive-security-vulnerability-research-a057094a256a?src=github-jobs) | Prointegrate | Remote (United States) |  |  | Dec 28 |
 | [Vulnerability Researcher](https://cyberjobs.cc/jobs/vulnerability-researcher-43ef270cee55?src=github-jobs) | Two Six Technologies | Arlington, Virginia | $104,563–$156,844/yr | TS/SCI, can be obtained | Dec 28 |
 | [Penetration Tester Principal, Cybersecurity](https://cyberjobs.cc/jobs/penetration-tester-principal-cybersecurity-2feee13e7720?src=github-jobs) | FIS | Brown Deer, WI +5 more | $179,470–$305,100/yr |  | Dec 27 |
 | [Member of Technical Staff, Security](https://cyberjobs.cc/jobs/member-of-technical-staff-security-9f00dac09ee8?src=github-jobs) | Clera | San Francisco |  | No visa sponsorship | Dec 24 |
@@ -14,6 +15,7 @@
 | [Associate Cyber Simulation and Assessment Engineer (Temporary)](https://cyberjobs.cc/jobs/associate-cyber-simulation-and-assessment-engineer-temporary-19aa906c2bff?src=github-jobs) | Carnegie Mellon University | Pittsburgh, PA |  | Clearance, held already | Dec 23 |
 | [Offensive Security Engineer](https://cyberjobs.cc/jobs/offensive-security-engineer-dcf1e70679d8?src=github-jobs) | Censys | Remote (US/Canada) | $205,000–$250,000/yr |  | Dec 23 |
 | [Offensive Security Engineer](https://cyberjobs.cc/jobs/offensive-security-engineer-6c80e25e6d2d?src=github-jobs) | Conduct | NYC, US |  |  | Dec 23 |
+| [Senior Staff Cybersecurity Threat Analyst - Threat Actor Emulation](https://cyberjobs.cc/jobs/senior-staff-cybersecurity-threat-analyst-threat-actor-emulation-e875d08713f1?src=github-jobs) | TJX | Remote (Framingham, MA 01701) | $128,600–$167,200/yr |  | Dec 23 |
 | [Senior Red Team Operator, Applications (CREST Certified)](https://cyberjobs.cc/jobs/senior-red-team-operator-applications-crest-certified-8451890bb36a?src=github-jobs) | Armadin | United Kingdom |  |  | Dec 22 |
 | [Security Researcher](https://cyberjobs.cc/jobs/security-researcher-8f4e101bb1df?src=github-jobs) | BeyondTrust | Remote Canada \| Remote United States |  |  | Dec 22 |
 | [Senior AI/LLM Penetration Tester](https://cyberjobs.cc/jobs/senior-ai-llm-penetration-tester-2e6fb4ead3c6?src=github-jobs) | Bishop Fox | Remote (U.S. Remote) |  | No visa sponsorship | Dec 22 |
@@ -95,7 +97,6 @@
 | [Offensive AI Engineer – Frontier AI Security & Testing, VP](https://cyberjobs.cc/jobs/offensive-ai-engineer-frontier-ai-security-testing-vp-ca4e52dd4573?src=github-jobs) | State Street | Quincy, Massachusetts; Princeton +4 more | $120,000–$202,500/yr |  | Dec 8 |
 | [Security Engineer II, Stores Red Team](https://cyberjobs.cc/jobs/security-engineer-ii-stores-red-team-2e235ea66f84?src=github-jobs) | Amazon | Remote, United States | $159,300–$202,400/yr |  | Dec 7 |
 | [Sr Offensive Security Engineer, ThreatOps](https://cyberjobs.cc/jobs/sr-offensive-security-engineer-threatops-01cd74d80e57?src=github-jobs) | Amazon | Remote, United States | $178,400–$226,700/yr |  | Dec 7 |
-| [Lead, Ethical Hacking, Application Security and AI Assurance Testing](https://cyberjobs.cc/jobs/lead-ethical-hacking-application-security-and-ai-assurance-testing-2f8e7c3f1d4b?src=github-jobs) | Guardian Life | New York; Bethlehem; Holmdel | $121,350–$199,365/yr | No visa sponsorship | Dec 7 |
 | [Principal Consultant, Red Team Operator](https://cyberjobs.cc/jobs/principal-consultant-red-team-operator-9ac0d9f477e9?src=github-jobs) | Kroll | Remote (United States) | $150,000–$200,000/yr |  | Dec 7 |
 | [Cyber Software Eng - E2](https://cyberjobs.cc/jobs/cyber-software-eng-e2-eb10a345bffd?src=github-jobs) | Lockheed Martin | Orlando, FL, United States | $81,100–$150,500/yr | Clearance, can be obtained | Dec 7 |
 | [Offensive Hardware Security Engineer, Platform Security](https://cyberjobs.cc/jobs/offensive-hardware-security-engineer-platform-security-2061d5b3552a?src=github-jobs) | Anthropic | New York City, NY; San Francisco +2 more | $320,000–$405,000/yr | Sponsors visas | Dec 4 |
@@ -113,6 +114,7 @@
 | [Penetration Tester - TS/SCI with Polygraph](https://cyberjobs.cc/jobs/penetration-tester-ts-sci-with-polygraph-fb4df9ae00df?src=github-jobs) | GDIT | McLean, VA, US | $122,230–$165,370/yr | TS/SCI with polygraph, held already | Dec 2 |
 | [Senior Security Engineer, Internal Audit Security](https://cyberjobs.cc/jobs/senior-security-engineer-internal-audit-security-0d489d4bc3be?src=github-jobs) | Amazon | Remote, United States | $178,400–$226,700/yr |  | Dec 1 |
 | [Penetration Tester](https://cyberjobs.cc/jobs/penetration-tester-aaf1464b0df8?src=github-jobs) | MUFG | Jersey City, NJ; Tampa +2 more |  |  | Dec 1 |
+| [Penetration Testing, Associate Vice President](https://cyberjobs.cc/jobs/penetration-testing-associate-vice-president-d709677ee550?src=github-jobs) | MUFG | Tempe, AZ; Jersey City +3 more |  |  | Dec 1 |
 | [Cyber Threat Emulation Operator, Lead](https://cyberjobs.cc/jobs/cyber-threat-emulation-operator-lead-6819a1f8dc29?src=github-jobs) | Toyota North America | Plano, Texas |  |  | Dec 1 |
 | [Senior Security Engineer - Penetration Tester](https://cyberjobs.cc/jobs/senior-security-engineer-penetration-tester-11a1ffdc8119?src=github-jobs) | Truist | Charlotte, NC; Greensboro +4 more | $140,000–$180,000/yr | Top Secret; No visa sponsorship | Dec 1 |
 | [Cyber Security Purple Team Analyst](https://cyberjobs.cc/jobs/cyber-security-purple-team-analyst-ab86d9ddcc90?src=github-jobs) | McKesson | USA, VA, Richmond | $97,500–$162,500/yr |  | Nov 30 |
@@ -138,7 +140,7 @@
 | [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-fd73be908f54?src=github-jobs) | Roadrunner | San Francisco |  |  | Nov 22 |
 | [Lead Cyber AI Engineer](https://cyberjobs.cc/jobs/lead-cyber-ai-engineer-7902cb4d2a8b?src=github-jobs) | STR | Woburn, MA | $173,000–$238,000/yr | Top Secret, held already | Nov 20 |
 | [Senior Offensive Security Pentester - Crypto and Digital Assets, Senior Vice President](https://cyberjobs.cc/jobs/senior-offensive-security-pentester-crypto-and-digital-assets-senior-vice-12b99e95b56d?src=github-jobs) | Citi | Tampa, FL +3 more | $141,440–$212,160/yr |  | Nov 19 |
-| [Cyber & Communications Subject Matter Expert (SME)](https://cyberjobs.cc/jobs/cyber-communications-subject-matter-expert-sme-e1096c474664?src=github-jobs) | M1 Technology | Chantilly, Virginia +3 more |  |  | Nov 19 |
+| [Cyber & Communications Subject Matter Expert (SME)](https://cyberjobs.cc/jobs/cyber-communications-subject-matter-expert-sme-e1096c474664?src=github-jobs) | M1 Technology | Chantilly, Virginia +3 more |  | TS/SCI with polygraph, held already | Nov 19 |
 | [Security Analyst](https://cyberjobs.cc/jobs/security-analyst-7ee54e69cfa6?src=github-jobs) | RunSybil | Remote (United States) | $130,000–$160,000/yr |  | Nov 19 |
 | [Senior Red Team Specialist](https://cyberjobs.cc/jobs/senior-red-team-specialist-276fb0b5f4c7?src=github-jobs) | Wintrust | Chicago, IL | $121,000–$164,000/yr |  | Nov 19 |
 | [Senior Red Team Operator, Network](https://cyberjobs.cc/jobs/senior-red-team-operator-network-e829e888d925?src=github-jobs) | Armadin | Palo Alto |  |  | Nov 18 |
@@ -307,13 +309,14 @@
 | [Penetration Tester](https://cyberjobs.cc/jobs/penetration-tester-6f221c286a86?src=github-jobs) | Software Secured | Remote (Ottawa, Ontario, Canada) |  |  | Oct 8 |
 | [Penetration Tester](https://cyberjobs.cc/jobs/penetration-tester-78624883e888?src=github-jobs) | Sprocket Security | Remote |  |  | Jan 16 |
 
-## United Kingdom and Ireland (51)
+## United Kingdom and Ireland (52)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [Security Researcher - Rapid Response](https://cyberjobs.cc/jobs/security-researcher-rapid-response-50a656d59d11?src=github-jobs) | Censys | Remote (EMEA) | $125,000–$150,000/yr |  | Dec 23 |
 | [Offensive Security Engineer](https://cyberjobs.cc/jobs/offensive-security-engineer-6c80e25e6d2d?src=github-jobs) | Conduct | NYC, US |  |  | Dec 23 |
 | [Senior Red Team Operator, Applications (CREST Certified)](https://cyberjobs.cc/jobs/senior-red-team-operator-applications-crest-certified-8451890bb36a?src=github-jobs) | Armadin | United Kingdom |  |  | Dec 22 |
+| [Assistant Vice President, EMEA Red Team Support](https://cyberjobs.cc/jobs/assistant-vice-president-emea-red-team-support-1c070cfdd851?src=github-jobs) | MUFG | London |  |  | Dec 18 |
 | [Senior Offensive Security Engineer](https://cyberjobs.cc/jobs/senior-offensive-security-engineer-1f7eb63c520c?src=github-jobs) | capital.com | Warsaw, Mazowieckie +9 more |  |  | Dec 17 |
 | [Senior Security Specialist – Penetration Testing](https://cyberjobs.cc/jobs/senior-security-specialist-penetration-testing-15a9eb1167df?src=github-jobs) | London Stock Exchange Group | Remote (United Kingdom - Home Based; ROU-Bucharest-Iuliu Ma… |  |  | Dec 17 |
 | [Hybrid Pentester](https://cyberjobs.cc/jobs/hybrid-pentester-fdcd25447f9e?src=github-jobs) | Aikido Security | Ghent, Oost-Vlaanderen +5 more |  |  | Dec 12 |
@@ -363,10 +366,11 @@
 | [Senior Embedded Security Consultant - Cheltenham](https://cyberjobs.cc/jobs/senior-embedded-security-consultant-cheltenham-e8662645f8cf?src=github-jobs) | IOActive | Bishops Cleeve, United Kingdom |  |  | Aug 5 |
 | [Sr. Exploit Developer (Cheltenham, UK)](https://cyberjobs.cc/jobs/sr-exploit-developer-cheltenham-uk-c86ae0c81a42?src=github-jobs) | VulnCheck | Remote (Cheltenham, United Kingdom) |  |  | Jul 18 |
 
-## Europe (71)
+## Europe (72)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Compliance Operations Specialist, Bug Bounty](https://cyberjobs.cc/jobs/compliance-operations-specialist-bug-bounty-99ceaa0ee6aa?src=github-jobs) | Dataflow Security | Remote (Bassano del Grappa, Vicenza +3 more) |  |  | Dec 29 |
 | [Security Researcher - Rapid Response](https://cyberjobs.cc/jobs/security-researcher-rapid-response-50a656d59d11?src=github-jobs) | Censys | Remote (EMEA) | $125,000–$150,000/yr |  | Dec 23 |
 | [Security Engineer - Penetration Tester](https://cyberjobs.cc/jobs/security-engineer-penetration-tester-72650ddb82a3?src=github-jobs) | Ebury | León |  |  | Dec 23 |
 | [Senior Associate, Offensive Security](https://cyberjobs.cc/jobs/senior-associate-offensive-security-45ae25772388?src=github-jobs) | Pfizer | Greece-Thessaloniki Chortiatis |  |  | Dec 22 |
