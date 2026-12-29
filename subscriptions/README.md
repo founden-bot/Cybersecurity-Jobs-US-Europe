@@ -4,6 +4,8 @@ Copy a specialty link into your RSS reader to follow new jobs. To follow all thr
 
 The country is where you can work from. It includes local and eligible remote jobs. Check each posting for work authorization, clearance and language requirements.
 
+[Compare remote security work by hours, pay and location](remote-security-work.md). See which roles fit around a shift schedule, which require full-time availability and how to follow openings with an application link.
+
 | Country | Security engineering | Security operations and incident response | Governance, risk and compliance | All three |
 | --- | --- | --- | --- | --- |
 | United States | [Engineering](https://cyberjobs.cc/feeds/rss.xml?source=github-watch&country=us&specialty=security-engineering) | [SOC and response](https://cyberjobs.cc/feeds/rss.xml?source=github-watch&country=us&specialty=security-operations) | [GRC](https://cyberjobs.cc/feeds/rss.xml?source=github-watch&country=us&specialty=governance-risk-compliance) | [Save OPML](https://raw.githubusercontent.com/founden-bot/Cybersecurity-Jobs-US-Europe/main/subscriptions/us.opml) |
