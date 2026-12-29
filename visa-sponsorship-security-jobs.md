@@ -1,15 +1,16 @@
 # Cybersecurity jobs with visa sponsorship
 
-114 jobs whose posting says the employer sponsors a work visa, then the [US employers that sponsored the most](#us-employers-that-sponsored-the-most) in the past year. Most postings say nothing about it, so ask where you see no word. Updated December 28, 2026. [All lists](README.md).
+114 jobs whose posting says the employer sponsors a work visa, then the [US employers that sponsored the most](#us-employers-that-sponsored-the-most) in the past year. Most postings say nothing about it, so ask where you see no word. Updated December 29, 2026. [All lists](README.md).
 
 ## United States (97)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Security Engineer, Detection & Response](https://cyberjobs.cc/jobs/security-engineer-detection-response-343f88e50ac5?src=github-jobs) | Aaru | NYC |  | Sponsors visas | Dec 28 |
 | [Security Engineer, Platform Security](https://cyberjobs.cc/jobs/security-engineer-platform-security-888fa1f35128?src=github-jobs) | Aaru | NYC |  | Sponsors visas | Dec 24 |
 | [Staff+ Security Engineer, Strategic Initiatives](https://cyberjobs.cc/jobs/staff-security-engineer-strategic-initiatives-4b1a2465d3ff?src=github-jobs) | Anthropic | New York City, NY; San Francisco +2 more | $485,000–$625,000/yr | Sponsors visas | Dec 22 |
 | [US Public Sector Compliance, Security GRC](https://cyberjobs.cc/jobs/us-public-sector-compliance-security-grc-29e094784468?src=github-jobs) | Anthropic | San Francisco, CA \| New York City, NY | $255,000–$270,000/yr | Clearance, can be obtained; Sponsors visas | Dec 22 |
-| [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-e9e07c79951a?src=github-jobs) | OpenArt AI | San Carlos, California, USA | $180,000–$250,000/yr | Sponsors visas | Dec 22 |
+| [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-e9e07c79951a?src=github-jobs) | OpenArt AI | San Carlos, California, USA | $200,000–$230,000/yr | Sponsors visas | Dec 22 |
 | [Principal DevOps Engineer (Prisma AIRS Platform Infrastructure Security)](https://cyberjobs.cc/jobs/principal-devops-engineer-prisma-airs-platform-infrastructure-security-5c7dc902d36c?src=github-jobs) | Palo Alto Networks | Office - USA - CA - Headquarters | $151,000–$244,200/yr | Sponsors visas | Dec 22 |
 | [Sr Principal Software Engineer (Advanced Threat Prevention)](https://cyberjobs.cc/jobs/sr-principal-software-engineer-advanced-threat-prevention-a8a72b6e0ee8?src=github-jobs) | Palo Alto Networks | Santa Clara, United States of America | $183,600–$297,000/yr | Sponsors visas | Dec 22 |
 | [Staff+ Hypervisor Engineer, Security Labs](https://cyberjobs.cc/jobs/staff-hypervisor-engineer-security-labs-216cbe3925e2?src=github-jobs) | Anthropic | San Francisco, CA | $405,000–$485,000/yr | Sponsors visas | Dec 19 |
@@ -39,7 +40,6 @@
 | [Staff Product Cybersecurity Engineer – In Vehicle Infotainment](https://cyberjobs.cc/jobs/staff-product-cybersecurity-engineer-in-vehicle-infotainment-5a4e6ff2a79f?src=github-jobs) | Ford Motor Company | Palo Alto, CA, United States | $150,200–$283,500/yr | Sponsors visas | Nov 30 |
 | [Engineering Manager, Cybersecurity Products](https://cyberjobs.cc/jobs/engineering-manager-cybersecurity-products-374cadc26c52?src=github-jobs) | Anthropic | San Francisco, CA \| New York City, NY |  | Sponsors visas | Nov 24 |
 | [Sr Principal Software Engineer - Network Security - PanOS](https://cyberjobs.cc/jobs/sr-principal-software-engineer-network-security-panos-d9b5f967402f?src=github-jobs) | Palo Alto Networks | San Jose, United States of America; San Francisco +2 more | $183,600–$297,000/yr | Sponsors visas | Nov 19 |
-| [Sr Principal Machine Learning Engineer (Advanced Threat Protection)](https://cyberjobs.cc/jobs/sr-principal-machine-learning-engineer-advanced-threat-protection-92f22dc78b18?src=github-jobs) | Palo Alto Networks | Santa Clara, United States of America | $190,400–$308,000/yr | Sponsors visas | Nov 17 |
 | [Senior Technical Program Manager, Zero Trust & Cryptographic Resilience](https://cyberjobs.cc/jobs/senior-technical-program-manager-zero-trust-cryptographic-resilience-5e5f4b70cd74?src=github-jobs) | Vanguard via hackajob | Malvern, United States |  | Sponsors visas | Nov 15 |
 | [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-93097cf15be6?src=github-jobs) | Cartesia | \*HQ - San Francisco, CA | $200,000–$240,000/yr | Sponsors visas | Nov 12 |
 | [Principal Machine Learning Engineer (Advanced Threat Protection)](https://cyberjobs.cc/jobs/principal-machine-learning-engineer-advanced-threat-protection-6ab470c21f32?src=github-jobs) | Palo Alto Networks | Office - USA - CA - Headquarters | $163,200–$264,000/yr | Sponsors visas | Nov 11 |

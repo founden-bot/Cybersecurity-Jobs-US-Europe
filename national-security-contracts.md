@@ -1,6 +1,6 @@
 # National Security & Intelligence contracts
 
-58 jobs with AI companies, most of them remote and paid by the hour or the task: solving and reviewing tasks from national security and intelligence work, and checking what AI models say about it. Updated December 28, 2026. [All lists](README.md).
+58 jobs with AI companies, most of them remote and paid by the hour or the task: solving and reviewing tasks from national security and intelligence work, and checking what AI models say about it. Updated December 29, 2026. [All lists](README.md).
 
 ## United States (17)
 
@@ -60,7 +60,7 @@
 | [Explosives & Energetic Materials Expert for AI Safety Audit](https://cyberjobs.cc/jobs/explosives-energetic-materials-expert-for-ai-safety-audit-5e909e64f8d4?src=github-jobs) | SuperAnnotate | Remote (Latvia (Remote)) | up to $70/hr |  | Sep 19 |
 | [Nuclear & Radiological Safety Expert for AI Model Audit](https://cyberjobs.cc/jobs/nuclear-radiological-safety-expert-for-ai-model-audit-7aafb6df417f?src=github-jobs) | SuperAnnotate | Remote (Sweden (Remote)) | up to $74/hr |  | Sep 19 |
 
-## Remote, open in all of these places (35)
+## Jobs spanning all four regions (35)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |

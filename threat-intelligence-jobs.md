@@ -1,8 +1,8 @@
 # Threat Intelligence & Security Research jobs
 
-187 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Updated December 28, 2026. [All lists](README.md).
+188 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=threat-intelligence) or [choose a country and specialty](subscriptions/README.md). Updated December 29, 2026. [All lists](README.md).
 
-## United States (137)
+## United States (138)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -42,7 +42,6 @@
 | [Senior Forensic and Malware Analyst](https://cyberjobs.cc/jobs/senior-forensic-and-malware-analyst-3db85719df86?src=github-jobs) | Peraton | Fort Gordon, GA, United States | $135,000–$216,000/yr | TS/SCI with polygraph, can be obtained | Dec 14 |
 | [Senior Threat Intelligence Analyst, Advanced Cyber Practices](https://cyberjobs.cc/jobs/senior-threat-intelligence-analyst-advanced-cyber-practices-440345db708c?src=github-jobs) | Marsh McLennan | Phoenix, AZ +7 more |  |  | Dec 12 |
 | [Senior Threat Hunting Intelligence Analyst - West (Remote)](https://cyberjobs.cc/jobs/senior-threat-hunting-intelligence-analyst-west-remote-ff5765d7fe87?src=github-jobs) | CrowdStrike | Remote (USA - Remote, CA; USA - Remote +5 more) | $85,000–$120,000/yr |  | Dec 11 |
-| [Sr. Security Researcher (Remote).](https://cyberjobs.cc/jobs/sr-security-researcher-remote-987346e70b40?src=github-jobs) | CrowdStrike | Remote (USA - Remote; USA - Remote, WY; USA - Austin +4 mor… | $100,000–$155,000/yr |  | Dec 11 |
 | [Sr. Threat Hunting Intelligence Analyst - CAO Elite (Remote)](https://cyberjobs.cc/jobs/sr-threat-hunting-intelligence-analyst-cao-elite-remote-5c342446fd46?src=github-jobs) | CrowdStrike | Remote (USA - Remote, VA) | $85,000–$120,000/yr |  | Dec 11 |
 | [Sr. Malware Reverse Engineer](https://cyberjobs.cc/jobs/sr-malware-reverse-engineer-2f3b8503d3bc?src=github-jobs) | Parsons | US - MD (Field Location) | $125,100–$225,200/yr | TS/SCI, held already | Dec 11 |
 | [Cyber Operations SME](https://cyberjobs.cc/jobs/cyber-operations-sme-afc87ab3c377?src=github-jobs) | Peraton | McLean, VA, United States | $176,000–$282,000/yr | TS/SCI with polygraph | Dec 11 |
@@ -50,8 +49,8 @@
 | [Associate Analyst Security Intelligence](https://cyberjobs.cc/jobs/associate-analyst-security-intelligence-4f40ae12223a?src=github-jobs) | Sphere Entertainment Group | Las Vegas, NV | $70,000–$80,000/yr |  | Dec 11 |
 | [Senior Cyber Threat Intelligence Analyst](https://cyberjobs.cc/jobs/senior-cyber-threat-intelligence-analyst-e28dcece82d3?src=github-jobs) | Global Payments | CINCINNATI, OHIO |  | No visa sponsorship | Dec 10 |
 | [Cyber Threat Intelligence Strategic Lead](https://cyberjobs.cc/jobs/cyber-threat-intelligence-strategic-lead-ebdd95c69d6c?src=github-jobs) | S&P Global | New York, NY | $175,000–$200,000/yr |  | Dec 10 |
-| [Senior Insider Threat Analyst](https://cyberjobs.cc/jobs/senior-insider-threat-analyst-235d0663456e?src=github-jobs) | Voya Financial | Remote (United States-Remote; NY-Work@Home, New York; MN-Wo… | $89,170–$148,650/yr |  | Dec 10 |
 | [Sr Threat Intelligence Investigator](https://cyberjobs.cc/jobs/sr-threat-intelligence-investigator-9aaebc2d236b?src=github-jobs) | Oracle via hackajob | Nashville, United States | $108,700–$234,600/yr | TS/SCI, held already | Dec 9 |
+| [Cyber Threat Intelligence Analyst (All Source) - IMMEDIATE OPPORTUNITY](https://cyberjobs.cc/jobs/cyber-threat-intelligence-analyst-all-source-immediate-opportunity-84c6704750e7?src=github-jobs) | BAE Systems | Quantico, VA, United States | $97,008–$164,914/yr |  | Dec 8 |
 | [Cyber Crime Disruption Analyst](https://cyberjobs.cc/jobs/cyber-crime-disruption-analyst-6691858d6f2c?src=github-jobs) | Bank of America | Denver | $95,000–$129,100/yr |  | Dec 8 |
 | [Cyber Reverse Engineer](https://cyberjobs.cc/jobs/cyber-reverse-engineer-0a9bfe0022b0?src=github-jobs) | CACI | Aberdeen Proving Ground, MD, US | $63,800–$127,500/yr | TS/SCI, held already | Dec 8 |
 | [Sr Threat Intelligence Investigator](https://cyberjobs.cc/jobs/sr-threat-intelligence-investigator-bd1bd4d09ed8?src=github-jobs) | Oracle | Nashville, TN +7 more | $108,700–$234,600/yr | TS/SCI, held already | Dec 8 |
@@ -68,11 +67,13 @@
 | [Threat Intelligence Analyst, All Source](https://cyberjobs.cc/jobs/threat-intelligence-analyst-all-source-1ee1a1eaef3a?src=github-jobs) | TRM Labs | Remote (United States) |  |  | Dec 4 |
 | [Sr. Security Intelligence Engineer](https://cyberjobs.cc/jobs/sr-security-intelligence-engineer-8cb74c307e67?src=github-jobs) | Fortinet | Sunnyvale, CA, United States | $245,000–$312,000/yr | No visa sponsorship | Dec 3 |
 | [Staff FinTech Threat Lab Analyst, Threat Intelligence](https://cyberjobs.cc/jobs/staff-fintech-threat-lab-analyst-threat-intelligence-1f81912627f2?src=github-jobs) | Intuit | New York, United States; Mountain View +2 more | $168,500–$228,000/yr |  | Dec 3 |
+| [Manager, Threat Intelligence](https://cyberjobs.cc/jobs/manager-threat-intelligence-8f011a423f2c?src=github-jobs) | The Coca-Cola Company | Atlanta, GA, US | $124,600–$148,200/yr | No visa sponsorship | Dec 2 |
 | [Threat Intelligence Specialist (Part-Time Contract)](https://cyberjobs.cc/jobs/threat-intelligence-specialist-part-time-contract-3033b62de037?src=github-jobs) | Outtake | New York City |  |  | Dec 1 |
 | [Principal Analyst – Information Security – Fraud Threat Intelligence](https://cyberjobs.cc/jobs/principal-analyst-information-security-fraud-threat-intelligence-6bafe401bd45?src=github-jobs) | Target | 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 | $149,000–$268,000/yr |  | Dec 1 |
 | [Undergraduate / Graduate (Spring / Summer) Intern - Cyber Security Research – 5G](https://cyberjobs.cc/jobs/undergraduate-graduate-spring-summer-intern-cyber-security-research-5g-94b5fab1ce12?src=github-jobs) | National Laboratory of the Rockies | Golden, CO | $57,900–$95,500/yr |  | Nov 30 |
 | [Cyber Threat Analyst](https://cyberjobs.cc/jobs/cyber-threat-analyst-cd14c5402cc3?src=github-jobs) | Peraton | Linthicum, MD, United States | $135,000–$216,000/yr | TS/SCI, held already | Nov 30 |
 | [Cybersecurity Threat Intelligence Analyst](https://cyberjobs.cc/jobs/cybersecurity-threat-intelligence-analyst-44f5ee737f82?src=github-jobs) | MANTECH via hackajob | Herndon, United States |  | TS/SCI, held already | Nov 26 |
+| [AVP, Threat Intel](https://cyberjobs.cc/jobs/avp-threat-intel-096d2852c5c3?src=github-jobs) | Travelers | CT - Hartford; US - Nationwide | $173,700–$286,600/yr |  | Nov 25 |
 | [Digital Network Exploitation Analyst 3](https://cyberjobs.cc/jobs/digital-network-exploitation-analyst-3-d7b383365b06?src=github-jobs) | GRVTY | Fort Meade, Maryland, United States | $145,000–$175,000/yr | TS/SCI with polygraph, held already | Nov 24 |
 | [Digital Network Exploitation Analyst (DNEA) - SIGINT, Lead Associate - TS/SCI w/poly](https://cyberjobs.cc/jobs/digital-network-exploitation-analyst-dnea-sigint-lead-associate-ts-sci-w-poly-0f0482b9641f?src=github-jobs) | Peraton | Fort Meade, MD, United States | $112,000–$179,000/yr | TS/SCI with polygraph, held already | Nov 24 |
 | [Exploitation Analyst (EA) - SIGINT, Advisor - TS/SCI w/poly](https://cyberjobs.cc/jobs/exploitation-analyst-ea-sigint-advisor-ts-sci-w-poly-d6a13cf591d2?src=github-jobs) | Peraton | Fort Meade, MD, United States | $146,000–$234,000/yr | TS/SCI with polygraph, held already | Nov 24 |
@@ -93,12 +94,12 @@
 | [Principal Security Researcher](https://cyberjobs.cc/jobs/principal-security-researcher-7e004b9e7bcf?src=github-jobs) | Oracle | Nashville, TN, United States | $114,600–$234,600/yr |  | Nov 12 |
 | [Jr Industrial Control System Cyber Threat Intelligence Analyst / Active Top Secret, SCI e…](https://cyberjobs.cc/jobs/jr-industrial-control-system-cyber-threat-intelligence-analyst-active-top-ee7924fa3897?src=github-jobs) | Peraton | Arlington, VA, United States | $86,000–$138,000/yr | TS/SCI, held already | Nov 12 |
 | [Senior Malware Engineer / Active Top Secret](https://cyberjobs.cc/jobs/senior-malware-engineer-active-top-secret-753daf29deb1?src=github-jobs) | Peraton | Arlington, VA, United States | $135,000–$216,000/yr | TS/SCI, held already | Nov 12 |
+| [Sr. Security Researcher (Remote).](https://cyberjobs.cc/jobs/sr-security-researcher-remote-987346e70b40?src=github-jobs) | CrowdStrike | Remote (USA - Remote; USA - Remote, WY; USA - Austin +4 mor… | $100,000–$155,000/yr |  | Nov 11 |
 | [Senior / Staff Threat Intelligence Engagement Lead (Critical Infrastructure)](https://cyberjobs.cc/jobs/senior-staff-threat-intelligence-engagement-lead-critical-infrastructure-e5ca401aae14?src=github-jobs) | TRM Labs | Remote (United States) | $168,000–$238,000/yr |  | Nov 11 |
 | [Cyber Threat Intelligence Analyst](https://cyberjobs.cc/jobs/cyber-threat-intelligence-analyst-0bd4f0761e37?src=github-jobs) | Fiserv | Berkeley Heights, New Jersey | $110,000–$186,000/yr | No visa sponsorship | Nov 10 |
 | [Security Research Engineer, Risk Signals](https://cyberjobs.cc/jobs/security-research-engineer-risk-signals-0728a779987e?src=github-jobs) | CyberCube | New York Office | $140,000–$160,000/yr |  | Nov 9 |
 | [Sr. Staff Security Researcher](https://cyberjobs.cc/jobs/sr-staff-security-researcher-3212687763bf?src=github-jobs) | Palo Alto Networks | Santa Clara, United States of America; San Francisco +2 more | $147,600–$238,700/yr | No visa sponsorship | Nov 9 |
 | [Cyber Reverse Engineer](https://cyberjobs.cc/jobs/cyber-reverse-engineer-00b7130f8aac?src=github-jobs) | Peraton | Aberdeen Proving Ground, MD, United States | $80,000–$128,000/yr | TS/SCI, held already | Nov 5 |
-| [Senior Vulnerability Analyst](https://cyberjobs.cc/jobs/senior-vulnerability-analyst-029a30589209?src=github-jobs) | Dragos | Remote (United States) | $122,000/yr |  | Nov 4 |
 | [Cyber Intelligence Analyst](https://cyberjobs.cc/jobs/cyber-intelligence-analyst-8a06595e4a50?src=github-jobs) | Peraton | Linthicum, MD, United States | $135,000–$216,000/yr | TS/SCI, held already | Nov 4 |
 | [Cyber Threat Analyst](https://cyberjobs.cc/jobs/cyber-threat-analyst-92676a5ea7d2?src=github-jobs) | AnaVation | Fort Meade, MD | $88660.84–$196000.10/yr | TS/SCI with polygraph, held already | Nov 3 |
 | [Cyber Threat Intelligence Analyst](https://cyberjobs.cc/jobs/cyber-threat-intelligence-analyst-773640dcdf1d?src=github-jobs) | Accenture Federal Services | Lorton, VA | $91,700–$178,700/yr | TS/SCI, held already; No visa sponsorship | Nov 2 |

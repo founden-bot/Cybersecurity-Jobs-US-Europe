@@ -1,6 +1,6 @@
 # AI red teaming and security contracts
 
-35 jobs with AI companies, most of them remote and paid by the hour or the task: breaking AI models, reproducing vulnerabilities, reviewing code and writing security tasks for AI labs. Updated December 28, 2026. [All lists](README.md).
+35 jobs with AI companies, most of them remote and paid by the hour or the task: breaking AI models, reproducing vulnerabilities, reviewing code and writing security tasks for AI labs. Updated December 29, 2026. [All lists](README.md).
 
 ## United States (10)
 
@@ -23,7 +23,7 @@
 | --- | --- | --- | --- | --- | --- |
 | [Application Security Engineer – CVE & Vulnerability Research](https://cyberjobs.cc/jobs/application-security-engineer-cve-vulnerability-research-f15a0a29d34a?src=github-jobs) | Anyone AI | Remote (Argentina - Fully Remote) | $65/hr |  | Oct 10 |
 
-## Remote, open in all of these places (24)
+## Jobs spanning all four regions (24)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
