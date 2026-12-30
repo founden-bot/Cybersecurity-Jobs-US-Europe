@@ -1,12 +1,14 @@
 # Security Architecture & Consulting jobs
 
-762 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=security-architecture) or [choose a country and specialty](subscriptions/README.md). Updated December 29, 2026. [All lists](README.md).
+762 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=security-architecture) or [choose a country and specialty](subscriptions/README.md). Updated December 30, 2026. [All lists](README.md).
 
 ## United States (434)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [Solution Architect, Security](https://cyberjobs.cc/jobs/solution-architect-security-31e59d0ecad4?src=github-jobs) | Coates Group | Chicago, IL | $144,571–$184,000/yr |  | Dec 29 |
+| [Cybersecurity Consultant](https://cyberjobs.cc/jobs/cybersecurity-consultant-1fb24d4c2653?src=github-jobs) | Guidehouse | US - VA, McLean; US - MD, Bethesda | $85,000–$141,000/yr | Public Trust, held already | Dec 29 |
+| [Security Consultant](https://cyberjobs.cc/jobs/security-consultant-d4139db0124f?src=github-jobs) | Jensen Hughes | Remote - United States | $125,000–$165,000/yr |  | Dec 29 |
 | [Cybersecurity Architect \[Multiple Positions Available\]](https://cyberjobs.cc/jobs/cybersecurity-architect-multiple-positions-available-ef1f0efaba9b?src=github-jobs) | JPMorganChase via hackajob | Palo Alto, United States | $195,000–$215,000/yr |  | Dec 29 |
 | [Senior Lead Cloud Security & Identity Architect](https://cyberjobs.cc/jobs/senior-lead-cloud-security-identity-architect-31168d152ca5?src=github-jobs) | Lumen Technologies | Remote, OR, United States | $129,639–$172,852/yr |  | Dec 29 |
 | [Field CISO](https://cyberjobs.cc/jobs/field-ciso-b20fd04a108e?src=github-jobs) | NinjaOne | Remote (United States) | $140,000–$180,000/yr | No visa sponsorship | Dec 29 |
@@ -14,9 +16,11 @@
 | [OT Cybersecurity Solution Engineer Senior Manager](https://cyberjobs.cc/jobs/ot-cybersecurity-solution-engineer-senior-manager-15d269c90b04?src=github-jobs) | Accenture | Chicago, Accenture Tower +5 more | $94,400–$293,800/yr | No visa sponsorship | Dec 28 |
 | [IT Security Architect II](https://cyberjobs.cc/jobs/it-security-architect-ii-448ff2cf5da7?src=github-jobs) | Allegiant | Remote (Las Vegas, NV) | $151,600–$181,900/yr |  | Dec 28 |
 | [Lead Consultant – Exposure & Vulnerability Mgmt. Platform](https://cyberjobs.cc/jobs/lead-consultant-exposure-vulnerability-mgmt-platform-f30daf991f3f?src=github-jobs) | Allstate | Remote (US - Remote) |  | No visa sponsorship | Dec 28 |
-| [Senior Principal Cyber Architect](https://cyberjobs.cc/jobs/senior-principal-cyber-architect-8517f255f505?src=github-jobs) | BAE Systems | Nashua, NH, United States | $132,962–$226,035/yr | TS/SCI, held already | Dec 28 |
 | [Cyber Infrastructure Engineer 2](https://cyberjobs.cc/jobs/cyber-infrastructure-engineer-2-bc7fd884f0aa?src=github-jobs) | Darktrace | Remote (New York Office, United States; Rhode Island (Remot… |  |  | Dec 28 |
+| [Information Security Advisor - IGA RBAC](https://cyberjobs.cc/jobs/information-security-advisor-iga-rbac-9ba563112fbf?src=github-jobs) | Elevance Health | IN-INDIANAPOLIS, 220 VIRGINIA AVE |  | No visa sponsorship | Dec 28 |
 | [Principal Security Architect](https://cyberjobs.cc/jobs/principal-security-architect-63145b0a5671?src=github-jobs) | Engine | Remote - US | $210,800–$248,000/yr |  | Dec 28 |
+| [HMI/Cybersecurity Field Engineer](https://cyberjobs.cc/jobs/hmi-cybersecurity-field-engineer-af40ae58ccb4?src=github-jobs) | GE Vernova | Remote, United States | $83,100–$131,200/yr |  | Dec 28 |
+| [Staff Systems Engineer, Vehicle Security](https://cyberjobs.cc/jobs/staff-systems-engineer-vehicle-security-24243f17d925?src=github-jobs) | Waymo | Mountain View, CA, USA | $230,000–$284,000/yr |  | Dec 28 |
 | [Principal Cyber Architect](https://cyberjobs.cc/jobs/principal-cyber-architect-03a030ddd37e?src=github-jobs) | BAE Systems | Nashua, NH, United States | $118,095–$200,762/yr | TS/SCI, held already | Dec 27 |
 | [Global IT Security Architect](https://cyberjobs.cc/jobs/global-it-security-architect-55e9c77075a5?src=github-jobs) | Honda | Torrance, CA +3 more |  | No visa sponsorship | Dec 27 |
 | [Architect Product Security](https://cyberjobs.cc/jobs/architect-product-security-134ab5d23d9e?src=github-jobs) | JetBlue | Salt Lake City, UT, United States | $105,600–$150,400/yr | No visa sponsorship | Dec 27 |
@@ -29,7 +33,6 @@
 | [Security Architect, Core Infra Engineering (Cloud Architecture, Software Architecture)](https://cyberjobs.cc/jobs/security-architect-core-infra-engineering-cloud-architecture-software-1094a8579588?src=github-jobs) | Oracle via hackajob | Nashville, United States |  |  | Dec 24 |
 | [Data Security Architect](https://cyberjobs.cc/jobs/data-security-architect-96615feddd57?src=github-jobs) | Texas Children's Hospital | Houston, TX, United States |  |  | Dec 24 |
 | [Cybersecurity AI Forward Deployed Engineer Consultant](https://cyberjobs.cc/jobs/cybersecurity-ai-forward-deployed-engineer-consultant-2e3ff534f268?src=github-jobs) | Accenture | Morristown, 1 Speedwell Ave +5 more | $72,400–$235,100/yr | No visa sponsorship | Dec 23 |
-| [Senior Data and AI Cybersecurity Architect](https://cyberjobs.cc/jobs/senior-data-and-ai-cybersecurity-architect-ff96179dc6e6?src=github-jobs) | CenterPoint Energy | Houston, TX, United States |  |  | Dec 23 |
 | [Cyber Patching Subscriptions & Technical Support](https://cyberjobs.cc/jobs/cyber-patching-subscriptions-technical-support-e252f8f83c53?src=github-jobs) | GE Vernova | Longmont, United States | $83,100–$131,200/yr |  | Dec 23 |
 | [Senior Product Security Architect – Connected Health](https://cyberjobs.cc/jobs/senior-product-security-architect-connected-health-696d88f721d6?src=github-jobs) | Hologic | Santa Clara, CA, United States | $114,300–$178,700/yr |  | Dec 23 |
 | [Staff Systems Security Engineer](https://cyberjobs.cc/jobs/staff-systems-security-engineer-b437c1175585?src=github-jobs) | Shield AI | Seattle, WA, US | $144,400–$259,920/yr |  | Dec 23 |
@@ -44,6 +47,7 @@
 | [Industry Security Executive, Healthcare & Life Sciences, Office of the CISO](https://cyberjobs.cc/jobs/industry-security-executive-healthcare-life-sciences-office-of-the-ciso-22eb42912f64?src=github-jobs) | Salesforce | Washington - Bellevue | $218,400–$365,200/yr |  | Dec 22 |
 | [Staff Security Architect, Mission Software Products](https://cyberjobs.cc/jobs/staff-security-architect-mission-software-products-64938824a56d?src=github-jobs) | True Anomaly | Denver, CO; Long Beach, CA | $170,000–$250,000/yr | TS/SCI with polygraph, held already | Dec 22 |
 | [Sr. AI Security Standards Architect](https://cyberjobs.cc/jobs/sr-ai-security-standards-architect-014486f450df?src=github-jobs) | Bank of America | Washington; Charlotte; Jacksonville; Denver; Jersey City; A… | $141,700–$202,700/yr |  | Dec 21 |
+| [IAM Solution Architect](https://cyberjobs.cc/jobs/iam-solution-architect-b6535aeafb1e?src=github-jobs) | Cummins | GA, United States |  |  | Dec 21 |
 | [Managed Security Support Engineer II – DDoS](https://cyberjobs.cc/jobs/managed-security-support-engineer-ii-ddos-6fceedae8d20?src=github-jobs) | F5 | Seattle | $70,100–$105,100/yr |  | Dec 21 |
 | [Sr Director Analyst – SAP Security Strategy (Remote - U.S.)](https://cyberjobs.cc/jobs/sr-director-analyst-sap-security-strategy-remote-u-s-5a5b7045b6f3?src=github-jobs) | Gartner | Remote - United States | $172,000–$202,500/yr |  | Dec 21 |
 | [Cybersecurity Architect Senior Principal](https://cyberjobs.cc/jobs/cybersecurity-architect-senior-principal-b54977856ba2?src=github-jobs) | GDIT | Remote (Any Location / Remote, United States) | $172,999–$234,057/yr | Secret, held already | Dec 21 |
@@ -75,7 +79,6 @@
 | [Cybersecurity Instructor](https://cyberjobs.cc/jobs/cybersecurity-instructor-b7f5b16ff3fb?src=github-jobs) | OPSWAT | Tampa, Florida, United States |  | Clearance, can be obtained | Dec 17 |
 | [Staff Security Engineer](https://cyberjobs.cc/jobs/staff-security-engineer-ace477804a3f?src=github-jobs) | Orbis | Remote - US & Middle East |  | Secret, held already | Dec 17 |
 | [Security Engineer, Product Security](https://cyberjobs.cc/jobs/security-engineer-product-security-63de6c8df9ac?src=github-jobs) | Flexport | Bellevue, Washington, United States | $144,000–$180,000/yr |  | Dec 16 |
-| [Senior AI Security Architect](https://cyberjobs.cc/jobs/senior-ai-security-architect-0631bda69d03?src=github-jobs) | Humana | Remote (Louisville, KY; Charlotte +7 more) | $117,600–$161,700/yr |  | Dec 16 |
 | [Senior Principal Product Cybersecurity Architect (Remote)](https://cyberjobs.cc/jobs/senior-principal-product-cybersecurity-architect-remote-5a9a6057bab4?src=github-jobs) | Johnson Controls | Remote (Milwaukee-Wisconsin-United States of America) | $105,000–$135,000/yr |  | Dec 16 |
 | [Consultant - Security Advisor (AI Threats and Program)](https://cyberjobs.cc/jobs/consultant-security-advisor-ai-threats-and-program-69863c639aba?src=github-jobs) | Kalles Group | Seattle, WA | $200,000–$250,000/yr |  | Dec 16 |
 | [Security Architecture Lead](https://cyberjobs.cc/jobs/security-architecture-lead-e475d78507c5?src=github-jobs) | Northrop Grumman | Remote (United States-Remote) | $161,000–$241,400/yr | Secret, held already | Dec 16 |
@@ -109,6 +112,7 @@
 | [Senior Security Solution Specialist (CO/AZ)](https://cyberjobs.cc/jobs/senior-security-solution-specialist-co-az-38b33f33a7c9?src=github-jobs) | Cohesity | Remote (Denver Metro Area - Colorado - USA (Remote); Phoeni… | $240,000–$300,000/yr |  | Dec 12 |
 | [Cybersecurity ServiceNow Application Senior Advisor](https://cyberjobs.cc/jobs/cybersecurity-servicenow-application-senior-advisor-36238b41ec39?src=github-jobs) | Elevance Health | GA-ATLANTA, 740 W PEACHTREE ST NW; Indiana - Indianapolis |  |  | Dec 12 |
 | [Information System Security Engineer](https://cyberjobs.cc/jobs/information-system-security-engineer-40e906c74c4f?src=github-jobs) | Accenture Federal Services | Herndon, VA | $124,000–$246,400/yr | TS/SCI, held already; No visa sponsorship | Dec 11 |
+| [Senior Principal Cyber Architect](https://cyberjobs.cc/jobs/senior-principal-cyber-architect-9516785ec77e?src=github-jobs) | BAE Systems | Hudson, NH, United States | $132,962–$226,035/yr | TS/SCI | Dec 11 |
 | [Professional Services Consultant - AI Security](https://cyberjobs.cc/jobs/professional-services-consultant-ai-security-b88c0d077e12?src=github-jobs) | Cato Networks | USA |  |  | Dec 11 |
 | [Application Security Architect, CNAPP & CSPM](https://cyberjobs.cc/jobs/application-security-architect-cnapp-cspm-7e09951a5287?src=github-jobs) | CLA | Hudson, WI; Nashville +6 more |  |  | Dec 11 |
 | [Senior Principal Cyber Security Engineer Specialist](https://cyberjobs.cc/jobs/senior-principal-cyber-security-engineer-specialist-ec20c6c8041c?src=github-jobs) | Concurrent Technologies | Columbia, Maryland, United States | $189,882–$240,000/yr | TS/SCI, held already | Dec 11 |
@@ -147,8 +151,9 @@
 | [Enterprise Architecture – Infrastructure and Security Architecture Senior Principal](https://cyberjobs.cc/jobs/enterprise-architecture-infrastructure-and-security-architecture-senior-e90d866db5be?src=github-jobs) | The Cigna Group | Bloomfield, CT; Morris Plains, NJ | $174,800–$291,300/yr |  | Dec 8 |
 | [Security Architect](https://cyberjobs.cc/jobs/security-architect-92902fedab7a?src=github-jobs) | Allworth Financial | Dallas, Texas, United States |  |  | Dec 7 |
 | [Cybersecurity SME](https://cyberjobs.cc/jobs/cybersecurity-sme-da82d53ae0df?src=github-jobs) | Cherokee Federal | Remote (Washington, DC, United States) | $140,000–$155,000/yr | Public Trust, can be obtained | Dec 7 |
+| [Principal Cyber Security Engineer](https://cyberjobs.cc/jobs/principal-cyber-security-engineer-7433cad5ef36?src=github-jobs) | Leidos | Linthicum, MD | $158,650–$286,700/yr | TS/SCI with polygraph, held already | Dec 7 |
 | [Principal IAM-Zero Trust Solutions Architect](https://cyberjobs.cc/jobs/principal-iam-zero-trust-solutions-architect-4739112c6170?src=github-jobs) | Leidos | Odenton, MD | $158,650–$286,700/yr | TS/SCI, held already | Dec 7 |
-| [Senior Security Architect](https://cyberjobs.cc/jobs/senior-security-architect-d164011033d3?src=github-jobs) | Leidos | Bethesda, MD | $135,250–$244,400/yr | TS/SCI with polygraph, held already | Dec 7 |
+| [Senior Cyber Security Engineer](https://cyberjobs.cc/jobs/senior-cyber-security-engineer-016c5172853a?src=github-jobs) | Leidos | 9479 Undisclosed MD Customer Site, United States | $135,250–$244,400/yr | TS/SCI with polygraph, held already | Dec 7 |
 | [Presales Solutions Engineer - Email Security](https://cyberjobs.cc/jobs/presales-solutions-engineer-email-security-889e4fd91b63?src=github-jobs) | SHI International | Remote (Home Office, FL +10 more) | $120,000–$230,000/yr |  | Dec 7 |
 | [Principal Security Architect](https://cyberjobs.cc/jobs/principal-security-architect-424f748b8951?src=github-jobs) | TransUnion | Chicago, Illinois | $168,750–$281,250/yr |  | Dec 7 |
 | [Cyber Resilience Architect (R-00286)](https://cyberjobs.cc/jobs/cyber-resilience-architect-r-00286-becbec8c102f?src=github-jobs) | True Zero Technologies | Washington DC |  |  | Dec 6 |
@@ -190,7 +195,6 @@
 | [Principal Security Architect](https://cyberjobs.cc/jobs/principal-security-architect-d7a0e67daa5f?src=github-jobs) | LPL Financial | Fort Mill, SC +5 more | $153,470–$255,749/yr |  | Nov 24 |
 | [Senior Security Architect](https://cyberjobs.cc/jobs/senior-security-architect-2dc567156fc4?src=github-jobs) | Accenture Federal Services | Washington, DC | $139,300–$282,500/yr | Public Trust; No visa sponsorship | Nov 23 |
 | [Network Security Architect - Principal](https://cyberjobs.cc/jobs/network-security-architect-principal-c1c7509c4531?src=github-jobs) | Amentum | Fort Meade, MD, US | $240,000–$310,000/yr | TS/SCI, held already | Nov 23 |
-| [Senior Security Architect](https://cyberjobs.cc/jobs/senior-security-architect-0addbfe7bce5?src=github-jobs) | Bank of America | Washington; Chicago; Denver | $140,500–$205,000/yr |  | Nov 23 |
 | [Security Field Engineer](https://cyberjobs.cc/jobs/security-field-engineer-fb6a8f74ca42?src=github-jobs) | Modal | New York | $180,000–$270,000/yr |  | Nov 23 |
 | [Global Solutions Architect – AI Security](https://cyberjobs.cc/jobs/global-solutions-architect-ai-security-5bbb4764990f?src=github-jobs) | Palo Alto Networks | Remote - USA - CA | $175,200–$240,900/yr | No visa sponsorship | Nov 23 |
 | [Applied AI Security Engineer](https://cyberjobs.cc/jobs/applied-ai-security-engineer-c6a708f07dae?src=github-jobs) | Tinfoil | San Francisco, CA |  |  | Nov 23 |
@@ -242,7 +246,6 @@
 | [Threat Emulation & Exposure Principal Consultant (Remote)](https://cyberjobs.cc/jobs/threat-emulation-exposure-principal-consultant-remote-bd1e2d627cb5?src=github-jobs) | CrowdStrike | Remote (USA - Remote) | $125,000–$180,000/yr |  | Nov 11 |
 | [Threat Emulation & Exposure Senior Consultant (Remote)](https://cyberjobs.cc/jobs/threat-emulation-exposure-senior-consultant-remote-6bf639f0ab09?src=github-jobs) | CrowdStrike | Remote (USA - Remote) | $100,000–$155,000/yr |  | Nov 11 |
 | [Senior AI & Cyber Defense Instructor (Multilingual Required)](https://cyberjobs.cc/jobs/senior-ai-cyber-defense-instructor-multilingual-required-653d375cf4b5?src=github-jobs) | Darktrace | Remote (Toronto Office; Home Office - US) | $95,000–$120,000/yr |  | Nov 11 |
-| [Forward Deployed Engineer - AI Security](https://cyberjobs.cc/jobs/forward-deployed-engineer-ai-security-b3e7165f7b2e?src=github-jobs) | F5 | San Jose; Boulder (Louisville); Seattle; Chelmsford; New Yo… |  |  | Nov 11 |
 | [Software Security Architect, Operating Systems \| Consumer Devices](https://cyberjobs.cc/jobs/software-security-architect-operating-systems-consumer-devices-f12bfe3b5373?src=github-jobs) | OpenAI | San Francisco | $268,000–$342,000/yr |  | Nov 11 |
 | [Domain Consultant SecOps Transformation](https://cyberjobs.cc/jobs/domain-consultant-secops-transformation-894646863fe3?src=github-jobs) | Palo Alto Networks | Remote (Denver, United States of America; Las Vegas +3 more) | $232,800–$320,100/yr | No visa sponsorship | Nov 11 |
 | [Security Architect (Information Security) - Bay Area](https://cyberjobs.cc/jobs/security-architect-information-security-bay-area-0438b8236eae?src=github-jobs) | Palo Alto Networks | Santa Clara, United States of America | $152,300–$246,400/yr | No visa sponsorship | Nov 11 |
@@ -250,7 +253,6 @@
 | [Security Sales Engineer](https://cyberjobs.cc/jobs/security-sales-engineer-d416524d7b81?src=github-jobs) | Check Point | Remote, United States | $160,000–$190,000/yr | No visa sponsorship | Nov 10 |
 | [Principal Security Engineer (Product & Business Enablement)](https://cyberjobs.cc/jobs/principal-security-engineer-product-business-enablement-6a28c4c5579a?src=github-jobs) | Mariner | Remote (United States) | $115,000–$175,000/yr |  | Nov 10 |
 | [SOC Security Architect, Principal](https://cyberjobs.cc/jobs/soc-security-architect-principal-48eb3fbfe0c0?src=github-jobs) | Positron AI | Remote (United States), Canada | $200,000–$350,000/yr | No visa sponsorship | Nov 10 |
-| [MSP Security Consultant](https://cyberjobs.cc/jobs/msp-security-consultant-19ca0d5f353b?src=github-jobs) | Proactive Technology Management | Ferndale, Michigan, United States |  |  | Nov 10 |
 | [Senior Cyber Security Engineer](https://cyberjobs.cc/jobs/senior-cyber-security-engineer-0188f91ee7dd?src=github-jobs) | Berkshire Hathaway Homestate Companies | Bay Area, California | $175,810–$215,140/yr |  | Nov 9 |
 | [Senior Cyber Security Engineer](https://cyberjobs.cc/jobs/senior-cyber-security-engineer-4e3a13e7c0a7?src=github-jobs) | Berkshire Hathaway Homestate Companies | Sacramento, California | $155,390–$189,140/yr |  | Nov 9 |
 | [Product Security Architect (Remote US)](https://cyberjobs.cc/jobs/product-security-architect-remote-us-0036e616b217?src=github-jobs) | Hitachi | Remote (United States) | $130,000–$160,000/yr | No visa sponsorship | Nov 9 |
@@ -304,8 +306,6 @@
 | [Presales Solutions Engineer - Data Security](https://cyberjobs.cc/jobs/presales-solutions-engineer-data-security-db2d23d430ea?src=github-jobs) | SHI International | Remote (Home Office, CA +7 more) | $96,000–$184,000/yr |  | Oct 22 |
 | [Presales Solutions Engineer - OT/IoT Security](https://cyberjobs.cc/jobs/presales-solutions-engineer-ot-iot-security-27cc4f30b1c3?src=github-jobs) | SHI International | Remote (Home Office, CA +7 more) | $96,000–$184,000/yr |  | Oct 22 |
 | [OT/ICS Cybersecurity Consultant](https://cyberjobs.cc/jobs/ot-ics-cybersecurity-consultant-4ec3d862c92b?src=github-jobs) | Emerson | Austin, TX +3 more |  | No visa sponsorship | Oct 21 |
-| [Security Architect, AI Infrastructure](https://cyberjobs.cc/jobs/security-architect-ai-infrastructure-08078b3b178d?src=github-jobs) | Fluidstack | San Francisco, CA | $275,000–$344,000/yr |  | Oct 21 |
-| [Presales Solutions Engineer - endpoint Security](https://cyberjobs.cc/jobs/presales-solutions-engineer-endpoint-security-b66c33e0ed6d?src=github-jobs) | SHI International | Remote (Home Office, TX, US) | $120,000–$230,000/yr |  | Oct 21 |
 
 The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/roles/security-architecture?src=github-jobs).
 
@@ -354,7 +354,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Principal Software Security Architect](https://cyberjobs.cc/jobs/principal-software-security-architect-6977a5500f23?src=github-jobs) | BeyondTrust | Remote Canada \| Remote United States |  |  | May 14 |
 | [Principal Consultant – Azure, IAM & Endpoint Solutions](https://cyberjobs.cc/jobs/principal-consultant-azure-iam-endpoint-solutions-2c1376124c76?src=github-jobs) | CrucialLogics | Remote (Global), Remote (India) |  |  | Mar 10 |
 
-## United Kingdom and Ireland (118)
+## United Kingdom and Ireland (117)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -427,7 +427,6 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Senior Security Consultant](https://cyberjobs.cc/jobs/senior-security-consultant-87f6de1d2732?src=github-jobs) | Bridewell | London, England, United Kingdom |  | Clearance, can be obtained | Nov 16 |
 | [Sr. Threat Emulation & Exposure Consultant (Remote, GBR)](https://cyberjobs.cc/jobs/sr-threat-emulation-exposure-consultant-remote-gbr-fc82ca529ff5?src=github-jobs) | CrowdStrike | Remote (United Kingdom - Remote) |  |  | Nov 16 |
 | [Member of Technical Staff (Cybersecurity Solutions Architect)](https://cyberjobs.cc/jobs/member-of-technical-staff-cybersecurity-solutions-architect-ce2fcfd5fbb8?src=github-jobs) | Perplexity | San Francisco | $250,000–$350,000/yr |  | Nov 16 |
-| [JDT Security Assurance Architect](https://cyberjobs.cc/jobs/jdt-security-assurance-architect-0d9e02de9cee?src=github-jobs) | DXC Technology via hackajob | Farnborough, United Kingdom |  | Clearance, held already | Nov 15 |
 | [Security Engineer (Scrum) - Secure on-site Hampshire](https://cyberjobs.cc/jobs/security-engineer-scrum-secure-on-site-hampshire-30626609900a?src=github-jobs) | DXC Technology via hackajob | Farnborough, United Kingdom |  |  | Nov 15 |
 | [Microsoft Security Consultant (Purview)](https://cyberjobs.cc/jobs/microsoft-security-consultant-purview-1c3e3c54b6ae?src=github-jobs) | Threatscape | Remote (Manchester, United Kingdom) |  | No visa sponsorship | Nov 14 |
 | [Senior Microsoft Security Consultant / Solution Architect (Sentinel/Defender/Purview)](https://cyberjobs.cc/jobs/senior-microsoft-security-consultant-solution-architect-sentinel-defender-0bae8eb8386f?src=github-jobs) | Threatscape | Remote (London, United Kingdom) |  | No visa sponsorship | Nov 14 |
@@ -439,6 +438,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Security Architect](https://cyberjobs.cc/jobs/security-architect-8c94b0c3de04?src=github-jobs) | Flo Health | London | GBP 100,000–130,000/yr |  | Nov 6 |
 | [Sr Director Analyst – SAP Security Strategy (Remote - Europe)](https://cyberjobs.cc/jobs/sr-director-analyst-sap-security-strategy-remote-europe-adeacd00ed87?src=github-jobs) | Gartner | Remote - United Kingdom; Remote - Ireland; Remote - Netherl… |  |  | Nov 6 |
 | [Security Architect](https://cyberjobs.cc/jobs/security-architect-32f64558493b?src=github-jobs) | BAE Systems Digital Intelligence via ha… | London, United Kingdom |  | Clearance | Nov 3 |
+| [Cybersecurity Architect III (Cybersecurity & Technology Controls)](https://cyberjobs.cc/jobs/cybersecurity-architect-iii-cybersecurity-technology-controls-3751e32430e1?src=github-jobs) | JPMorganChase via hackajob | Glasgow, United Kingdom |  |  | Oct 30 |
 | [Senior Cybersecurity Architect](https://cyberjobs.cc/jobs/senior-cybersecurity-architect-ba61b2b4f83f?src=github-jobs) | JPMorganChase via hackajob | London, United Kingdom |  |  | Oct 29 |
 | [Security Architect - Cloud Security + Zscaler Platform](https://cyberjobs.cc/jobs/security-architect-cloud-security-zscaler-platform-e9441cb84158?src=github-jobs) | Colt Technology Services via hackajob | London, United Kingdom |  |  | Oct 26 |
 | [Security Architect](https://cyberjobs.cc/jobs/security-architect-07c2ba2a8584?src=github-jobs) | NEC Software Solutions | Remote, United Kingdom |  |  | Oct 23 |
@@ -457,7 +457,6 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [PAM Architect](https://cyberjobs.cc/jobs/pam-architect-8f3478ebb08a?src=github-jobs) | WPP | London, United Kingdom |  |  | Sep 23 |
 | [Principal Security Architect (On-Chain security & Custody)](https://cyberjobs.cc/jobs/principal-security-architect-on-chain-security-custody-b590a324b483?src=github-jobs) | BTSE | Remote (Hong Kong, APAC +12 more) |  |  | Sep 17 |
 | [Security Architect - Entra ID/MS/Azure](https://cyberjobs.cc/jobs/security-architect-entra-id-ms-azure-95ee9ec16a0c?src=github-jobs) | Methods | London, England, United Kingdom |  |  | Sep 2 |
-| [Principal OT Security Consultant](https://cyberjobs.cc/jobs/principal-ot-security-consultant-1ce8c09a6629?src=github-jobs) | Bridewell | London, England, United Kingdom |  | Clearance, can be obtained | Sep 1 |
 | [GRC Pre-Sales Consultant / Solutions Engineer – EMEA](https://cyberjobs.cc/jobs/grc-pre-sales-consultant-solutions-engineer-emea-d892423dc4f6?src=github-jobs) | Vanta | Dublin, Ireland |  |  | Aug 20 |
 | [Cybersecurity Consultant / Concierge Security Engineer 2](https://cyberjobs.cc/jobs/cybersecurity-consultant-concierge-security-engineer-2-ca1701ce3715?src=github-jobs) | Arctic Wolf | Newcastle, GBR |  | No visa sponsorship | Aug 17 |
 | [Security Solutions Engineer](https://cyberjobs.cc/jobs/security-solutions-engineer-049b40527f3f?src=github-jobs) | Nebius | Remote - Europe |  |  | Aug 17 |
@@ -477,7 +476,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Join the Growing Cyber Security Practice at Methods](https://cyberjobs.cc/jobs/join-the-growing-cyber-security-practice-at-methods-a14bdbfdee16?src=github-jobs) | Methods | London, England +5 more |  |  | Jan 15 |
 | [AI Security Consultant](https://cyberjobs.cc/jobs/ai-security-consultant-7b12c98178fb?src=github-jobs) | IOActive | Remote (United States), Remote (United Kingdom) +2 more | $75,000–$175,000/yr |  | Oct 14 |
 
-## Europe (200)
+## Europe (201)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -598,6 +597,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Security Architect (AI & Cloud)](https://cyberjobs.cc/jobs/security-architect-ai-cloud-50d41141323c?src=github-jobs) | Plain Concepts | Remote (Arrasate / Mondragón, Basque Country, Spain) |  |  | Nov 11 |
 | [Ingénieur support des solutions de Cybersécurité Senior (F/H)](https://cyberjobs.cc/jobs/ingenieur-support-des-solutions-de-cybersecurite-senior-f-h-25b5a2a35308?src=github-jobs) | Thales | Elancourt |  | Clearance | Nov 11 |
 | [Senior Data Security Sales Engineer](https://cyberjobs.cc/jobs/senior-data-security-sales-engineer-246eb8a6f311?src=github-jobs) | Thales | Bucharest |  |  | Nov 11 |
+| [Security Architect (m/w/d)](https://cyberjobs.cc/jobs/security-architect-m-w-d-d146d7a25cff?src=github-jobs) | DHL | Bonn, Germany |  |  | Nov 10 |
 | [Senior Cyber Security Architect / Cloud Security Architect](https://cyberjobs.cc/jobs/senior-cyber-security-architect-cloud-security-architect-fbc72fe5cf72?src=github-jobs) | Integrity360 | Stockholm |  |  | Nov 9 |
 | [Snr Network Security Architect / Consultant](https://cyberjobs.cc/jobs/snr-network-security-architect-consultant-762fa0bc5874?src=github-jobs) | Integrity360 | Stockholm |  |  | Nov 9 |
 | [Presales Security & Network Architect](https://cyberjobs.cc/jobs/presales-security-network-architect-d7fe99b319c4?src=github-jobs) | Profile Software | Kallithéa, Attiki, Greece |  |  | Nov 9 |

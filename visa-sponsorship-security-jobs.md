@@ -1,6 +1,6 @@
 # Cybersecurity jobs with visa sponsorship
 
-114 jobs whose posting says the employer sponsors a work visa, then the [US employers that sponsored the most](#us-employers-that-sponsored-the-most) in the past year. Most postings say nothing about it, so ask where you see no word. Updated December 29, 2026. [All lists](README.md).
+114 jobs whose posting says the employer sponsors a work visa, then the [US employers that sponsored the most](#us-employers-that-sponsored-the-most) in the past year. Most postings say nothing about it, so ask where you see no word. Updated December 30, 2026. [All lists](README.md).
 
 ## United States (97)
 

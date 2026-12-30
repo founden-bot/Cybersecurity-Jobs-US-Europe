@@ -1,29 +1,43 @@
 # Security Engineering jobs
 
-2,055 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=security-engineering) or [choose a country and specialty](subscriptions/README.md). Updated December 29, 2026. [All lists](README.md).
+2,055 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=security-engineering) or [choose a country and specialty](subscriptions/README.md). Updated December 30, 2026. [All lists](README.md).
 
-## United States (1,549)
+## United States (1,553)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Senior Systems Security Engineer](https://cyberjobs.cc/jobs/senior-systems-security-engineer-fd09cc069a22?src=github-jobs) | Anduril Industries | Broomfield, Colorado +3 more | $158,000–$210,000/yr | Secret, can be obtained | Dec 30 |
+| [Sr. Backend Engineer - Data Security (Hybrid)](https://cyberjobs.cc/jobs/sr-backend-engineer-data-security-hybrid-394229a15288?src=github-jobs) | CrowdStrike | USA - New York, NY; USA - Austin, TX | $140,000–$220,000/yr | Clearance, can be obtained | Dec 30 |
+| [Sr. Backend Engineer, Falcon NG-SIEM, Global Serverless Platform (Hybrid)](https://cyberjobs.cc/jobs/sr-backend-engineer-falcon-ng-siem-global-serverless-platform-hybrid-141599043524?src=github-jobs) | CrowdStrike | USA - New York, NY | $140,000–$220,000/yr |  | Dec 30 |
+| [Cybersecurity Engineer](https://cyberjobs.cc/jobs/cybersecurity-engineer-0962593aa4c1?src=github-jobs) | Amentum | Tampa, FL, US | $120,000–$128,000/yr |  | Dec 29 |
 | [Information Systems Security Specialist](https://cyberjobs.cc/jobs/information-systems-security-specialist-6d7b99e2c81c?src=github-jobs) | Booz Allen Hamilton | Andrews AFB, MD | $77,600–$176,000/yr | TS/SCI, held already | Dec 29 |
+| [Information Security Launch Intern (Summer 2027)](https://cyberjobs.cc/jobs/information-security-launch-intern-summer-2027-0322c10278b0?src=github-jobs) | CrowdStrike | USA - Sunnyvale, CA | $28–$35/hr |  | Dec 29 |
 | [Lead Security Engineer – CrowdStrike](https://cyberjobs.cc/jobs/lead-security-engineer-crowdstrike-731a5c2370dc?src=github-jobs) | Expleo | Minneapolis, United States | $70–$80/hr |  | Dec 29 |
-| [Security Engineer – Automation](https://cyberjobs.cc/jobs/security-engineer-automation-141b8caa9bbb?src=github-jobs) | Expleo | United States | $65–$75/hr |  | Dec 29 |
+| [Senior Information Security Engineer - Secure SDLC](https://cyberjobs.cc/jobs/senior-information-security-engineer-secure-sdlc-940d33d21e93?src=github-jobs) | Highmark Health | Remote (PA, Working at Home - Pennsylvania; MD +3 more) | $102,700/yr |  | Dec 29 |
 | [DevOps - Lead Software Engineer (Cybersecurity & Technology Controls)](https://cyberjobs.cc/jobs/devops-lead-software-engineer-cybersecurity-technology-controls-b6e36a79d05f?src=github-jobs) | JPMorganChase via hackajob | Columbus, United States |  |  | Dec 29 |
 | [Lead Software Engineer (Cybersecurity & Technology Controls)](https://cyberjobs.cc/jobs/lead-software-engineer-cybersecurity-technology-controls-dcb866fe8937?src=github-jobs) | JPMorganChase via hackajob | Jersey City, United States |  |  | Dec 29 |
+| [ServiceNow Platform Security Engineer](https://cyberjobs.cc/jobs/servicenow-platform-security-engineer-ab71ff900f2b?src=github-jobs) | LIGHTFEATHER IO | Washington, DC | $150,000–$165,000/yr | TS/SCI, held already | Dec 29 |
 | [Network Security Test Engineer](https://cyberjobs.cc/jobs/network-security-test-engineer-96ae0bbdb12f?src=github-jobs) | Lumen Technologies | Remote, OR, United States | $103,711–$138,281/yr | Clearance, can be obtained | Dec 29 |
 | [Senior Systems Security Engineer](https://cyberjobs.cc/jobs/senior-systems-security-engineer-593f0682873d?src=github-jobs) | Lumen Technologies | Remote, OR, United States | $82,969–$110,625/yr |  | Dec 29 |
+| [Staff Security Firmware Engineer](https://cyberjobs.cc/jobs/staff-security-firmware-engineer-ec9578636155?src=github-jobs) | Micron | Longmont-MAX- Office, CO; Folsom, CA | $144,000–$245,000/yr |  | Dec 29 |
+| [VMware Network & Security Engineer (NSX / vDefend / Avi)](https://cyberjobs.cc/jobs/vmware-network-security-engineer-nsx-vdefend-avi-758762618ebe?src=github-jobs) | PGTEK | Remote (United States) | $140,000–$220,000/yr | Clearance | Dec 29 |
+| [Network Security Specialist - Level III](https://cyberjobs.cc/jobs/network-security-specialist-level-iii-3e1759adc7b8?src=github-jobs) | Resource Management Concepts | Crane, Indiana, United States | $75,000–$85,000/yr | Secret, held already | Dec 29 |
+| [Senior Security Engineer, Insider Trust](https://cyberjobs.cc/jobs/senior-security-engineer-insider-trust-0fdd599f4963?src=github-jobs) | Robinhood | Remote (US, Remote) | $187,000–$220,000/yr |  | Dec 29 |
+| [Cybersecurity Incident Commander](https://cyberjobs.cc/jobs/cybersecurity-incident-commander-1d3973410bd1?src=github-jobs) | SoFi | WA - Seattle; UT - Cottonwood Heights; CA - San Francisco;… |  |  | Dec 29 |
+| [AI Security & Cybersecurity, Technology Intern - Full-time Internship (Jan -June 2027)](https://cyberjobs.cc/jobs/ai-security-cybersecurity-technology-intern-full-time-internship-jan-june-2027-36c7c91fc6e4?src=github-jobs) | State Street | Austin, Texas; BOSTON; Quincy, Massachusetts | $41,600–$65,000/yr |  | Dec 29 |
+| [Sr. Staff Software Engineer-Backend Platform (Zero Trust Exchange)](https://cyberjobs.cc/jobs/sr-staff-software-engineer-backend-platform-zero-trust-exchange-db34a6e414e6?src=github-jobs) | Zscaler | Santa Clara, California, USA | $180,000–$225,000/yr |  | Dec 29 |
 | [Security Engineer, Telco](https://cyberjobs.cc/jobs/security-engineer-telco-f4b143c17173?src=github-jobs) | Check Point | Remote, United States | $121,000–$190,000/yr | No visa sponsorship | Dec 28 |
 | [Senior Security Engineer, Operations Analyst](https://cyberjobs.cc/jobs/senior-security-engineer-operations-analyst-b5ebe65cedd2?src=github-jobs) | Compass | New York City | $153,000–$171,000/yr |  | Dec 28 |
 | [Endpoint Vulnerability Engineer I](https://cyberjobs.cc/jobs/endpoint-vulnerability-engineer-i-140e1b28a314?src=github-jobs) | Foundation Medicine | Boston, MA +3 more | $78,320–$97,900/yr |  | Dec 28 |
 | [Cybersecurity Engineer ( Splunk SOAR, Axonius, or Archer)](https://cyberjobs.cc/jobs/cybersecurity-engineer-splunk-soar-axonius-or-archer-26334e3d62d2?src=github-jobs) | Horizon Industries Limited | Columbus, OH or Richmond, VA | $155,000–$165,000/yr | Top Secret | Dec 28 |
+| [Senior Threat and Vulnerability Engineer](https://cyberjobs.cc/jobs/senior-threat-and-vulnerability-engineer-a4ba6657dd81?src=github-jobs) | Humana | Louisville, KY; Fort Lauderdale +4 more | $106,900–$147,000/yr |  | Dec 28 |
 | [Senior Specialist, Security Engineer](https://cyberjobs.cc/jobs/senior-specialist-security-engineer-f091a7367f21?src=github-jobs) | Pearson | London, United Kingdom |  |  | Dec 28 |
 | [Sr. Security Engineer (Virtualization)](https://cyberjobs.cc/jobs/sr-security-engineer-virtualization-9a0376cd5ec9?src=github-jobs) | SpaceX | Redmond, WA | $190,000–$270,000/yr |  | Dec 28 |
-| [Staff Systems Engineer, Vehicle Security](https://cyberjobs.cc/jobs/staff-systems-engineer-vehicle-security-24243f17d925?src=github-jobs) | Waymo | Mountain View, CA, USA | $230,000–$284,000/yr |  | Dec 28 |
 | [Cyber Defense Full Stack Engineer](https://cyberjobs.cc/jobs/cyber-defense-full-stack-engineer-5de7cf4e9c17?src=github-jobs) | BAE Systems | Remote (El Paso, TX, United States) | $79,370–$134,929/yr | Clearance, can be obtained | Dec 27 |
 | [Cyber Security Lead](https://cyberjobs.cc/jobs/cyber-security-lead-f6b0b2eea65b?src=github-jobs) | BAE Systems | Sterling, VA, United States | $173,023–$294,137/yr |  | Dec 27 |
 | [Cyber Security Software Developer Internship](https://cyberjobs.cc/jobs/cyber-security-software-developer-internship-2176a204a8a5?src=github-jobs) | BAE Systems | Falls Church, VA, United States | $57,200–$79,537/yr |  | Dec 27 |
 | [Cyber Security Systems Engineer (Expert)](https://cyberjobs.cc/jobs/cyber-security-systems-engineer-expert-76eb7a416c10?src=github-jobs) | BAE Systems | Herndon, VA, United States | $149,603–$254,317/yr |  | Dec 27 |
+| [Security Systems Engineer (Remote)](https://cyberjobs.cc/jobs/security-systems-engineer-remote-edbfda84ba02?src=github-jobs) | BAE Systems | Remote (Fort Walton Beach, FL +3 more) | $108,787–$184,937/yr | Secret | Dec 27 |
 | [Senior Principal System Security Lead](https://cyberjobs.cc/jobs/senior-principal-system-security-lead-7a878383a0ea?src=github-jobs) | BAE Systems | Totowa, NJ, United States | $153,377–$260,743/yr | Secret, can be obtained | Dec 27 |
 | [Senior System Security Engineer](https://cyberjobs.cc/jobs/senior-system-security-engineer-f5a3479c2541?src=github-jobs) | Battelle | Columbus, OH, United States | $128,800–$183,600/yr | Top Secret, held already | Dec 27 |
 | [Information Security Engineer (Onsite)](https://cyberjobs.cc/jobs/information-security-engineer-onsite-2fa3469352b3?src=github-jobs) | Cisco | RTP, North Carolina, US | $130,500–$175,000/yr | TS/SCI with polygraph | Dec 27 |
@@ -43,7 +57,6 @@
 | [Senior Enterprise Security Engineer](https://cyberjobs.cc/jobs/senior-enterprise-security-engineer-e9e2ed571379?src=github-jobs) | Chime Financial | Chicago, IL +5 more | $130,000–$180,000/yr |  | Dec 24 |
 | [Senior Cybersecurity Engineer](https://cyberjobs.cc/jobs/senior-cybersecurity-engineer-61cf16d23984?src=github-jobs) | Credence | McLean, Virginia +7 more | $140,000–$200,000/yr | Secret, can be obtained | Dec 24 |
 | [Cybersecurity Engineer (Splunk Administrator)](https://cyberjobs.cc/jobs/cybersecurity-engineer-splunk-administrator-55c5aba03a26?src=github-jobs) | GDIT | Bossier City, LA, US | $85,000–$115,000/yr | Public Trust, held already | Dec 24 |
-| [Test Engineer Principal (Security)](https://cyberjobs.cc/jobs/test-engineer-principal-security-aeabf5512bb3?src=github-jobs) | GDIT | Any Location / Remote, United States | $99,923–$132,250/yr | Public Trust, held already | Dec 24 |
 | [Cybersecurity Engineer](https://cyberjobs.cc/jobs/cybersecurity-engineer-b8807c9e0866?src=github-jobs) | Kiniksa Pharmaceuticals | Lexington, MA | $131,000–$148,000/yr |  | Dec 24 |
 | [Sr. Edge Security Engineer](https://cyberjobs.cc/jobs/sr-edge-security-engineer-594605aa60a6?src=github-jobs) | LPL Financial | Fort Mill, SC +7 more | $100,631–$167,787/yr |  | Dec 24 |
 | [Software Engineer / Principal Software Engineer - Cyber](https://cyberjobs.cc/jobs/software-engineer-principal-software-engineer-cyber-5908807060c5?src=github-jobs) | Northrop Grumman | United States-California-El Segundo | $81,500–$141,500/yr | Secret, held already | Dec 24 |
@@ -64,12 +77,12 @@
 | [Staff Security Engineer](https://cyberjobs.cc/jobs/staff-security-engineer-7571d78a8fad?src=github-jobs) | CVS Health | Remote (Work At Home-California; Work At Home-Arkansas; Wor… | $106,605–$284,280/yr |  | Dec 23 |
 | [Security Engineer (TVM), Ford Energy](https://cyberjobs.cc/jobs/security-engineer-tvm-ford-energy-7dca94a13240?src=github-jobs) | Ford Motor Company | Glendale, KY, United States | $86,600–$166,200/yr | No visa sponsorship | Dec 23 |
 | [Cybersecurity Engineer](https://cyberjobs.cc/jobs/cybersecurity-engineer-c962a5062f40?src=github-jobs) | GDIT | International, United States | $190,273–$257,427/yr | Secret, held already | Dec 23 |
+| [Security Control Assessor - TS/SCI with Polygraph](https://cyberjobs.cc/jobs/security-control-assessor-ts-sci-with-polygraph-85e971c3cf7a?src=github-jobs) | GDIT | Bethesda, MD, US | $156,037–$211,109/yr | TS/SCI with polygraph, held already | Dec 23 |
 | [Cybersecurity Engineer](https://cyberjobs.cc/jobs/cybersecurity-engineer-776b1c66018c?src=github-jobs) | Humana | Remote Kentucky; Remote New York; Remote Illinois; Remote T… | $89,000–$121,400/yr |  | Dec 23 |
 | [DevOps and Security Engineer](https://cyberjobs.cc/jobs/devops-and-security-engineer-47d7a3a4b16f?src=github-jobs) | Instead | San Francisco | $180,000–$250,000/yr |  | Dec 23 |
 | [Lead, Software Engineering - Embedded GPS/Cryptography](https://cyberjobs.cc/jobs/lead-software-engineering-embedded-gps-cryptography-8fd3683579db?src=github-jobs) | L3Harris | Yorba Linda, CA, United States | $135,000–$250,500/yr | Secret, can be obtained | Dec 23 |
 | [Lead Cybersecurity Automation Engineer – Web Application Firewall](https://cyberjobs.cc/jobs/lead-cybersecurity-automation-engineer-web-application-firewall-aaa357be5504?src=github-jobs) | M&T Bank | Buffalo, NY | $116,400–$194,000/yr |  | Dec 23 |
 | [Senior Principal Cyber Network Engineer](https://cyberjobs.cc/jobs/senior-principal-cyber-network-engineer-4f0201a12206?src=github-jobs) | MANTECH via hackajob | Chantilly, United States |  | TS/SCI with polygraph, held already | Dec 23 |
-| [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-1c28f1cef558?src=github-jobs) | Medeloop | Montréal, Quebec +5 more |  |  | Dec 23 |
 | [Applied Scientist - Cybersecurity](https://cyberjobs.cc/jobs/applied-scientist-cybersecurity-3eb8e8c3f194?src=github-jobs) | Mistral AI | Paris |  |  | Dec 23 |
 | [Principal Security Engineer (Palo Alto Strata Cloud)](https://cyberjobs.cc/jobs/principal-security-engineer-palo-alto-strata-cloud-41615e34610a?src=github-jobs) | Navy Federal Credit Union | Vienna, VA +5 more | $131,700–$206,450/yr |  | Dec 23 |
 | [Senior Security Engineer, Agentic AI & Automation (Hybrid - Seattle, WA)](https://cyberjobs.cc/jobs/senior-security-engineer-agentic-ai-automation-hybrid-seattle-wa-f13eb449725e?src=github-jobs) | Nordstrom | Seattle, WA | $142,000–$220,500/yr |  | Dec 23 |
@@ -77,7 +90,6 @@
 | [Principal / Senior Principal Embedded Systems Security Engineer](https://cyberjobs.cc/jobs/principal-senior-principal-embedded-systems-security-engineer-ca31228f506f?src=github-jobs) | Northrop Grumman | United States-New York-Bethpage | $129,500–$194,500/yr |  | Dec 23 |
 | [Principal/Sr. Principal Systems Security Engineer](https://cyberjobs.cc/jobs/principal-sr-principal-systems-security-engineer-276e2fcd2eab?src=github-jobs) | Northrop Grumman | United States-Texas-San Antonio | $107,000–$160,500/yr | Top Secret, held already | Dec 23 |
 | [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-bdd034be19fe?src=github-jobs) | Oracle via hackajob | Nashville, United States | $82,200–$187,000/yr |  | Dec 23 |
-| [Information Security Engineer II](https://cyberjobs.cc/jobs/information-security-engineer-ii-310d97218947?src=github-jobs) | Payscale | Remote-United States | $95,440–$119,300/yr |  | Dec 23 |
 | [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-3304c85c2414?src=github-jobs) | Procare Solutions | Denver, CO | $139,700–$153,300/yr |  | Dec 23 |
 | [Member of Technical Staff, Infrastructure Security](https://cyberjobs.cc/jobs/member-of-technical-staff-infrastructure-security-0855bf5d010c?src=github-jobs) | Profound | New York, New York |  |  | Dec 23 |
 | [Staff Software Engineer, Privacy Engineering](https://cyberjobs.cc/jobs/staff-software-engineer-privacy-engineering-710b91b077df?src=github-jobs) | Rivian and Volkswagen Group Technologies | Irvine, California | $190,000–$260,250/yr |  | Dec 23 |
@@ -121,18 +133,15 @@
 | [Information Systems Security Engineer (ISSE) – TS/SCI](https://cyberjobs.cc/jobs/information-systems-security-engineer-isse-ts-sci-3ac73d0c77d8?src=github-jobs) | Vantor | Herndon, VA | $145,000–$195,000/yr | TS/SCI with polygraph, can be obtained | Dec 22 |
 | [Security Engineer Senior](https://cyberjobs.cc/jobs/security-engineer-senior-867bbd361fcb?src=github-jobs) | 9th Way Insignia | Washington, District of Columbia, United States | $75,272–$108,272/yr | Public Trust, can be obtained | Dec 21 |
 | [Corporate Security Engineer II](https://cyberjobs.cc/jobs/corporate-security-engineer-ii-bafb685dc8db?src=github-jobs) | Airwallex | US - San Francisco | $123,000–$211,000/yr |  | Dec 21 |
-| [Engineer II - Information System Security](https://cyberjobs.cc/jobs/engineer-ii-information-system-security-072cf4bcb5d6?src=github-jobs) | BAE Systems | Broomfield, CO +3 more | $79,365–$134,921/yr | TS/SCI with polygraph, held already | Dec 21 |
 | [Security Engineer, Infrastructure Security](https://cyberjobs.cc/jobs/security-engineer-infrastructure-security-928b9f33481b?src=github-jobs) | Baseten | Remote | $200,000–$300,000/yr |  | Dec 21 |
 | [Information Systems Security Engineer (ISSE)](https://cyberjobs.cc/jobs/information-systems-security-engineer-isse-6d6e68d4f86e?src=github-jobs) | CACI | Sterling, VA, US | $113,200–$237,800/yr | TS/SCI with polygraph, held already | Dec 21 |
 | [Network & Security Engineer (Cisco)](https://cyberjobs.cc/jobs/network-security-engineer-cisco-777f64363d2b?src=github-jobs) | CSX | Jacksonville, FL, United States |  |  | Dec 21 |
-| [Senior Infrastructure Security Engineer](https://cyberjobs.cc/jobs/senior-infrastructure-security-engineer-d3bdcef81d09?src=github-jobs) | Fiserv | Sunnyvale, California | $146,000–$228,000/yr | No visa sponsorship | Dec 21 |
 | [Cyber Systems Integration Engineer Senior Principal](https://cyberjobs.cc/jobs/cyber-systems-integration-engineer-senior-principal-2578bf20a337?src=github-jobs) | GDIT | Remote (Any Location / Remote, United States) | $172,999–$234,057/yr | Secret, held already | Dec 21 |
 | [Zero Trust Network Engineer Senior Principal](https://cyberjobs.cc/jobs/zero-trust-network-engineer-senior-principal-7e97a6f885bc?src=github-jobs) | GDIT | Remote (Any Location / Remote, United States) | $172,999–$234,057/yr | Secret, held already | Dec 21 |
 | [Network Security Engineer](https://cyberjobs.cc/jobs/network-security-engineer-37b058bc65e7?src=github-jobs) | Google Fiber | Remote | $137,000–$222,000/yr |  | Dec 21 |
 | [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-692d7c3995d4?src=github-jobs) | Keyfactor | Remote (United States (Remote)) |  |  | Dec 21 |
 | [Cybersecurity Systems Engineer](https://cyberjobs.cc/jobs/cybersecurity-systems-engineer-a37f219d05a2?src=github-jobs) | Leidos | Linthicum Heights, MD | $111,150–$200,925/yr | TS/SCI, held already | Dec 21 |
 | [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-4476fbf695e6?src=github-jobs) | Leidos | Bethesda, MD | $111,150–$200,925/yr | TS/SCI with polygraph, held already | Dec 21 |
-| [ServiceNow Platform Security Engineer](https://cyberjobs.cc/jobs/servicenow-platform-security-engineer-6179fe8ac368?src=github-jobs) | LIGHTFEATHER IO | Washington, DC | $150,000–$165,000/yr | TS/SCI, held already | Dec 21 |
 | [Network Security Engineer - Boston](https://cyberjobs.cc/jobs/network-security-engineer-boston-b798df8051f5?src=github-jobs) | Motion Recruitment | Boston, MA, United States |  |  | Dec 21 |
 | [Principal Cyber Software Engineer](https://cyberjobs.cc/jobs/principal-cyber-software-engineer-22b28d29633b?src=github-jobs) | Nightwing via hackajob | Sterling, United States | $99,000–$206,000/yr | Secret, can be obtained | Dec 21 |
 | [Senior Cybersecurity Analyst](https://cyberjobs.cc/jobs/senior-cybersecurity-analyst-9177185186c9?src=github-jobs) | Nightwing via hackajob | Sterling, United States | $77,000–$163,000/yr | TS/SCI, held already | Dec 21 |
@@ -150,9 +159,7 @@
 | [Information Security Eng 1](https://cyberjobs.cc/jobs/information-security-eng-1-4c5b9da71a47?src=github-jobs) | The Church of Jesus Christ of Latter-da… | Riverton, UT, United States |  |  | Dec 21 |
 | [Security Information and Event Management (SIEM) Engineer](https://cyberjobs.cc/jobs/security-information-and-event-management-siem-engineer-1f14bcbe3cca?src=github-jobs) | BAE Systems | Annapolis Junction, MD, United States | $149,603–$254,317/yr | TS/SCI with polygraph, held already | Dec 20 |
 | [Security Engineer III (Cybersecurity & Technology Controls)](https://cyberjobs.cc/jobs/security-engineer-iii-cybersecurity-technology-controls-47b32cb6c4d7?src=github-jobs) | JPMorganChase via hackajob | Jersey City, United States |  |  | Dec 20 |
-| [Cyber/Electromagnetic Warfare Research Engineer – Summer 2027 Graduate Intern (Onsite)](https://cyberjobs.cc/jobs/cyber-electromagnetic-warfare-research-engineer-summer-2027-graduate-intern-1c98d79dcb00?src=github-jobs) | RTX | Cambridge, MA, US | $42,000–$88,000/yr | Clearance | Dec 20 |
 | [Cybersecurity Engineer](https://cyberjobs.cc/jobs/cybersecurity-engineer-54c18dbcec8a?src=github-jobs) | Trane Technologies | Davidson, NC, United States | $117,673.33–$164,675.00/yr |  | Dec 20 |
-| [IT Cybersecurity Analyst - Data Security Engineer](https://cyberjobs.cc/jobs/it-cybersecurity-analyst-data-security-engineer-a1b90b195b25?src=github-jobs) | WEC Energy Group | Milwaukee, WI, United States | $78,702.26/yr |  | Dec 20 |
 | [Staff+ Hypervisor Engineer, Security Labs](https://cyberjobs.cc/jobs/staff-hypervisor-engineer-security-labs-216cbe3925e2?src=github-jobs) | Anthropic | San Francisco, CA | $405,000–$485,000/yr | Sponsors visas | Dec 19 |
 | [Lead Engineer, Security Engineering SASE](https://cyberjobs.cc/jobs/lead-engineer-security-engineering-sase-b43a0479f0e2?src=github-jobs) | Cencora | Conshohocken, PA +3 more |  |  | Dec 19 |
 | [Cybersecurity Engineer Principal (Splunk / EDR)](https://cyberjobs.cc/jobs/cybersecurity-engineer-principal-splunk-edr-792c55161457?src=github-jobs) | GDIT | Remote (Any Location / Remote, United States) | $123,250–$166,750/yr | Top Secret, held already | Dec 19 |
@@ -166,6 +173,7 @@
 | [Software Systems Engineer - Cyber Solutions](https://cyberjobs.cc/jobs/software-systems-engineer-cyber-solutions-4e67e76d930e?src=github-jobs) | CACI | Florham Park, NJ, US | $113,200–$237,800/yr | TS/SCI, held already | Dec 18 |
 | [Sr. Network Security Engineer](https://cyberjobs.cc/jobs/sr-network-security-engineer-e97036452131?src=github-jobs) | Centuria | Norfolk, VA |  | Secret, held already | Dec 18 |
 | [Data Scientist, Web Security](https://cyberjobs.cc/jobs/data-scientist-web-security-9c6b6e307083?src=github-jobs) | Cloudflare | Austin, TX +6 more | $170,000–$234,000/yr |  | Dec 18 |
+| [Staff Security Engineer](https://cyberjobs.cc/jobs/staff-security-engineer-87eada79dfb1?src=github-jobs) | Collective Health | San Francisco, CA \| Lehi +2 more | $200,000–$250,000/yr |  | Dec 18 |
 | [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-468ddc57ae2c?src=github-jobs) | Composio | San Francisco | $200,000–$400,000/yr |  | Dec 18 |
 | [Staff Software Engineer, Security](https://cyberjobs.cc/jobs/staff-software-engineer-security-553bae28e0cb?src=github-jobs) | CoreWeave | San Francisco, CA | $207,000–$275,000/yr |  | Dec 18 |
 | [Senior Security Engineer, Proactive Security - Platform](https://cyberjobs.cc/jobs/senior-security-engineer-proactive-security-platform-e9ddeed5f560?src=github-jobs) | DoorDash | Remote (United States - Remote) | $159,800–$235,000/yr |  | Dec 18 |
@@ -203,14 +211,13 @@
 | [Security Engineer - Corporate Security](https://cyberjobs.cc/jobs/security-engineer-corporate-security-ad38a75fba18?src=github-jobs) | Bitsight | Remote (Boston, MA; Raleigh, NC; Remote USA) | $92,000–$115,000/yr |  | Dec 17 |
 | [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-7fa369d5ed95?src=github-jobs) | Block | Remote (Salt Lake City, UT, United States of America) | $180,000–$270,000/yr |  | Dec 17 |
 | [Cyber Security Data Protection Engineer (New or Recent Graduate)](https://cyberjobs.cc/jobs/cyber-security-data-protection-engineer-new-or-recent-graduate-63d6f9d9fe82?src=github-jobs) | BMO | Chicago, IL, USA | $55,000–$110,000/yr |  | Dec 17 |
-| [Cybersecurity Technical Writer / Editor](https://cyberjobs.cc/jobs/cybersecurity-technical-writer-editor-e780659f00dd?src=github-jobs) | CACI | Remote (Any State), United States | $61,600–$129,300/yr | Public Trust, held already | Dec 17 |
 | [Principal Security Engineer, Security Platform](https://cyberjobs.cc/jobs/principal-security-engineer-security-platform-4cebc8d61369?src=github-jobs) | Equinix | Dallas, TX +2 more |  |  | Dec 17 |
 | [Network Security Engineer Junior](https://cyberjobs.cc/jobs/network-security-engineer-junior-b28108c8989a?src=github-jobs) | GDIT | Ashburn, VA, US | $85,425–$115,575/yr | Public Trust, held already | Dec 17 |
 | [Network Security Engineer Senior](https://cyberjobs.cc/jobs/network-security-engineer-senior-935b0551148a?src=github-jobs) | GDIT | Ashburn, VA, US | $126,589–$167,325/yr | Public Trust, held already | Dec 17 |
+| [Security Control Assessor (SCA) I](https://cyberjobs.cc/jobs/security-control-assessor-sca-i-f94b5dc6a0b0?src=github-jobs) | GDIT | Colorado Springs, CO, US | $132,392–$158,815/yr | TS/SCI with polygraph, held already | Dec 17 |
 | [Network Security Engineer](https://cyberjobs.cc/jobs/network-security-engineer-08c98932f95d?src=github-jobs) | Gritter Francona | Washington, District of Columbia +3 more |  | Clearance, can be obtained | Dec 17 |
 | [Member of Technical Staff - Security Engineer](https://cyberjobs.cc/jobs/member-of-technical-staff-security-engineer-bcc202769e6b?src=github-jobs) | Halluminate | San Francisco | $253,000–$321,000/yr |  | Dec 17 |
 | [Security Engineer - Hybrid (Tampa)](https://cyberjobs.cc/jobs/security-engineer-hybrid-tampa-e3e2ef3e908e?src=github-jobs) | Hearst | Tampa, FL, United States |  |  | Dec 17 |
-| [Mission Relevant Terrain-Cyber (MRT-C)](https://cyberjobs.cc/jobs/mission-relevant-terrain-cyber-mrt-c-99df4c861dd4?src=github-jobs) | Leidos | Odenton, MD | $111,150–$200,925/yr | TS/SCI, held already | Dec 17 |
 | [Cyber Software Eng Stf - E4](https://cyberjobs.cc/jobs/cyber-software-eng-stf-e4-fec836589382?src=github-jobs) | Lockheed Martin | Orlando, FL +3 more | $120,600–$224,000/yr | Clearance, can be obtained | Dec 17 |
 | [Information System Security Engineer (ISSE)](https://cyberjobs.cc/jobs/information-system-security-engineer-isse-536656f9db0c?src=github-jobs) | Lockheed Martin | MD, United States | $135,700–$251,900/yr | Clearance, held already | Dec 17 |
 | [Senior Cyber Systems Administrator - TS/SCI with Poly Required](https://cyberjobs.cc/jobs/senior-cyber-systems-administrator-ts-sci-with-poly-required-7581a9ad1e60?src=github-jobs) | Lockheed Martin | Littleton, CO +3 more | $95,900–$178,100/yr | TS/SCI with polygraph, held already | Dec 17 |
@@ -299,27 +306,19 @@
 | [Cyber Systems Security Engineering Stf - Level 4](https://cyberjobs.cc/jobs/cyber-systems-security-engineering-stf-level-4-a84831408ee0?src=github-jobs) | Lockheed Martin | Colorado Springs, CO +3 more | $135,700–$251,900/yr | Secret, held already | Dec 15 |
 | [Senior IT Systems Engineer – Cybersecurity & Networking](https://cyberjobs.cc/jobs/senior-it-systems-engineer-cybersecurity-networking-980a32152828?src=github-jobs) | Motorola Solutions | Schaumburg, IL; Greater Chicago Area | $82,700–$115,400/yr | Clearance, can be obtained | Dec 15 |
 | [Sr. Security Data Engineer & Developer](https://cyberjobs.cc/jobs/sr-security-data-engineer-developer-e1cd59b61a12?src=github-jobs) | MUFG | Jersey City, NJ | $103,000–$168,000/yr |  | Dec 15 |
-| [Cyber Systems Engineer (Level 3 or 4)](https://cyberjobs.cc/jobs/cyber-systems-engineer-level-3-or-4-e0e16f27dcdc?src=github-jobs) | Northrop Grumman | United States-Virginia-Dulles | $125,300–$187,900/yr | Top Secret, held already | Dec 15 |
-| [Principal Cyber Systems Engineer](https://cyberjobs.cc/jobs/principal-cyber-systems-engineer-2d63e6b6e622?src=github-jobs) | Northrop Grumman | United States-Colorado-Colorado Springs | $118,000–$176,500/yr | TS/SCI, held already | Dec 15 |
-| [Cybersecurity Vulnerability Analyst](https://cyberjobs.cc/jobs/cybersecurity-vulnerability-analyst-69f7a9813f0e?src=github-jobs) | Peraton | Linthicum, MD, United States | $80,000–$128,000/yr | Secret, held already | Dec 15 |
-| [Senior Cybersecurity Network Defense Administrator](https://cyberjobs.cc/jobs/senior-cybersecurity-network-defense-administrator-957edec4cb7d?src=github-jobs) | Peraton | Radford, VA, United States | $112,000–$179,000/yr | Secret, held already | Dec 15 |
-| [Cyber Resiliency Engineer](https://cyberjobs.cc/jobs/cyber-resiliency-engineer-bc144ca1910c?src=github-jobs) | QTS Data Centers | Atlanta Suwanee, GA, US |  |  | Dec 15 |
-| [Embedded Software Security Engineer II](https://cyberjobs.cc/jobs/embedded-software-security-engineer-ii-983dc74bef54?src=github-jobs) | Raytheon US via hackajob | Tewksbury, United States | $68,900–$131,100/yr | Secret, can be obtained | Dec 15 |
-| [Senior Embedded Software Security Engineer](https://cyberjobs.cc/jobs/senior-embedded-software-security-engineer-586d04e98781?src=github-jobs) | Raytheon US via hackajob | Woburn, United States | $86,800–$165,200/yr | Secret, can be obtained | Dec 15 |
 
 The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/roles/security-engineering?src=github-jobs).
 
-## Canada (85)
+## Canada (84)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-1c28f1cef558?src=github-jobs) | Medeloop | Montréal, Quebec +5 more |  |  | Dec 23 |
 | [Principal Agentic AI Engineer (Global Security)](https://cyberjobs.cc/jobs/principal-agentic-ai-engineer-global-security-a96aac169570?src=github-jobs) | RBC | 16 YORK ST:TORONTO |  |  | Dec 22 |
 | [Network & Security Administrator](https://cyberjobs.cc/jobs/network-security-administrator-b3596788b670?src=github-jobs) | Collectivfide Insurance Brokers | Cambridge, Ontario | CAD 60,000–90,000/yr |  | Dec 21 |
+| [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-50a58cc8b71c?src=github-jobs) | Greenhouse | Ontario | CAD 129,000–200,000/yr | No visa sponsorship | Dec 21 |
 | [Software Security Engineer](https://cyberjobs.cc/jobs/software-security-engineer-907b688c8740?src=github-jobs) | Arista Networks | Vancouver, British Columbia, Canada | CAD 95,000–145,000/yr |  | Dec 18 |
 | [Canada Research Chair (Tier 1 or Tier 2) in Cybersecurity (Engineering)](https://cyberjobs.cc/jobs/canada-research-chair-tier-1-or-tier-2-in-cybersecurity-engineering-587d2893690d?src=github-jobs) | University of Alberta | Edmonton, AB, Canada |  |  | Dec 18 |
 | [Security Engineer, Email, Messaging and Domain Security (Mid-level / Senior)](https://cyberjobs.cc/jobs/security-engineer-email-messaging-and-domain-security-mid-level-senior-560bd813acfa?src=github-jobs) | Xsolla | Montreal, Baku +4 more |  |  | Dec 18 |
-| [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-89011e308e19?src=github-jobs) | Clutch Technologies | Toronto | CAD 150,000–200,000/yr |  | Dec 17 |
 | [Principal Security Engineer, Security Platform](https://cyberjobs.cc/jobs/principal-security-engineer-security-platform-4cebc8d61369?src=github-jobs) | Equinix | Dallas, TX +2 more |  |  | Dec 17 |
 | [Senior Security Software Engineer](https://cyberjobs.cc/jobs/senior-security-software-engineer-e205da7ada99?src=github-jobs) | Jobber | Toronto | CAD 145,860/yr |  | Dec 16 |
 | [Staff Security Software Engineer](https://cyberjobs.cc/jobs/staff-security-software-engineer-2b3a15d2fecc?src=github-jobs) | Jobber | Edmonton | CAD 169,235/yr |  | Dec 16 |
@@ -399,11 +398,10 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-795a3b270e4b?src=github-jobs) | Asymmetric Research | Remote (AMER) |  |  | Nov 24 |
 | [Security engineer (H/F)](https://cyberjobs.cc/jobs/security-engineer-h-f-90fdba3a45cf?src=github-jobs) | Advens | Montréal, Québec, Canada |  |  | Apr 30 |
 
-## United Kingdom and Ireland (177)
+## United Kingdom and Ireland (174)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Security Engineer II](https://cyberjobs.cc/jobs/security-engineer-ii-e2faf05d7f59?src=github-jobs) | Zilch | Zilch UK |  |  | Dec 29 |
 | [Senior Specialist, Security Engineer](https://cyberjobs.cc/jobs/senior-specialist-security-engineer-f091a7367f21?src=github-jobs) | Pearson | London, United Kingdom |  |  | Dec 28 |
 | [Security Engineer II, Differentiated Security Team (DST)](https://cyberjobs.cc/jobs/security-engineer-ii-differentiated-security-team-dst-e7d505a4ec37?src=github-jobs) | Amazon | London, United Kingdom |  |  | Dec 23 |
 | [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-30cc20f63240?src=github-jobs) | Conduct | London, UK |  |  | Dec 23 |
@@ -472,7 +470,6 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Splunk Security Engineer](https://cyberjobs.cc/jobs/splunk-security-engineer-cb1af33791f5?src=github-jobs) | GDIT | BEL Mons - Supreme HQ Allied Powers EU (APC155) | $107,744–$138,000/yr | Secret, held already | Dec 2 |
 | [Security Engineer - London](https://cyberjobs.cc/jobs/security-engineer-london-640d6fd924a8?src=github-jobs) | H Company | Hybrid London |  |  | Dec 2 |
 | [Security Engineer - Paris](https://cyberjobs.cc/jobs/security-engineer-paris-0e74d57d878e?src=github-jobs) | H Company | Hybrid Paris |  |  | Dec 2 |
-| [IT Security Officer](https://cyberjobs.cc/jobs/it-security-officer-44733d0d771e?src=github-jobs) | Leidos | Farnborough, Hampshire, UK |  | Clearance | Dec 2 |
 | [Security Engineer, Attack Surface Management (ASM)](https://cyberjobs.cc/jobs/security-engineer-attack-surface-management-asm-806e020eb7c3?src=github-jobs) | Mimecast | Great Britain - London |  |  | Dec 2 |
 | [Cyber Security Manager](https://cyberjobs.cc/jobs/cyber-security-manager-d7a4eb66279b?src=github-jobs) | Amentum | OCONUS-Diego Garcia, United Kingdom |  | Secret, held already | Dec 1 |
 | [Electrical, Automation and Cyber Engineer](https://cyberjobs.cc/jobs/electrical-automation-and-cyber-engineer-d2ebf81f6236?src=github-jobs) | American Bureau of Shipping | Newcastle Upon Tyne, Tyne and Wear, United Kingdom |  |  | Dec 1 |
@@ -564,7 +561,6 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Security Engineer, AWS Security](https://cyberjobs.cc/jobs/security-engineer-aws-security-74d97f09cb88?src=github-jobs) | Amazon | Sydney, New South Wales +3 more |  | Clearance, can be obtained | Sep 9 |
 | [Senior Security Engineer - AI](https://cyberjobs.cc/jobs/senior-security-engineer-ai-11a04f271636?src=github-jobs) | Qube Research & Technologies | London |  |  | Sep 9 |
 | [2027 Internship – Security Engineer](https://cyberjobs.cc/jobs/2027-internship-security-engineer-cc2122ad0446?src=github-jobs) | Qube Research & Technologies | London, Paris |  |  | Sep 8 |
-| [Lead IT Security Engineer (Cybersecurity & Platform Security)](https://cyberjobs.cc/jobs/lead-it-security-engineer-cybersecurity-platform-security-597fe0a837a2?src=github-jobs) | DTCC | LONDON, United Kingdom |  | Clearance | Sep 1 |
 | [Senior Staff Security Engineer, AI Security](https://cyberjobs.cc/jobs/senior-staff-security-engineer-ai-security-8b653ea101ac?src=github-jobs) | Ripple | London, UK |  |  | Aug 21 |
 | [Staff/Principal Software Engineer (AI Security)](https://cyberjobs.cc/jobs/staff-principal-software-engineer-ai-security-4553ad493a23?src=github-jobs) | Cyberhaven | Remote (Bangalore) |  |  | Jul 23 |
 | [Senior Platform Security Engineer - AI Resilience & Security Enhancements (Contract)](https://cyberjobs.cc/jobs/senior-platform-security-engineer-ai-resilience-security-enhancements-contract-a2a8fbb52e0f?src=github-jobs) | Form3 | Remote (100% Remote (Europe\*)) |  |  | Jul 14 |
@@ -589,7 +585,6 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Security System Engineer (m/w/d) - PKI](https://cyberjobs.cc/jobs/security-system-engineer-m-w-d-pki-279719e0d293?src=github-jobs) | SITS Group | Basel, Basel-Stadt, Switzerland |  |  | Dec 29 |
 | [Senior Infrastructure Security Engineer](https://cyberjobs.cc/jobs/senior-infrastructure-security-engineer-778ac208531b?src=github-jobs) | Filigran | Remote (France) |  |  | Dec 28 |
 | [Senior Cybersecurity Specialist](https://cyberjobs.cc/jobs/senior-cybersecurity-specialist-fc0d2c96a3b9?src=github-jobs) | Netcompany | Warsaw, Masovian Voivodeship, Poland |  |  | Dec 28 |
-| [Cyber Security Specialist](https://cyberjobs.cc/jobs/cyber-security-specialist-31d6881429bb?src=github-jobs) | Prosus | Amsterdam |  |  | Dec 28 |
 | [Endpoint Engineer, Patch & Vulnerability Management](https://cyberjobs.cc/jobs/endpoint-engineer-patch-vulnerability-management-400e23a92ba8?src=github-jobs) | Cencora | Vilnius, Lithuania |  |  | Dec 26 |
 | [1767 - Senior Information Systems Security Engineer (ISSE)](https://cyberjobs.cc/jobs/1767-senior-information-systems-security-engineer-isse-b1dfb161e704?src=github-jobs) | Sigma Defense | Rome, New York +3 more | $125,000–$155,000/yr | Secret, can be obtained | Dec 25 |
 | [Cyber Security Engineer](https://cyberjobs.cc/jobs/cyber-security-engineer-29ad438529d3?src=github-jobs) | Cepal Hellas Financial Services | Nea Smyrni, Attica, Greece |  |  | Dec 24 |
@@ -750,6 +745,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Senior Software Development Engineer, AWS Security, AWS Secinformatics](https://cyberjobs.cc/jobs/senior-software-development-engineer-aws-security-aws-secinformatics-a2dc94dffbba?src=github-jobs) | Amazon | Courbevoie, France |  |  | Nov 26 |
 | [Senior Information Security Engineer](https://cyberjobs.cc/jobs/senior-information-security-engineer-7679c9b9c95f?src=github-jobs) | Nozomi Networks | Mendrisio, Switzerland |  |  | Nov 26 |
 | [Cryptography Bill of Material (CBOM) and Post-Quantum Cryptography (PQC) Internship (6 mo…](https://cyberjobs.cc/jobs/cryptography-bill-of-material-cbom-and-post-quantum-cryptography-pqc-internship-8ebc7d62a146?src=github-jobs) | Thales | Praha |  |  | Nov 26 |
+| [Cloud Cybersecurity Engineer](https://cyberjobs.cc/jobs/cloud-cybersecurity-engineer-2a06776f84af?src=github-jobs) | 3Y Health | Remote |  |  | Nov 25 |
 | [Lead Network and Cybersecurity Engineer (m/f/d)](https://cyberjobs.cc/jobs/lead-network-and-cybersecurity-engineer-m-f-d-584a8381ebbc?src=github-jobs) | GE Vernova | Berlin |  |  | Nov 25 |
 | [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-6a484783be01?src=github-jobs) | hyperexponential | Warsaw (hybrid) |  |  | Nov 25 |
 | [Ingénieur en Cybersécurité – Méthodes Formelles (F/H)](https://cyberjobs.cc/jobs/ingenieur-en-cybersecurite-methodes-formelles-f-h-6a9336116bd8?src=github-jobs) | Thales | La Ciotat |  |  | Nov 25 |
