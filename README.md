@@ -1,24 +1,24 @@
 # Cybersecurity Jobs in the US, Canada, UK and Europe
 
-8,540 jobs open now, read from employers' own job boards and hiring platforms, and updated twice a day, last on **December 30, 2026**. A job that closes leaves the list.
+8,538 jobs open now, read from employers' own job boards and hiring platforms, and updated twice a day, last on **December 30, 2026**. A job that closes leaves the list.
 
 [Follow new openings by country and specialty](subscriptions/README.md) in your feed reader. Choose security engineering, security operations or governance, risk and compliance.
 
 | Kind of work | Open jobs |
 | --- | --- |
 | [Jobs with application links](jobs-with-applications.md) | 27 |
-| [Security Engineering](security-engineering-jobs.md) | 2,055 |
+| [Security Engineering](security-engineering-jobs.md) | 2,054 |
 | [Security Operations & Incident Response](security-operations-jobs.md) | 1,217 |
-| [Governance, Risk & Compliance (GRC)](governance-risk-compliance-jobs.md) | 1,201 |
-| [Security Leadership](security-leadership-jobs.md) | 1,041 |
+| [Governance, Risk & Compliance (GRC)](governance-risk-compliance-jobs.md) | 1,204 |
+| [Security Leadership](security-leadership-jobs.md) | 1,042 |
 | [Application & Product Security](application-security-jobs.md) | 827 |
-| [Security Architecture & Consulting](security-architecture-jobs.md) | 762 |
-| [Identity & Access Management](identity-access-jobs.md) | 446 |
-| [Penetration Testing & Red Team](offensive-security-jobs.md) | 401 |
+| [Security Architecture & Consulting](security-architecture-jobs.md) | 764 |
+| [Identity & Access Management](identity-access-jobs.md) | 441 |
+| [Penetration Testing & Red Team](offensive-security-jobs.md) | 400 |
 | [Cloud Security](cloud-security-jobs.md) | 297 |
-| [Threat Intelligence & Security Research](threat-intelligence-jobs.md) | 185 |
-| [Remote, any kind](remote-security-jobs.md) | 1,902 |
-| [Asks for a security clearance](cleared-security-jobs.md) | 1,856 |
+| [Threat Intelligence & Security Research](threat-intelligence-jobs.md) | 184 |
+| [Remote, any kind](remote-security-jobs.md) | 1,904 |
+| [Asks for a security clearance](cleared-security-jobs.md) | 1,855 |
 | [Sponsors a work visa](visa-sponsorship-security-jobs.md) | 114 |
 | [AI red teaming and security contracts](ai-red-team-contracts.md) | 35 |
 | [National Security & Intelligence contracts](national-security-contracts.md) | 58 |
@@ -31,19 +31,23 @@ Each link opens the job on [CyberJobs.cc](https://cyberjobs.cc/?src=github-jobs)
 
 ## The newest
 
-### United States (5,979)
+### United States (5,974)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [Senior Product Security Engineer](https://cyberjobs.cc/jobs/senior-product-security-engineer-badfef8c4555?src=github-jobs) | Anduril Industries | Broomfield, Colorado +3 more | $158,000–$210,000/yr | Secret, can be obtained | Dec 30 |
 | [Senior Systems Security Engineer](https://cyberjobs.cc/jobs/senior-systems-security-engineer-fd09cc069a22?src=github-jobs) | Anduril Industries | Broomfield, Colorado +3 more | $158,000–$210,000/yr | Secret, can be obtained | Dec 30 |
+| [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-d0b55953fe13?src=github-jobs) | Check Point | Remote, United States | $135,000–$160,000/yr | No visa sponsorship | Dec 30 |
 | [Sr. Backend Engineer - Data Security (Hybrid)](https://cyberjobs.cc/jobs/sr-backend-engineer-data-security-hybrid-394229a15288?src=github-jobs) | CrowdStrike | USA - New York, NY; USA - Austin, TX | $140,000–$220,000/yr | Clearance, can be obtained | Dec 30 |
 | [Sr. Backend Engineer, Falcon NG-SIEM, Global Serverless Platform (Hybrid)](https://cyberjobs.cc/jobs/sr-backend-engineer-falcon-ng-siem-global-serverless-platform-hybrid-141599043524?src=github-jobs) | CrowdStrike | USA - New York, NY | $140,000–$220,000/yr |  | Dec 30 |
 | [Sr. Engineer II, Falcon NG-SIEM Serverless Global (Hybrid)](https://cyberjobs.cc/jobs/sr-engineer-ii-falcon-ng-siem-serverless-global-hybrid-3bfb38b43fe7?src=github-jobs) | CrowdStrike | USA - New York, NY; USA - Austin +3 more | $160,000–$260,000/yr |  | Dec 30 |
+| [Director of Threat Hunting](https://cyberjobs.cc/jobs/director-of-threat-hunting-0bda5c0ad275?src=github-jobs) | Cyderes | Remote (United States, Orlando, FL) |  |  | Dec 30 |
 | [Staff Software Engineer, Application Security](https://cyberjobs.cc/jobs/staff-software-engineer-application-security-98f29a0c203a?src=github-jobs) | Juniper Square | Remote (Americas (USA or Canada)) | $225,000–$265,000/yr |  | Dec 30 |
 | [Sr. Security Engineer, GRC Fintech & Financial Services](https://cyberjobs.cc/jobs/sr-security-engineer-grc-fintech-financial-services-169fb101c4b2?src=github-jobs) | SpaceX | Palo Alto, CA | $200,000–$280,000/yr |  | Dec 30 |
 | [Sr. Security Engineer, GRC Fintech & Financial Services](https://cyberjobs.cc/jobs/sr-security-engineer-grc-fintech-financial-services-a1ff9e784ae1?src=github-jobs) | SpaceX | Austin, TX |  |  | Dec 30 |
 | [Sr. Security Engineer, GRC Fintech & Financial Services](https://cyberjobs.cc/jobs/sr-security-engineer-grc-fintech-financial-services-b017fbee8a58?src=github-jobs) | SpaceX | Washington, DC | $185,000–$265,000/yr |  | Dec 30 |
+| [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-59bd3eb571ba?src=github-jobs) | Two Six Technologies | Arlington, Virginia | $140,000–$185,000/yr | TS/SCI, held already | Dec 30 |
+| [(USA) Principal, Systems and Infrastructure Engineer, Information Security](https://cyberjobs.cc/jobs/usa-principal-systems-and-infrastructure-engineer-information-security-858617a27168?src=github-jobs) | Walmart | Remote ((USA) Bentonville Global Tech AR BENTONVILLE Home O… | $110,000–$220,000/yr |  | Dec 30 |
 | [Insider Threat System Analyst - Data Scientist - #977](https://cyberjobs.cc/jobs/insider-threat-system-analyst-data-scientist-977-7f4f903b050c?src=github-jobs) | Allen Integrated Solutions | Springfield, Virginia, United States |  | TS/SCI with polygraph, held already | Dec 29 |
 | [Cyber Security Analyst II](https://cyberjobs.cc/jobs/cyber-security-analyst-ii-fc15717d0b67?src=github-jobs) | Amentum | MacDill AFB, FL, US | $77,000–$83,000/yr | TS/SCI, held already | Dec 29 |
 | [Cybersecurity Engineer](https://cyberjobs.cc/jobs/cybersecurity-engineer-0962593aa4c1?src=github-jobs) | Amentum | Tampa, FL, US | $120,000–$128,000/yr |  | Dec 29 |
@@ -51,6 +55,7 @@ Each link opens the job on [CyberJobs.cc](https://cyberjobs.cc/?src=github-jobs)
 | [Information Systems Security Manager (ISSM) – TS/SCI w/Poly](https://cyberjobs.cc/jobs/information-systems-security-manager-issm-ts-sci-w-poly-fc8f8d311ff4?src=github-jobs) | Amentum | Linthicum, MD, US | $175,000–$230,000/yr | TS/SCI, held already | Dec 29 |
 | [Security Analyst](https://cyberjobs.cc/jobs/security-analyst-237c749d38ef?src=github-jobs) | AnaVation | Quantico, VA | $71536.49–$180817.80/yr | TS/SCI with polygraph, held already | Dec 29 |
 | [Senior Incident Response Engagement Manager](https://cyberjobs.cc/jobs/senior-incident-response-engagement-manager-ad20536067bd?src=github-jobs) | Arctic Wolf | Remote, United States; Remote, Canada | $130,200–$240,000/yr |  | Dec 29 |
+| [Head of Security](https://cyberjobs.cc/jobs/head-of-security-554a075d7ff6?src=github-jobs) | Assembled | San Francisco, CA | $270,000–$330,000/yr |  | Dec 29 |
 | [Information Systems Security Specialist](https://cyberjobs.cc/jobs/information-systems-security-specialist-6d7b99e2c81c?src=github-jobs) | Booz Allen Hamilton | Andrews AFB, MD | $77,600–$176,000/yr | TS/SCI, held already | Dec 29 |
 | [ABMS-DI ICAM Privileged Access Management PAM Engineering Lead](https://cyberjobs.cc/jobs/abms-di-icam-privileged-access-management-pam-engineering-lead-54fb251661ec?src=github-jobs) | CACI | Remote (Any State), United States | $114,600–$252,100/yr | Secret, held already | Dec 29 |
 | [Internal Auditor - (I.T./Cyber)](https://cyberjobs.cc/jobs/internal-auditor-i-t-cyber-bdad9d8e329a?src=github-jobs) | Cleveland Clinic | Independence West Creek, United States |  |  | Dec 29 |
@@ -70,24 +75,20 @@ Each link opens the job on [CyberJobs.cc](https://cyberjobs.cc/?src=github-jobs)
 | [Engineering - Cloud Security - Security Architecture & Platform Engineering - Associate -…](https://cyberjobs.cc/jobs/engineering-cloud-security-security-architecture-platform-engineering-associate-d3a5e765c705?src=github-jobs) | Goldman Sachs | Seattle, WA, United States |  |  | Dec 29 |
 | [Cybersecurity Consultant](https://cyberjobs.cc/jobs/cybersecurity-consultant-1fb24d4c2653?src=github-jobs) | Guidehouse | US - VA, McLean; US - MD, Bethesda | $85,000–$141,000/yr | Public Trust, held already | Dec 29 |
 | [Managing Consultant, Cybersecurity Audit & Risk Management Lead](https://cyberjobs.cc/jobs/managing-consultant-cybersecurity-audit-risk-management-lead-8f5a49923574?src=github-jobs) | Guidehouse | US - VA, McLean; US - MD +2 more | $130,000–$216,000/yr | Public Trust, held already | Dec 29 |
-| [Senior Information Security Engineer - Secure SDLC](https://cyberjobs.cc/jobs/senior-information-security-engineer-secure-sdlc-940d33d21e93?src=github-jobs) | Highmark Health | Remote (PA, Working at Home - Pennsylvania; MD +3 more) | $102,700/yr |  | Dec 29 |
-| [Information Security Compliance Specialist - Onsite and Clearance Required](https://cyberjobs.cc/jobs/information-security-compliance-specialist-onsite-and-clearance-required-e7077768be00?src=github-jobs) | ICF | Washington, DC | $98,187–$166,919/yr | Top Secret, held already | Dec 29 |
-| [Security Consultant](https://cyberjobs.cc/jobs/security-consultant-d4139db0124f?src=github-jobs) | Jensen Hughes | Remote - United States | $125,000–$165,000/yr |  | Dec 29 |
-| [Cybersecurity Architect \[Multiple Positions Available\]](https://cyberjobs.cc/jobs/cybersecurity-architect-multiple-positions-available-ef1f0efaba9b?src=github-jobs) | JPMorganChase via hackajob | Palo Alto, United States | $195,000–$215,000/yr |  | Dec 29 |
-| [DevOps - Lead Software Engineer (Cybersecurity & Technology Controls)](https://cyberjobs.cc/jobs/devops-lead-software-engineer-cybersecurity-technology-controls-b6e36a79d05f?src=github-jobs) | JPMorganChase via hackajob | Columbus, United States |  |  | Dec 29 |
 
 The newest 40 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/?src=github-jobs).
 
-### Canada (424)
+### Canada (426)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Linux Security Researcher](https://cyberjobs.cc/jobs/linux-security-researcher-1a5796612fc4?src=github-jobs) | Fortinet | Herzliya, Israel; Burnaby +2 more |  |  | Dec 30 |
 | [Staff Software Engineer, Application Security](https://cyberjobs.cc/jobs/staff-software-engineer-application-security-98f29a0c203a?src=github-jobs) | Juniper Square | Remote (Americas (USA or Canada)) | $225,000–$265,000/yr |  | Dec 30 |
 | [Senior Incident Response Engagement Manager](https://cyberjobs.cc/jobs/senior-incident-response-engagement-manager-ad20536067bd?src=github-jobs) | Arctic Wolf | Remote, United States; Remote, Canada | $130,200–$240,000/yr |  | Dec 29 |
 | [Specialist III-IC Information Security Consulting](https://cyberjobs.cc/jobs/specialist-iii-ic-information-security-consulting-b73d139c0f50?src=github-jobs) | BMO | REMOTE/TELETRAVAIL, ON +2 more | $70,000–$150,000/yr |  | Dec 29 |
 | [Senior Technical Program Manager, Cybersecurity](https://cyberjobs.cc/jobs/senior-technical-program-manager-cybersecurity-c589d392f616?src=github-jobs) | Marqeta | Remote - Canada | CAD 107,100–133,900/yr |  | Dec 28 |
 | [Senior Manager, IAM Onboarding (Global Security)](https://cyberjobs.cc/jobs/senior-manager-iam-onboarding-global-security-d01393257a77?src=github-jobs) | RBC | 16 YORK ST:TORONTO |  |  | Dec 28 |
-| [IAM RBAC Business Solution Analyst Lead](https://cyberjobs.cc/jobs/iam-rbac-business-solution-analyst-lead-73204fa98038?src=github-jobs) | Marsh McLennan | Toronto, Ontario, Canada |  |  | Dec 27 |
+| [Security Research Engineer](https://cyberjobs.cc/jobs/security-research-engineer-c074067d0061?src=github-jobs) | Fortinet | Tel Aviv, Israel; Burnaby +4 more |  |  | Dec 27 |
 | [Consultant Sénior en Sécurité / Senior Security Consultant, Services professionnels AWS \|…](https://cyberjobs.cc/jobs/consultant-senior-en-securite-senior-security-consultant-services-197b27620dc5?src=github-jobs) | Amazon | Montreal, Quebec +7 more | CAD 126,000–210,400/yr | Secret, can be obtained | Dec 24 |
 | [Directeur(rice), Gouvernance et conformité en matière de cybersécurité](https://cyberjobs.cc/jobs/directeur-rice-gouvernance-et-conformite-en-matiere-de-cybersecurite-8f7ac7d44bad?src=github-jobs) | Intact Financial | Montréal, QC +2 more |  |  | Dec 24 |
 | [Directeur(rice), Sécurité, Centre des opérations de sécurité (SOC) et résilience des plat…](https://cyberjobs.cc/jobs/directeur-rice-securite-centre-des-operations-de-securite-soc-et-resilience-des-96fb1c0237ee?src=github-jobs) | Intact Financial | Montréal, QC +8 more |  |  | Dec 24 |
@@ -121,14 +122,15 @@ The newest 40 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 | [Software Security Engineer](https://cyberjobs.cc/jobs/software-security-engineer-907b688c8740?src=github-jobs) | Arista Networks | Vancouver, British Columbia, Canada | CAD 95,000–145,000/yr |  | Dec 18 |
 | [Manager Information Security Risk Advisor](https://cyberjobs.cc/jobs/manager-information-security-risk-advisor-2160375c8bc2?src=github-jobs) | BMO | Toronto, ON, CAN | CAD 85,500–185,000/yr |  | Dec 18 |
 | [Manager, Information Security Operations](https://cyberjobs.cc/jobs/manager-information-security-operations-adacd8ffef03?src=github-jobs) | eHealth Saskatchewan | Regina, Canada |  |  | Dec 18 |
-| [Security GRC Analyst (senior - principal) Landmark](https://cyberjobs.cc/jobs/security-grc-analyst-senior-principal-landmark-0b3538d0b6fe?src=github-jobs) | Halliburton | Calgary, AB, Canada |  |  | Dec 18 |
 
 The newest 40 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/?src=github-jobs).
 
-### United Kingdom and Ireland (844)
+### United Kingdom and Ireland (845)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Project Manager IAM](https://cyberjobs.cc/jobs/project-manager-iam-872597d82583?src=github-jobs) | Cyderes | Remote (United Kingdom) |  |  | Dec 30 |
+| [Senior Information Security Analyst](https://cyberjobs.cc/jobs/senior-information-security-analyst-ff70f260cdf9?src=github-jobs) | DHL | Milton Keynes, United Kingdom |  |  | Dec 30 |
 | [Senior Security Engineer - Detection & Response (m/f/x)](https://cyberjobs.cc/jobs/senior-security-engineer-detection-response-m-f-x-55a4f7422e2a?src=github-jobs) | FINN | Remote (Europe) | EUR 81,000–94,000/yr |  | Dec 29 |
 | [Senior Cyber Security Governance, Risk & Compliance (GRC) Engineer](https://cyberjobs.cc/jobs/senior-cyber-security-governance-risk-compliance-grc-engineer-bcaad9b44634?src=github-jobs) | Leidos via hackajob | Huntingdon, United Kingdom |  | Clearance, held already | Dec 29 |
 | [Head of CISO Strategy & Operations](https://cyberjobs.cc/jobs/head-of-ciso-strategy-operations-9597af8941c2?src=github-jobs) | WTW | Remote (Stamford, CT +2 more) | $180,000–$250,000/yr |  | Dec 29 |
@@ -167,17 +169,18 @@ The newest 40 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 | [Senior AI Product Security Engineer](https://cyberjobs.cc/jobs/senior-ai-product-security-engineer-8573392d06b0?src=github-jobs) | Zendesk | Dublin, Ireland |  |  | Dec 23 |
 | [Senior Detection Engineer - Applications - (Hybrid OR Remote)](https://cyberjobs.cc/jobs/senior-detection-engineer-applications-hybrid-or-remote-16fe1b797771?src=github-jobs) | Allstate | Belfast 10 Mays Meadow; Der-Derry/Londonderry, United Kingd… |  | No visa sponsorship | Dec 22 |
 | [Senior Detection Engineer - Communications - (Hybrid OR Remote)](https://cyberjobs.cc/jobs/senior-detection-engineer-communications-hybrid-or-remote-283b80f0b7c0?src=github-jobs) | Allstate | Belfast 10 Mays Meadow; Der-Derry/Londonderry, United Kingd… |  | No visa sponsorship | Dec 22 |
-| [Senior Detection Engineer - Mobile - (Hybrid OR Remote)](https://cyberjobs.cc/jobs/senior-detection-engineer-mobile-hybrid-or-remote-21a8097f0dd5?src=github-jobs) | Allstate | Belfast 10 Mays Meadow; Der-Derry/Londonderry, United Kingd… |  | No visa sponsorship | Dec 22 |
-| [Senior Detection Engineer - Testing and Validation - (Hybrid OR Remote)](https://cyberjobs.cc/jobs/senior-detection-engineer-testing-and-validation-hybrid-or-remote-1fec164dee3c?src=github-jobs) | Allstate | Belfast 10 Mays Meadow; Der-Derry/Londonderry, United Kingd… |  | No visa sponsorship | Dec 22 |
 
 The newest 40 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/?src=github-jobs).
 
-### Europe (1,520)
+### Europe (1,519)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [STAGE PFE 2027 - Analyste SOC (F/H) - Rennes](https://cyberjobs.cc/jobs/stage-pfe-2027-analyste-soc-f-h-rennes-db0f7e40ae61?src=github-jobs) | Advens | Rennes, Bretagne, France |  |  | Dec 30 |
+| [Senior Information Security Analyst](https://cyberjobs.cc/jobs/senior-information-security-analyst-ff70f260cdf9?src=github-jobs) | DHL | Milton Keynes, United Kingdom |  |  | Dec 30 |
+| [Global Cybersecurity Risk Manager](https://cyberjobs.cc/jobs/global-cybersecurity-risk-manager-ae5191cc8f5f?src=github-jobs) | L'Oréal | Saint-Ouen, France |  |  | Dec 30 |
 | [GRC Specialist, Netcompany Group CISO Office](https://cyberjobs.cc/jobs/grc-specialist-netcompany-group-ciso-office-5b0a9fb34042?src=github-jobs) | Netcompany | Remote, Denmark |  |  | Dec 30 |
+| [Senior Operations & Security Lead](https://cyberjobs.cc/jobs/senior-operations-security-lead-520096ad49f2?src=github-jobs) | Netcompany | Brussels, Belgium |  |  | Dec 30 |
 | [Security Engineer - Purple team](https://cyberjobs.cc/jobs/security-engineer-purple-team-f295b87c85e2?src=github-jobs) | Alan | Remote (Anywhere in France, Belgium, Spain) |  |  | Dec 29 |
 | [Information Security Expert (m/w/d)](https://cyberjobs.cc/jobs/information-security-expert-m-w-d-dedbdc69391c?src=github-jobs) | Allianz | Unterföhring (bei München), Germany |  |  | Dec 29 |
 | [Senior Audit Manager - Cyber & Information Security](https://cyberjobs.cc/jobs/senior-audit-manager-cyber-information-security-a676da95dd14?src=github-jobs) | Citi | Budapest, Hungary |  |  | Dec 29 |
@@ -213,9 +216,6 @@ The newest 40 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 | [Endpoint Engineer, Patch & Vulnerability Management](https://cyberjobs.cc/jobs/endpoint-engineer-patch-vulnerability-management-400e23a92ba8?src=github-jobs) | Cencora | Vilnius, Lithuania |  |  | Dec 26 |
 | [Consultant(e) Senior / Manager Cyber & Digital Risk (H/F) Risk Consulting](https://cyberjobs.cc/jobs/consultant-e-senior-manager-cyber-digital-risk-h-f-risk-consulting-eec25285c3f4?src=github-jobs) | Marsh McLennan | Paris, France |  |  | Dec 26 |
 | [Information Security Functional Monitoring (m/f/d)](https://cyberjobs.cc/jobs/information-security-functional-monitoring-m-f-d-e301e4e34242?src=github-jobs) | Allianz | Barcelona, Spain |  |  | Dec 25 |
-| [Third-Party Cyber Risk Management Specialist (m/f/d)](https://cyberjobs.cc/jobs/third-party-cyber-risk-management-specialist-m-f-d-32c647f925b2?src=github-jobs) | Allianz | Barcelona, Spain |  |  | Dec 25 |
-| [Information Security Engineer \| GRC](https://cyberjobs.cc/jobs/information-security-engineer-grc-acbf814023a5?src=github-jobs) | ARQ | London |  |  | Dec 25 |
-| [Senior Information Security Analyst](https://cyberjobs.cc/jobs/senior-information-security-analyst-8780a3852613?src=github-jobs) | DHL | Prague, Czechia |  | Clearance | Dec 25 |
 
 The newest 40 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/?src=github-jobs).
 
@@ -269,8 +269,11 @@ The newest 40 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 ## More for your search
 
 - [Cybersecurity resume writer](https://cyberjobs.cc/cybersecurity-resume-writer?src=github-jobs): get your resume and cover letter written for one security job (first resume free)
+- [Q1 2027 SOC, Cloud Security & Cleared Hiring Benchmark](https://cyberjobs.cc/q1-2027-cybersecurity-hiring-benchmark?src=github-jobs): live employer-stated USD medians, clearance tiers, and certification demand
+- [2027 Cybersecurity Certification ROI & Salary Calculator](https://cyberjobs.cc/cybersecurity-certification-roi-calculator?src=github-jobs): exam fees vs. employer-stated pay
 - [What each kind of security work pays](https://cyberjobs.cc/pay?src=github-jobs), from the ranges in open postings
 - [Which certifications employers ask for](https://cyberjobs.cc/cybersecurity-certifications?src=github-jobs)
+- [Hiring cybersecurity engineers?](https://cyberjobs.cc/employers?src=github-jobs): recurring monthly employer plans and consented candidate introductions
 - Mobile app for new-role alerts: [iOS](https://apps.apple.com/us/app/cyberjobs-cybersecurity-jobs/id6835935763) and [Android](https://play.google.com/store/apps/details?id=cc.cyberjobs.twa)
 - The same jobs as a feed, CLI or AI assistant tool: [npm](https://www.npmjs.com/package/cyberjobs), [PyPI](https://pypi.org/project/cyberjobs/), or [MCP server](https://cyberjobs.cc/api/mcp?src=github-jobs)
 

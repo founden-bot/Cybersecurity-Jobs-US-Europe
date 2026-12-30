@@ -1,8 +1,8 @@
 # Penetration Testing & Red Team jobs
 
-401 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=offensive-security) or [choose a country and specialty](subscriptions/README.md). Updated December 30, 2026. [All lists](README.md).
+400 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=offensive-security) or [choose a country and specialty](subscriptions/README.md). Updated December 30, 2026. [All lists](README.md).
 
-## United States (280)
+## United States (279)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -118,7 +118,6 @@
 | [Senior Security Engineer, Internal Audit Security](https://cyberjobs.cc/jobs/senior-security-engineer-internal-audit-security-0d489d4bc3be?src=github-jobs) | Amazon | Remote, United States | $178,400–$226,700/yr |  | Dec 1 |
 | [Penetration Tester](https://cyberjobs.cc/jobs/penetration-tester-aaf1464b0df8?src=github-jobs) | MUFG | Jersey City, NJ; Tampa +2 more |  |  | Dec 1 |
 | [Penetration Testing, Associate Vice President](https://cyberjobs.cc/jobs/penetration-testing-associate-vice-president-d709677ee550?src=github-jobs) | MUFG | Tempe, AZ; Jersey City +3 more |  |  | Dec 1 |
-| [Cyber Threat Emulation Operator, Lead](https://cyberjobs.cc/jobs/cyber-threat-emulation-operator-lead-6819a1f8dc29?src=github-jobs) | Toyota North America | Plano, Texas |  |  | Dec 1 |
 | [Senior Security Engineer - Penetration Tester](https://cyberjobs.cc/jobs/senior-security-engineer-penetration-tester-11a1ffdc8119?src=github-jobs) | Truist | Charlotte, NC; Greensboro +4 more | $140,000–$180,000/yr | Top Secret; No visa sponsorship | Dec 1 |
 | [Cyber Security Purple Team Analyst](https://cyberjobs.cc/jobs/cyber-security-purple-team-analyst-ab86d9ddcc90?src=github-jobs) | McKesson | USA, VA, Richmond | $97,500–$162,500/yr |  | Nov 30 |
 | [Sr. AI Security Engineer](https://cyberjobs.cc/jobs/sr-ai-security-engineer-cecabc5c6f93?src=github-jobs) | PayNearMe | United States | $190,000–$225,000/yr |  | Nov 30 |
@@ -287,10 +286,11 @@
 | [Security Research Internship](https://cyberjobs.cc/jobs/security-research-internship-4f503a637bab?src=github-jobs) | CertiK | Remote (New York, NY / Seattle +2 more) | $3,000–$8,000/mo |  | Aug 24 |
 | [Sr. Security Engineer (Penetration Testing)](https://cyberjobs.cc/jobs/sr-security-engineer-penetration-testing-f8c79bc3a067?src=github-jobs) | CertiK | Remote (US / Remote) | $100,000–$180,000/yr |  | Jan 12 |
 
-## Canada (17)
+## Canada (18)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Security Research Engineer](https://cyberjobs.cc/jobs/security-research-engineer-c074067d0061?src=github-jobs) | Fortinet | Tel Aviv, Israel; Burnaby +4 more |  |  | Dec 27 |
 | [Offensive Security Engineer](https://cyberjobs.cc/jobs/offensive-security-engineer-dcf1e70679d8?src=github-jobs) | Censys | Remote (US/Canada) | $205,000–$250,000/yr |  | Dec 23 |
 | [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-1c28f1cef558?src=github-jobs) | Medeloop | Montréal, Quebec +5 more |  |  | Dec 23 |
 | [Security Researcher](https://cyberjobs.cc/jobs/security-researcher-8f4e101bb1df?src=github-jobs) | BeyondTrust | Remote Canada \| Remote United States |  |  | Dec 22 |
@@ -366,11 +366,10 @@
 | [Senior Embedded Security Consultant - Cheltenham](https://cyberjobs.cc/jobs/senior-embedded-security-consultant-cheltenham-e8662645f8cf?src=github-jobs) | IOActive | Bishops Cleeve, United Kingdom |  |  | Aug 5 |
 | [Sr. Exploit Developer (Cheltenham, UK)](https://cyberjobs.cc/jobs/sr-exploit-developer-cheltenham-uk-c86ae0c81a42?src=github-jobs) | VulnCheck | Remote (Cheltenham, United Kingdom) |  |  | Jul 18 |
 
-## Europe (72)
+## Europe (71)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Security Engineer - Purple team](https://cyberjobs.cc/jobs/security-engineer-purple-team-f295b87c85e2?src=github-jobs) | Alan | Remote (Anywhere in France, Belgium, Spain) |  |  | Dec 29 |
 | [Browser Vulnerability Specialist](https://cyberjobs.cc/jobs/browser-vulnerability-specialist-6adc590335ac?src=github-jobs) | Dataflow Security | Remote (Bassano del Grappa, Vicenza +5 more) |  |  | Dec 29 |
 | [Web Application Vulnerability Specialist](https://cyberjobs.cc/jobs/web-application-vulnerability-specialist-5ed082b0d26a?src=github-jobs) | Dataflow Security | Remote (Bassano del Grappa, Vicenza +5 more) |  |  | Dec 29 |
 | [Security Researcher - Rapid Response](https://cyberjobs.cc/jobs/security-researcher-rapid-response-50a656d59d11?src=github-jobs) | Censys | Remote (EMEA) | $125,000–$150,000/yr |  | Dec 23 |

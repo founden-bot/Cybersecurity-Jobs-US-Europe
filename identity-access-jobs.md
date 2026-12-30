@@ -1,8 +1,8 @@
 # Identity & Access Management jobs
 
-446 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=identity-access) or [choose a country and specialty](subscriptions/README.md). Updated December 30, 2026. [All lists](README.md).
+441 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=identity-access) or [choose a country and specialty](subscriptions/README.md). Updated December 30, 2026. [All lists](README.md).
 
-## United States (301)
+## United States (297)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -10,7 +10,6 @@
 | [IAM Cloud Authentication, Authorization & Trust Services Senior Specialist](https://cyberjobs.cc/jobs/iam-cloud-authentication-authorization-trust-services-senior-specialist-6905dee59692?src=github-jobs) | Bank of America | Washington; Chicago; Boston | $140,000–$200,000/yr |  | Dec 28 |
 | [Identity & Access Management (IAM) Data Management Specialist](https://cyberjobs.cc/jobs/identity-access-management-iam-data-management-specialist-0082545cfdfa?src=github-jobs) | MUFG | Jersey City, NJ | $111,000–$147,000/yr |  | Dec 28 |
 | [Identity & Access Management Engineer, Technical Lead](https://cyberjobs.cc/jobs/identity-access-management-engineer-technical-lead-8646d7bdb4c6?src=github-jobs) | Freddie Mac | McLean, VA +3 more | $133,000–$199,000/yr |  | Dec 26 |
-| [Software Engineer, IAM AI](https://cyberjobs.cc/jobs/software-engineer-iam-ai-2ed2aa950387?src=github-jobs) | Lowe's | Charlotte, NC, United States |  |  | Dec 26 |
 | [Senior Sailpoint Security Operations Analyst - Identity & Access Management](https://cyberjobs.cc/jobs/senior-sailpoint-security-operations-analyst-identity-access-management-4fc43ba17bad?src=github-jobs) | Procter & Gamble | Cincinnati, OH, United States | $125,700–$165,300/yr | No visa sponsorship | Dec 24 |
 | [Identity & Access Management (IAM) Authentication, Authorization & AI Governance Analyst](https://cyberjobs.cc/jobs/identity-access-management-iam-authentication-authorization-ai-governance-f7530a5a5963?src=github-jobs) | Bank of America | Washington; Denver; Chicago; Boston | $95,700–$144,900/yr |  | Dec 23 |
 | [Sr Security Engineer – IAM & Security Automation](https://cyberjobs.cc/jobs/sr-security-engineer-iam-security-automation-5414a192afc2?src=github-jobs) | CSX | Jacksonville, FL, United States |  |  | Dec 23 |
@@ -34,6 +33,7 @@
 | [Sr. Software Security Engineer, Identity and Access (Starlink)](https://cyberjobs.cc/jobs/sr-software-security-engineer-identity-and-access-starlink-35dff6237dea?src=github-jobs) | SpaceX | Redmond, WA | $190,000–$270,000/yr |  | Dec 22 |
 | [Sr. Software Security Engineer, Identity and Access (Starlink)](https://cyberjobs.cc/jobs/sr-software-security-engineer-identity-and-access-starlink-eeaf45bd8a23?src=github-jobs) | SpaceX | Palo Alto, CA | $200,000–$280,000/yr |  | Dec 22 |
 | [Software Engineer, Privileged Access Management and Proxies](https://cyberjobs.cc/jobs/software-engineer-privileged-access-management-and-proxies-cfba968081e0?src=github-jobs) | Tailscale | Remote (United States) | $163,000–$226,000/yr |  | Dec 22 |
+| [Identity & Access Management (IAM) Engineer](https://cyberjobs.cc/jobs/identity-access-management-iam-engineer-02a3b1db8516?src=github-jobs) | Toyota North America | Plano North, United States |  |  | Dec 22 |
 | [CyberArk Engineer Mid](https://cyberjobs.cc/jobs/cyberark-engineer-mid-7495c2b7ecd8?src=github-jobs) | 9th Way Insignia | Washington, District of Columbia, United States | $56,739–$88,597/yr | Public Trust, can be obtained | Dec 21 |
 | [Software Engineer, Backend - Security](https://cyberjobs.cc/jobs/software-engineer-backend-security-d792eeb43a75?src=github-jobs) | Base Power Company | Austin, TX |  |  | Dec 21 |
 | [Senior IAM Automation Engineer (Okta)](https://cyberjobs.cc/jobs/senior-iam-automation-engineer-okta-eab8fb95d9fe?src=github-jobs) | Checkr | Remote (San Francisco, California, United States) | $137,000–$161,000/yr |  | Dec 21 |
@@ -96,7 +96,6 @@
 | [Senior Identity Engineer –(IAM)](https://cyberjobs.cc/jobs/senior-identity-engineer-iam-d90783a1c56a?src=github-jobs) | F5 | Remote (Seattle) | $154,900–$232,300/yr |  | Dec 8 |
 | [Staff Software Engineer II - IAM](https://cyberjobs.cc/jobs/staff-software-engineer-ii-iam-95f0877b0895?src=github-jobs) | Harness | Mountain View, California +3 more | $181,000–$226,000/yr |  | Dec 8 |
 | [Security Engineer II – PKI & IAM](https://cyberjobs.cc/jobs/security-engineer-ii-pki-iam-6fbf1ca62768?src=github-jobs) | Lennar | Irving, TX (Job Posting Location) |  | Public Trust | Dec 8 |
-| [Software Development Engineer II, Identity Security & Abuse Prevention, MAASK](https://cyberjobs.cc/jobs/software-development-engineer-ii-identity-security-abuse-prevention-maask-2b001f3ce1b7?src=github-jobs) | Amazon | Seattle, WA, United States | $143,700–$194,400/yr |  | Dec 7 |
 | [Staff Security Engineer, IAM](https://cyberjobs.cc/jobs/staff-security-engineer-iam-fe99b311d27e?src=github-jobs) | GitLab | Remote, Canada; Remote, United States | $168,000–$238,000/yr |  | Dec 7 |
 | [IAM Assurance & Enablement Analyst III](https://cyberjobs.cc/jobs/iam-assurance-enablement-analyst-iii-862a0e863cd6?src=github-jobs) | GM Financial | Arlington, TX, United States |  |  | Dec 7 |
 | [Lead Security Engineer - Cloud, Governance & Controls (Consumer & Community Banking - Con…](https://cyberjobs.cc/jobs/lead-security-engineer-cloud-governance-controls-consumer-community-banking-46ba2cd9a5a7?src=github-jobs) | JPMorganChase via hackajob | Wilmington, United States |  |  | Dec 7 |
@@ -122,10 +121,8 @@
 | [Senior Engineer, Identity & Access Management](https://cyberjobs.cc/jobs/senior-engineer-identity-access-management-31d213e41683?src=github-jobs) | DriveTime | 1720 W Rio Salado Pkwy Tempe, AZ 85281 |  |  | Dec 1 |
 | [Saviynt Identity and Access Management - Sr Associate](https://cyberjobs.cc/jobs/saviynt-identity-and-access-management-sr-associate-68121906222f?src=github-jobs) | PwC | TX-Dallas; GA-Atlanta; IL-Chicago; DC-Washington; CA-Los An… | $77,000–$202,000/yr |  | Dec 1 |
 | [IT Engineer - IAM](https://cyberjobs.cc/jobs/it-engineer-iam-846d3cc570ae?src=github-jobs) | SHI International | Somerset, NJ USA | $100,000–$130,000/yr |  | Dec 1 |
-| [Identity & Access Management (IAM) Engineer, Lead](https://cyberjobs.cc/jobs/identity-access-management-iam-engineer-lead-a8258d50b537?src=github-jobs) | Toyota North America | Plano, Texas |  | No visa sponsorship | Dec 1 |
 | [Identity & Access Management (IAM) Engineer, Senior](https://cyberjobs.cc/jobs/identity-access-management-iam-engineer-senior-5006e3f45151?src=github-jobs) | Toyota North America | Plano, Texas |  |  | Dec 1 |
 | [IT Engineer, IAM](https://cyberjobs.cc/jobs/it-engineer-iam-4cec58a86b05?src=github-jobs) | Lead Bank | New York, NY (Hybrid) | $150,000–$167,166/yr |  | Nov 30 |
-| [Identity & Access Management (IAM) Governance Analyst](https://cyberjobs.cc/jobs/identity-access-management-iam-governance-analyst-6f7f8067b2f4?src=github-jobs) | Toyota North America | Plano, Texas |  |  | Nov 30 |
 | [IAM Security Engineer](https://cyberjobs.cc/jobs/iam-security-engineer-fa3ca9c4c364?src=github-jobs) | UltraViolet Cyber | Los Angeles, CA | $130,000–$150,000/yr |  | Nov 30 |
 | [LDA - Identity Access Management (IAM) Administrator 4, Department of Technology Solution…](https://cyberjobs.cc/jobs/lda-identity-access-management-iam-administrator-4-department-of-technology-095d472d7257?src=github-jobs) | University of Tennessee | Knoxville, TN, United States | $90,000–$110,000/yr |  | Nov 30 |
 | [Sr. IAM Engineer](https://cyberjobs.cc/jobs/sr-iam-engineer-608b50652c5f?src=github-jobs) | xAI | Palo Alto, CA | $152,000–$258,000/yr |  | Nov 30 |
@@ -296,7 +293,6 @@
 | [Identity Application Architect, CIAM/IAM](https://cyberjobs.cc/jobs/identity-application-architect-ciam-iam-f6182138b290?src=github-jobs) | AHEAD | Remote (United States) | $145,000–$175,000/yr |  | Jun 30 |
 | [Staff Software Engineer, Identity & Access Management](https://cyberjobs.cc/jobs/staff-software-engineer-identity-access-management-a1acf8849635?src=github-jobs) | Reddit | Remote - United States | $217,000–$303,900/yr |  | Jun 26 |
 | [Security Engineer, IAM](https://cyberjobs.cc/jobs/security-engineer-iam-84f4446840f9?src=github-jobs) | Vercel | Hybrid - San Francisco, New York City | $208,000–$312,000/yr |  | Jun 25 |
-| [Senior Security Architect Consultant - Identity](https://cyberjobs.cc/jobs/senior-security-architect-consultant-identity-6dca158cf36a?src=github-jobs) | Kalles Group | Seattle, WA | $210,000–$260,000/yr |  | Jun 24 |
 | [Senior Security Software Engineer, IAM](https://cyberjobs.cc/jobs/senior-security-software-engineer-iam-0808b901378a?src=github-jobs) | Roblox | San Mateo, CA, United States | $200,690–$274,550/yr |  | Jun 18 |
 | [Lead Identity Engineer](https://cyberjobs.cc/jobs/lead-identity-engineer-34b7cda2c81e?src=github-jobs) | Verkada | San Mateo, CA United States | $140,000–$220,000/yr | No visa sponsorship | Jun 8 |
 | [Senior Identity Security Engineer](https://cyberjobs.cc/jobs/senior-identity-security-engineer-9c210c6162e0?src=github-jobs) | Palantir | New York, NY | $135,000–$200,000/yr | Clearance, can be obtained | May 28 |
@@ -306,14 +302,12 @@
 | [Staff Software Engineer, IAM](https://cyberjobs.cc/jobs/staff-software-engineer-iam-d6924324ed3d?src=github-jobs) | CoreWeave | New York, NY / Sunnyvale, CA | $188,000–$275,000/yr |  | May 8 |
 | [Staff Software Engineer - IAM](https://cyberjobs.cc/jobs/staff-software-engineer-iam-06a10652242e?src=github-jobs) | Databricks | Bellevue, Washington | $181,300–$261,000/yr |  | May 13 |
 | [Senior Staff Software Engineer - IAM](https://cyberjobs.cc/jobs/senior-staff-software-engineer-iam-5fb326c0471c?src=github-jobs) | Databricks | Seattle, Washington | $220,400–$297,400/yr |  | Mar 6 |
+| [Senior Staff Software Engineer - IAM](https://cyberjobs.cc/jobs/senior-staff-software-engineer-iam-6c872141c936?src=github-jobs) | Databricks | Mountain View, California | $232,000–$313,000/yr |  | Mar 6 |
 
-The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/roles/identity-access?src=github-jobs).
-
-## Canada (30)
+## Canada (29)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [IAM RBAC Business Solution Analyst Lead](https://cyberjobs.cc/jobs/iam-rbac-business-solution-analyst-lead-73204fa98038?src=github-jobs) | Marsh McLennan | Toronto, Ontario, Canada |  |  | Dec 27 |
 | [Software Engineer, Privileged Access Management and Proxies](https://cyberjobs.cc/jobs/software-engineer-privileged-access-management-and-proxies-fd09cd2c0495?src=github-jobs) | Tailscale | Remote (Canada) | CAD 218,420–302,840/yr |  | Dec 22 |
 | [Sr. IT Identity & Access Management Engineer](https://cyberjobs.cc/jobs/sr-it-identity-access-management-engineer-a3355ae84ed8?src=github-jobs) | Jane | Canada | CAD 115,200–180,000/yr |  | Dec 18 |
 | [Senior Solution Architect, Identity & Access Management](https://cyberjobs.cc/jobs/senior-solution-architect-identity-access-management-e43e6428d690?src=github-jobs) | University of Maryland Global Campus | (North America) Adelphi, MD | $160,000–$190,000/yr | No visa sponsorship | Dec 17 |

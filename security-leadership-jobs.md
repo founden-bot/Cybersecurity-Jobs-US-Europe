@@ -1,16 +1,19 @@
 # Security Leadership jobs
 
-1,041 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=security-leadership) or [choose a country and specialty](subscriptions/README.md). Updated December 30, 2026. [All lists](README.md).
+1,042 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=security-leadership) or [choose a country and specialty](subscriptions/README.md). Updated December 30, 2026. [All lists](README.md).
 
-## United States (771)
+## United States (774)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Director of Threat Hunting](https://cyberjobs.cc/jobs/director-of-threat-hunting-0bda5c0ad275?src=github-jobs) | Cyderes | Remote (United States, Orlando, FL) |  |  | Dec 30 |
+| [Head of Security](https://cyberjobs.cc/jobs/head-of-security-554a075d7ff6?src=github-jobs) | Assembled | San Francisco, CA | $270,000–$330,000/yr |  | Dec 29 |
 | [Senior Manager - Offensive Security Operations](https://cyberjobs.cc/jobs/senior-manager-offensive-security-operations-9c4443a5fbd7?src=github-jobs) | CVS Health | Remote (MA - Work from home; Work At Home-Georgia; Work At… | $130,295–$260,590/yr |  | Dec 29 |
 | [AI Security Engineering Director](https://cyberjobs.cc/jobs/ai-security-engineering-director-ff9eb7746598?src=github-jobs) | DTCC | Jersey City, NJ +3 more | $125,000–$220,000/yr | Clearance | Dec 29 |
 | [Sr. Director, Product Aligned Security (PALS)](https://cyberjobs.cc/jobs/sr-director-product-aligned-security-pals-ac41d20b0ed3?src=github-jobs) | Fanatics Betting & Gaming | Remote (New York, NY, United States) | $206,150–$271,250/yr |  | Dec 29 |
 | [Vice President, Security Engineering](https://cyberjobs.cc/jobs/vice-president-security-engineering-28b1e0487972?src=github-jobs) | Fanatics Betting & Gaming | Remote (New York, NY, United States) | $271,700–$357,500/yr |  | Dec 29 |
 | [Vice President, Security GRC & Regulatory](https://cyberjobs.cc/jobs/vice-president-security-grc-regulatory-7432fe3375f6?src=github-jobs) | Fanatics Betting & Gaming | Remote (New York, NY, United States) | $271,700–$357,500/yr |  | Dec 29 |
+| [Vice President, Information Security & CISO](https://cyberjobs.cc/jobs/vice-president-information-security-ciso-fcaed7ab7c76?src=github-jobs) | Jama Software | Remote - US |  |  | Dec 29 |
 | [Director, GRC](https://cyberjobs.cc/jobs/director-grc-a6ceaff7c9e2?src=github-jobs) | Lyra Health | Remote (United States) | $180,000–$247,500/yr |  | Dec 29 |
 | [Head of CISO Strategy & Operations](https://cyberjobs.cc/jobs/head-of-ciso-strategy-operations-9597af8941c2?src=github-jobs) | WTW | Remote (Stamford, CT +2 more) | $180,000–$250,000/yr |  | Dec 29 |
 | [Manager, Information and Cyber Security](https://cyberjobs.cc/jobs/manager-information-and-cyber-security-b53d3fad9c1c?src=github-jobs) | WTW | United States | $130,000–$175,000/yr |  | Dec 29 |
@@ -177,6 +180,7 @@
 | [Director of Software Security](https://cyberjobs.cc/jobs/director-of-software-security-c6f908107b31?src=github-jobs) | Cadence | SAN JOSE | $164,500–$305,500/yr |  | Dec 14 |
 | [Director, Security Engineering](https://cyberjobs.cc/jobs/director-security-engineering-7df5a7063ad4?src=github-jobs) | Chess.com | Remote (US + EU Timezone Crossover Required) |  |  | Dec 14 |
 | [Associate Vice President - Cyber Defense Operations](https://cyberjobs.cc/jobs/associate-vice-president-cyber-defense-operations-78619ee41db6?src=github-jobs) | CVS Health | Remote (United States) | $185,400–$375,950/yr |  | Dec 14 |
+| [Engineering Manager, Security Operations](https://cyberjobs.cc/jobs/engineering-manager-security-operations-623ce475c47e?src=github-jobs) | Givebutter | Remote | $180,000–$210,000/yr |  | Dec 14 |
 | [Digital Forensics Incident Response Manager](https://cyberjobs.cc/jobs/digital-forensics-incident-response-manager-d35af2e4ae8b?src=github-jobs) | Global Payments | COLUMBUS, GEORGIA, United States |  |  | Dec 14 |
 | [Director of Information Security](https://cyberjobs.cc/jobs/director-of-information-security-8c5623267dd4?src=github-jobs) | Jenzabar | Remote (United States) | $160,000–$180,000/yr |  | Dec 14 |
 | [Lead Security Analyst](https://cyberjobs.cc/jobs/lead-security-analyst-2b94117ef266?src=github-jobs) | Lennar | Miami, FL (Job Posting Location); Irving, TX (Job Posting L… |  |  | Dec 14 |
@@ -302,10 +306,6 @@
 | [Senior Director, Incident Response & Forensics Lead](https://cyberjobs.cc/jobs/senior-director-incident-response-forensics-lead-d92636592dbb?src=github-jobs) | Fortive | Remote, United States |  |  | Dec 4 |
 | [Director, Red Team - Penetration Testing](https://cyberjobs.cc/jobs/director-red-team-penetration-testing-c5063396c36d?src=github-jobs) | Gen Digital | Remote (USA - Remote) |  |  | Dec 4 |
 | [Director, Information Security](https://cyberjobs.cc/jobs/director-information-security-eeca38891645?src=github-jobs) | NOBULL | Boston, Massachusetts | $160,000–$200,000/yr |  | Dec 4 |
-| [Cyber/IA Lead and Information System Security Engineer (ISSE)](https://cyberjobs.cc/jobs/cyber-ia-lead-and-information-system-security-engineer-isse-8c3cfdf74b8e?src=github-jobs) | Peraton | Kirtland AFB, NM, United States | $104,000–$166,000/yr | TS/SCI, held already | Dec 4 |
-| [Oracle Application Security & Controls Manager](https://cyberjobs.cc/jobs/oracle-application-security-controls-manager-68805389529d?src=github-jobs) | PwC | GA-Atlanta; FL-Tampa; NC-Charlotte; TX-Austin; IL-Chicago;… | $99,000–$232,000/yr |  | Dec 4 |
-| [Head of GRC and Information Technology](https://cyberjobs.cc/jobs/head-of-grc-and-information-technology-28e688a4465d?src=github-jobs) | Second Front | Remote | $215,000–$260,000/yr |  | Dec 4 |
-| [VP, Head of DevSecOps](https://cyberjobs.cc/jobs/vp-head-of-devsecops-fc78cea6a7e5?src=github-jobs) | Sitetracker | Remote (United States) |  |  | Dec 4 |
 
 The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/roles/security-leadership?src=github-jobs).
 
@@ -374,7 +374,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Pentesting Team Lead](https://cyberjobs.cc/jobs/pentesting-team-lead-7cee79464d5d?src=github-jobs) | Software Secured | Canada |  |  | May 13 |
 | [Machine Learning Manager, Security & Research](https://cyberjobs.cc/jobs/machine-learning-manager-security-research-2f8400783532?src=github-jobs) | Intuition Machines | Remote (Buenos Aires, Buenos Aires +3 more) |  |  | Jul 1 |
 
-## United Kingdom and Ireland (102)
+## United Kingdom and Ireland (101)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -472,7 +472,6 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Identity and Access Management Lead](https://cyberjobs.cc/jobs/identity-and-access-management-lead-d14ecb4e08f6?src=github-jobs) | Qube Research & Technologies | London |  |  | Sep 7 |
 | [Security Operations Manager](https://cyberjobs.cc/jobs/security-operations-manager-b579f155170a?src=github-jobs) | JustMarkets | Remote, Europe |  |  | Aug 17 |
 | [Lead Security Engineer](https://cyberjobs.cc/jobs/lead-security-engineer-ca9c79f4e1ff?src=github-jobs) | Kainos via hackajob | Remote (Birmingham, United Kingdom) |  | Clearance, held already | Aug 12 |
-| [Information Security Lead](https://cyberjobs.cc/jobs/information-security-lead-fb7df32e0d9f?src=github-jobs) | Secfix | Remote - Europe |  |  | Aug 10 |
 | [Director of Security](https://cyberjobs.cc/jobs/director-of-security-24f4120e69df?src=github-jobs) | ZODL | Remote (United States) | $185,000–$230,000/yr |  | Aug 5 |
 | [Offensive Security Lead](https://cyberjobs.cc/jobs/offensive-security-lead-f78823b2aa67?src=github-jobs) | Nebius | Remote - Europe |  |  | Jul 15 |
 | [Cyber Defense Manager](https://cyberjobs.cc/jobs/cyber-defense-manager-67b474d8f4a0?src=github-jobs) | JustMarkets | Remote, Europe |  |  | Jul 13 |
@@ -481,17 +480,16 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Senior Security Architect](https://cyberjobs.cc/jobs/senior-security-architect-de4aa7d64b10?src=github-jobs) | Kainos via hackajob | Remote (London, United Kingdom) |  |  | Jun 11 |
 | [Engineering Manager for IAM (Identity and Access Management)](https://cyberjobs.cc/jobs/engineering-manager-for-iam-identity-and-access-management-ac247059fedc?src=github-jobs) | Canonical | Remote (Home based - EMEA) |  |  | May 20 |
 
-## Europe (152)
+## Europe (150)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [GRC Specialist, Netcompany Group CISO Office](https://cyberjobs.cc/jobs/grc-specialist-netcompany-group-ciso-office-5b0a9fb34042?src=github-jobs) | Netcompany | Remote, Denmark |  |  | Dec 30 |
+| [Global Cybersecurity Risk Manager](https://cyberjobs.cc/jobs/global-cybersecurity-risk-manager-ae5191cc8f5f?src=github-jobs) | L'Oréal | Saint-Ouen, France |  |  | Dec 30 |
 | [Senior Audit Manager - Cyber & Information Security](https://cyberjobs.cc/jobs/senior-audit-manager-cyber-information-security-a676da95dd14?src=github-jobs) | Citi | Budapest, Hungary |  |  | Dec 29 |
 | [Cyber Risk & Security Manager](https://cyberjobs.cc/jobs/cyber-risk-security-manager-e54cbe562884?src=github-jobs) | Accenture | Madrid, Torre Chamartin |  |  | Dec 28 |
 | [Head of IT Governance, Risk & Compliance (IT-GRC) (m/f/d)](https://cyberjobs.cc/jobs/head-of-it-governance-risk-compliance-it-grc-m-f-d-a4f8ed4170f5?src=github-jobs) | Allianz | Barcelona, Spain; Algés, Portugal |  |  | Dec 27 |
 | [Manager Avant-Ventes Cybersécurité](https://cyberjobs.cc/jobs/manager-avant-ventes-cybersecurite-e9dec096ceba?src=github-jobs) | Arrow Electronics | Courbevoie, France |  |  | Dec 27 |
 | [OT Cybersecurity Manager](https://cyberjobs.cc/jobs/ot-cybersecurity-manager-a81cfdbaf193?src=github-jobs) | Accenture | Stockholm |  |  | Dec 23 |
-| [Information Security Officer](https://cyberjobs.cc/jobs/information-security-officer-d9bbe4971c80?src=github-jobs) | LOGEX | Hamburg, Hamburg, Germany |  |  | Dec 23 |
 | [Incident and Security Operations Lead](https://cyberjobs.cc/jobs/incident-and-security-operations-lead-8b1283ef401a?src=github-jobs) | Xsolla | Berlin, Germany +2 more |  |  | Dec 23 |
 | [AI Security Manager / Senior Manager \| Generative AI & Cybersecurity](https://cyberjobs.cc/jobs/ai-security-manager-senior-manager-generative-ai-cybersecurity-28d9ec793ea6?src=github-jobs) | Accenture | Remote (Madrid, Torre Chamartin) |  |  | Dec 22 |
 | [Cybersecurity IAM Manager](https://cyberjobs.cc/jobs/cybersecurity-iam-manager-4432ff55533b?src=github-jobs) | Accenture | Remote (Madrid, Torre Chamartin) |  |  | Dec 22 |
@@ -622,7 +620,6 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Head of Network & Network Security Services](https://cyberjobs.cc/jobs/head-of-network-network-security-services-14a08f0a5d15?src=github-jobs) | Profile Software | Kallithéa, Attiki, Greece |  |  | Sep 3 |
 | [Director, Product Security](https://cyberjobs.cc/jobs/director-product-security-d996e4405444?src=github-jobs) | Gainsight | IND - Hyderabad |  |  | Aug 26 |
 | [Security Operations Manager](https://cyberjobs.cc/jobs/security-operations-manager-b579f155170a?src=github-jobs) | JustMarkets | Remote, Europe |  |  | Aug 17 |
-| [Information Security Lead](https://cyberjobs.cc/jobs/information-security-lead-fb7df32e0d9f?src=github-jobs) | Secfix | Remote - Europe |  |  | Aug 10 |
 | [Director of Security](https://cyberjobs.cc/jobs/director-of-security-24f4120e69df?src=github-jobs) | ZODL | Remote (United States) | $185,000–$230,000/yr |  | Aug 5 |
 | [Incident Response Manager](https://cyberjobs.cc/jobs/incident-response-manager-512ae280817b?src=github-jobs) | Bitdefender | Bucharest |  |  | Jul 30 |
 | [Offensive Security Lead](https://cyberjobs.cc/jobs/offensive-security-lead-f78823b2aa67?src=github-jobs) | Nebius | Remote - Europe |  |  | Jul 15 |
