@@ -1,8 +1,8 @@
 # Threat Intelligence & Security Research jobs
 
-184 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=threat-intelligence) or [choose a country and specialty](subscriptions/README.md). Updated December 31, 2026. [All lists](README.md).
+185 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=threat-intelligence) or [choose a country and specialty](subscriptions/README.md). Updated December 31, 2026. [All lists](README.md).
 
-## United States (132)
+## United States (133)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -87,6 +87,7 @@
 | [Cyber Threat Analyst](https://cyberjobs.cc/jobs/cyber-threat-analyst-fb38065da785?src=github-jobs) | Peraton | Linthicum, MD, United States | $104,000–$166,000/yr | TS/SCI | Nov 17 |
 | [Cyber Threat Analyst (TS/SCI Clearance Required)](https://cyberjobs.cc/jobs/cyber-threat-analyst-ts-sci-clearance-required-a2898decc217?src=github-jobs) | Trellix | Remote United States |  | TS/SCI, held already | Nov 17 |
 | [Cyber Threat Intelligence Analyst, Senior](https://cyberjobs.cc/jobs/cyber-threat-intelligence-analyst-senior-b70e84d0e3f8?src=github-jobs) | Booz Allen Hamilton | Washington, DC; Bethesda +4 more | $86,800–$198,000/yr | Top Secret, held already | Nov 16 |
+| [Cyber Threat Specialist](https://cyberjobs.cc/jobs/cyber-threat-specialist-574448473b77?src=github-jobs) | Booz Allen Hamilton | Peterson AFB, CO | $86,800–$198,000/yr | TS/SCI, held already | Nov 12 |
 | [Principal Security Researcher](https://cyberjobs.cc/jobs/principal-security-researcher-7e004b9e7bcf?src=github-jobs) | Oracle | Nashville, TN, United States | $114,600–$234,600/yr |  | Nov 12 |
 | [Jr Industrial Control System Cyber Threat Intelligence Analyst / Active Top Secret, SCI e…](https://cyberjobs.cc/jobs/jr-industrial-control-system-cyber-threat-intelligence-analyst-active-top-ee7924fa3897?src=github-jobs) | Peraton | Arlington, VA, United States | $86,000–$138,000/yr | TS/SCI, held already | Nov 12 |
 | [Senior Malware Engineer / Active Top Secret](https://cyberjobs.cc/jobs/senior-malware-engineer-active-top-secret-753daf29deb1?src=github-jobs) | Peraton | Arlington, VA, United States | $135,000–$216,000/yr | TS/SCI, held already | Nov 12 |

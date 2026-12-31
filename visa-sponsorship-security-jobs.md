@@ -1,6 +1,6 @@
 # Cybersecurity jobs with visa sponsorship
 
-115 jobs whose posting says the employer sponsors a work visa, then the [US employers that sponsored the most](#us-employers-that-sponsored-the-most) in the past year. Most postings say nothing about it, so ask where you see no word. Updated December 31, 2026. [All lists](README.md).
+116 jobs whose posting says the employer sponsors a work visa, then the [US employers that sponsored the most](#us-employers-that-sponsored-the-most) in the past year. Most postings say nothing about it, so ask where you see no word. Updated December 31, 2026. [All lists](README.md).
 
 ## United States (98)
 
@@ -111,10 +111,11 @@
 | --- | --- | --- | --- | --- | --- |
 | [Senior Associate/Cybersecurity & Incident Response (Forensic Services practice)](https://cyberjobs.cc/jobs/senior-associate-cybersecurity-incident-response-forensic-services-practice-6dc9dc0aa2ab?src=github-jobs) | Charles River Associates | Toronto, ON, Canada | CAD 140,000–190,000/yr | Sponsors visas | Dec 22 |
 
-## United Kingdom and Ireland (14)
+## United Kingdom and Ireland (15)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Security Engineer (Identity and Devices)](https://cyberjobs.cc/jobs/security-engineer-identity-and-devices-8408502b37fc?src=github-jobs) | Plasma | London, United Kingdom |  | Sponsors visas | Dec 27 |
 | [MTS - Platform Foundations, Security](https://cyberjobs.cc/jobs/mts-platform-foundations-security-57b08f775580?src=github-jobs) | Reflection AI | New York, NY |  | Sponsors visas | Dec 16 |
 | [MTS - Shared Services, Security](https://cyberjobs.cc/jobs/mts-shared-services-security-73701505bb90?src=github-jobs) | Reflection AI | San Francisco, CA |  | Sponsors visas | Dec 11 |
 | [Senior Manager, Cyber Security - Cork, Ireland](https://cyberjobs.cc/jobs/senior-manager-cyber-security-cork-ireland-7f330f9e0ba6?src=github-jobs) | Qualcomm | Cork, Ireland |  | Sponsors visas | Dec 10 |

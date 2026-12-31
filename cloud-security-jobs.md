@@ -1,8 +1,8 @@
 # Cloud Security jobs
 
-291 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=cloud-security) or [choose a country and specialty](subscriptions/README.md). Updated December 31, 2026. [All lists](README.md).
+296 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=cloud-security) or [choose a country and specialty](subscriptions/README.md). Updated December 31, 2026. [All lists](README.md).
 
-## United States (206)
+## United States (211)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -10,6 +10,7 @@
 | [Cloud Security Information Analyst](https://cyberjobs.cc/jobs/cloud-security-information-analyst-c2b61512f936?src=github-jobs) | GDIT | Remote (Any Location / Remote, United States) | $119,000–$161,000/yr | Public Trust, held already | Dec 29 |
 | [Engineering - Cloud Security - Security Architecture & Platform Engineering - Associate -…](https://cyberjobs.cc/jobs/engineering-cloud-security-security-architecture-platform-engineering-associate-d3a5e765c705?src=github-jobs) | Goldman Sachs | Seattle, WA, United States |  |  | Dec 29 |
 | [Azure Cloud Security Engineer](https://cyberjobs.cc/jobs/azure-cloud-security-engineer-09588e77e8d7?src=github-jobs) | LIGHTFEATHER IO | Washington, DC | $120,000–$130,000/yr | Top Secret, held already | Dec 29 |
+| [Product Security - Container & Runtime Security Engineer](https://cyberjobs.cc/jobs/product-security-container-runtime-security-engineer-52d007f0f192?src=github-jobs) | Allstate | Remote (USA - IL (Remote)) | $90,700–$190,000/yr | No visa sponsorship | Dec 28 |
 | [AWS Security Engineer](https://cyberjobs.cc/jobs/aws-security-engineer-673e00128da5?src=github-jobs) | MANTECH via hackajob | Herndon, United States |  | TS/SCI with polygraph | Dec 28 |
 | [Cloud Security Specialist Principal](https://cyberjobs.cc/jobs/cloud-security-specialist-principal-59f4b78fa97e?src=github-jobs) | Children's Hospital of Philadelphia | Philadelphia, PA, United States | $129,700–$171,900/yr |  | Dec 25 |
 | [Senior Cloud Security Engineer](https://cyberjobs.cc/jobs/senior-cloud-security-engineer-4f712e12a7bf?src=github-jobs) | Cherokee Federal | Remote (United States) | $160,000–$165,000/yr | Public Trust | Dec 24 |
@@ -40,6 +41,7 @@
 | [GDI - Oracle Cloud/Cybersecurity Engineer](https://cyberjobs.cc/jobs/gdi-oracle-cloud-cybersecurity-engineer-165ad92cb8c3?src=github-jobs) | Oracle via hackajob | Washington, United States | $102,300–$209,500/yr |  | Dec 16 |
 | [Cloud Security Expert (3-months, part-time)](https://cyberjobs.cc/jobs/cloud-security-expert-3-months-part-time-23698505b59a?src=github-jobs) | Virtasant | Remote (Austin, United States) |  |  | Dec 16 |
 | [Cloud Information Systems Security Engineer](https://cyberjobs.cc/jobs/cloud-information-systems-security-engineer-e531b2c37cf4?src=github-jobs) | Booz Allen Hamilton | McLean, VA; Fort Belvoir, VA | $62,000–$141,000/yr | Top Secret, held already | Dec 14 |
+| [Cloud Security Architect](https://cyberjobs.cc/jobs/cloud-security-architect-f5fce81c06a8?src=github-jobs) | Booz Allen Hamilton | Ashburn, VA | $99,000–$225,000/yr | Public Trust, eligible to obtain | Dec 14 |
 | [Cloud Security Engineer](https://cyberjobs.cc/jobs/cloud-security-engineer-d696aefc9107?src=github-jobs) | Ignite IT | Suitland, Maryland, United States |  | Clearance | Dec 14 |
 | [GDI - Oracle Cloud/Cybersecurity Engineer](https://cyberjobs.cc/jobs/gdi-oracle-cloud-cybersecurity-engineer-8b2214e21d58?src=github-jobs) | Oracle | Washington, DC +5 more | $102,300–$209,500/yr |  | Dec 14 |
 | [Cybersecurity Cloud Engineer II](https://cyberjobs.cc/jobs/cybersecurity-cloud-engineer-ii-2dc4cea56b03?src=github-jobs) | Travelers | CT - Hartford; GA - Atlanta; MN - St. Paul | $129,600–$213,800/yr |  | Dec 14 |
@@ -56,6 +58,7 @@
 | [Software Engineer, Cloud Security](https://cyberjobs.cc/jobs/software-engineer-cloud-security-726c70c1a25f?src=github-jobs) | Illumio | Sunnyvale, California - HQ | $143,000–$164,000/yr |  | Dec 10 |
 | [Staff Engineer, Cloud Security](https://cyberjobs.cc/jobs/staff-engineer-cloud-security-c3182b0ab16d?src=github-jobs) | Illumio | Sunnyvale, California - HQ | $196,000–$235,000/yr |  | Dec 10 |
 | [Cloud Security Engineer](https://cyberjobs.cc/jobs/cloud-security-engineer-e61ac4eed00a?src=github-jobs) | Varda Space Industries | El Segundo, California, United States | $119,543–$152,749/yr |  | Dec 10 |
+| [Cloud Security Architect](https://cyberjobs.cc/jobs/cloud-security-architect-fc3bec4caedf?src=github-jobs) | Booz Allen Hamilton | Chantilly, VA; Aurora, CO | $86,800–$198,000/yr | TS/SCI with polygraph, held already | Dec 9 |
 | [Cloud Security Application Engineer](https://cyberjobs.cc/jobs/cloud-security-application-engineer-fbc73ca0532c?src=github-jobs) | CACI | Linthicum, MD, US | $103,800–$218,100/yr | TS/SCI with polygraph, held already | Dec 9 |
 | [Security Engineer 5 - CORE Technologies (Enterprise Platforms, Cloud Security)](https://cyberjobs.cc/jobs/security-engineer-5-core-technologies-enterprise-platforms-cloud-security-97aef5924cde?src=github-jobs) | Capital One | McLean, VA; Richmond +4 more | $209,000–$238,500/yr | No visa sponsorship | Dec 9 |
 | [Sr Lead, Cloud Security Engineering](https://cyberjobs.cc/jobs/sr-lead-cloud-security-engineering-23c13577ace8?src=github-jobs) | Northern Trust | Chicago, IL; Tempe, AZ | $114,500–$194,700/yr | No visa sponsorship | Dec 9 |
@@ -72,6 +75,7 @@
 | [Staff Security Engineer](https://cyberjobs.cc/jobs/staff-security-engineer-3f13c82c32db?src=github-jobs) | Panorama Education | Remote (United States) | $193,375–$284,375/yr |  | Dec 4 |
 | [Staff Infrastructure Security Engineer](https://cyberjobs.cc/jobs/staff-infrastructure-security-engineer-683195aae027?src=github-jobs) | Ridgeline | Reno, NV; San Ramon, CA | $186,500–$280,000/yr | No visa sponsorship | Dec 4 |
 | [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-a3e3a1f97cb6?src=github-jobs) | Bedrock Robotics | New York, NY |  |  | Dec 3 |
+| [Cloud Security Engineer](https://cyberjobs.cc/jobs/cloud-security-engineer-3aa06db2846a?src=github-jobs) | Booz Allen Hamilton | Washington, DC | $86,800–$198,000/yr | Public Trust | Dec 3 |
 | [Cloud Infrastructure Security Engineer](https://cyberjobs.cc/jobs/cloud-infrastructure-security-engineer-566e67e7bb32?src=github-jobs) | Employee Navigator | Bethesda, Maryland +4 more |  |  | Dec 3 |
 | [Cloud Security Engineer](https://cyberjobs.cc/jobs/cloud-security-engineer-a02ef0fd0866?src=github-jobs) | Horizon3.ai | Remote, US |  |  | Dec 3 |
 | [Senior Security Engineer, Platform Security](https://cyberjobs.cc/jobs/senior-security-engineer-platform-security-48be49095e2c?src=github-jobs) | CoreWeave | New York, NY / Sunnyvale +2 more | $182,000–$242,000/yr |  | Dec 2 |
@@ -148,6 +152,7 @@
 | [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-7739c8182c96?src=github-jobs) | Axios | Remote | $150,000–$180,000/yr |  | Oct 26 |
 | [Senior Cloud Security Engineer - R01573020](https://cyberjobs.cc/jobs/senior-cloud-security-engineer-r01573020-697298271c14?src=github-jobs) | Brillio | New York, New York, United States | $120,000–$130,000/yr |  | Oct 26 |
 | [Senior Cloud Security Engineer](https://cyberjobs.cc/jobs/senior-cloud-security-engineer-af0a7e8f3955?src=github-jobs) | Iterable | REMOTE - US | $141,000–$194,000/yr |  | Oct 23 |
+| [Azure Security Engineer](https://cyberjobs.cc/jobs/azure-security-engineer-58621f957ec9?src=github-jobs) | Booz Allen Hamilton | Fort Meade, MD | $86,900–$198,000/yr | Secret, eligible to obtain | Oct 22 |
 | [Cloud Infrastructure Security 1](https://cyberjobs.cc/jobs/cloud-infrastructure-security-1-b09e0fda3275?src=github-jobs) | Bloomberg Industry Group | Arlington, VA - 1801 S Bell (INDG), United States | $80,000–$100,000/yr |  | Oct 21 |
 | [Cloud Security Architect](https://cyberjobs.cc/jobs/cloud-security-architect-1e39310754c1?src=github-jobs) | Gibson Dunn | Century City; Dallas; Denver; Houston; Los Angeles; New Yor… | $190,000–$230,000/yr |  | Oct 21 |
 | [Lead Cloud Engineer (Security / SRE)](https://cyberjobs.cc/jobs/lead-cloud-engineer-security-sre-d923f9f96100?src=github-jobs) | Ignite IT | Suitland, Maryland, United States |  |  | Oct 21 |

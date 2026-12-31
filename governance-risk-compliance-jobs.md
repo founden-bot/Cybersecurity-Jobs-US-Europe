@@ -2,11 +2,14 @@
 
 1,186 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=governance-risk-compliance) or [choose a country and specialty](subscriptions/README.md). Updated December 31, 2026. [All lists](README.md).
 
-## United States (862)
+## United States (861)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Information Systems Security Officer - ISSO](https://cyberjobs.cc/jobs/information-systems-security-officer-isso-bb1471269fbb?src=github-jobs) | CACI | Sarasota, FL, US | $85,800–$180,200/yr | TS/SCI with polygraph, held already | Dec 31 |
+| [Senior Cyber Risk Assessment Analyst](https://cyberjobs.cc/jobs/senior-cyber-risk-assessment-analyst-a51c7ed04592?src=github-jobs) | Computer World Services | Fort Meade, MD | $95,000–$115,000/yr | TS/SCI | Dec 31 |
 | [Cyber Assurance Analyst - GRC \| Third Party Risk Management (TPRM)](https://cyberjobs.cc/jobs/cyber-assurance-analyst-grc-third-party-risk-management-tprm-c23c3bf5bbae?src=github-jobs) | SpaceX | Palo Alto, CA | $95,000–$130,000/yr |  | Dec 31 |
+| [Principal Cyber & Third-Party Risk Response & Monitoring](https://cyberjobs.cc/jobs/principal-cyber-third-party-risk-response-monitoring-469d30ea28c0?src=github-jobs) | AT&T | Remote (Charlotte, NC +2 more) | $155,400–$261,100/yr |  | Dec 30 |
 | [Sr. Consultant, Info Security, Governance, Risk and Compliance](https://cyberjobs.cc/jobs/sr-consultant-info-security-governance-risk-and-compliance-c89445f54923?src=github-jobs) | Cargill | Atlanta, GA, United States |  |  | Dec 30 |
 | [Information Security Compliance Analyst (12306)](https://cyberjobs.cc/jobs/information-security-compliance-analyst-12306-6f4207ed4b1d?src=github-jobs) | Datalab USA | Germantown, MD | $85,000–$105,000/yr |  | Dec 30 |
 | [Security Program Manager](https://cyberjobs.cc/jobs/security-program-manager-f78090772f14?src=github-jobs) | Mimecast | United States of America - Ohio - Columbus | $124,000–$186,000/yr |  | Dec 30 |
@@ -16,6 +19,7 @@
 | [Sr. Security Engineer, GRC Fintech & Financial Services](https://cyberjobs.cc/jobs/sr-security-engineer-grc-fintech-financial-services-b017fbee8a58?src=github-jobs) | SpaceX | Washington, DC | $185,000–$265,000/yr |  | Dec 30 |
 | [Information Systems Security Manager (ISSM) – TS/SCI w/Poly](https://cyberjobs.cc/jobs/information-systems-security-manager-issm-ts-sci-w-poly-fc8f8d311ff4?src=github-jobs) | Amentum | Linthicum, MD, US | $175,000–$230,000/yr | TS/SCI, held already | Dec 29 |
 | [Senior Incident Response Engagement Manager](https://cyberjobs.cc/jobs/senior-incident-response-engagement-manager-ad20536067bd?src=github-jobs) | Arctic Wolf | Remote, United States; Remote, Canada | $130,200–$240,000/yr |  | Dec 29 |
+| [Information Systems Security Specialist](https://cyberjobs.cc/jobs/information-systems-security-specialist-6d7b99e2c81c?src=github-jobs) | Booz Allen Hamilton | Andrews AFB, MD | $77,600–$176,000/yr | TS/SCI, held already | Dec 29 |
 | [Internal Auditor - (I.T./Cyber)](https://cyberjobs.cc/jobs/internal-auditor-i-t-cyber-bdad9d8e329a?src=github-jobs) | Cleveland Clinic | Independence West Creek, United States |  |  | Dec 29 |
 | [Security Engineer - Insider Risk](https://cyberjobs.cc/jobs/security-engineer-insider-risk-cfe46bf45382?src=github-jobs) | CVS Health | RI - Work from home, United States | $64,890–$173,040/yr |  | Dec 29 |
 | [Managing Consultant, Cybersecurity Audit & Risk Management Lead](https://cyberjobs.cc/jobs/managing-consultant-cybersecurity-audit-risk-management-lead-8f5a49923574?src=github-jobs) | Guidehouse | US - VA, McLean; US - MD +2 more | $130,000–$216,000/yr | Public Trust, held already | Dec 29 |
@@ -25,6 +29,7 @@
 | [Cybersecurity Staff Analyst \| Human Risk](https://cyberjobs.cc/jobs/cybersecurity-staff-analyst-human-risk-194b2a96bb53?src=github-jobs) | The Home Depot | Remote (GEORGIA - VIRTUAL - GA01, United States) | $120,000–$160,000/yr |  | Dec 29 |
 | [Information System Security Officer (ISSO) / Cybersecurity Analyst](https://cyberjobs.cc/jobs/information-system-security-officer-isso-cybersecurity-analyst-4e64819cfe14?src=github-jobs) | Amentum | Houston, TX, US | $62,400/yr |  | Dec 28 |
 | [Senior Information System Security Officer (ISSO) – Cybersecurity Operations & Engineering](https://cyberjobs.cc/jobs/senior-information-system-security-officer-isso-cybersecurity-operations-2eb0973508e3?src=github-jobs) | Amentum | Houston, TX, US | $97,600/yr |  | Dec 28 |
+| [Cybersecurity Analyst (ISSO)](https://cyberjobs.cc/jobs/cybersecurity-analyst-isso-64e3f3388f1a?src=github-jobs) | BAE Systems | Hill AFB, UT, United States | $107,359–$182,510/yr | Top Secret, eligible to obtain | Dec 28 |
 | [IT & Security Data Steward](https://cyberjobs.cc/jobs/it-security-data-steward-8557990730ad?src=github-jobs) | BAE Systems | Nashua, NH, United States | $97,008–$164,914/yr |  | Dec 28 |
 | [Senior Auditor, SOC & Internal Audit](https://cyberjobs.cc/jobs/senior-auditor-soc-internal-audit-a10ea66e44c0?src=github-jobs) | BitGo | Sioux Falls, South Dakota, United States |  |  | Dec 28 |
 | [Senior IT Cybersecurity Project Manager](https://cyberjobs.cc/jobs/senior-it-cybersecurity-project-manager-50bc504175fe?src=github-jobs) | Humana | Remote (Dallas, TX) | $104,000–$143,000/yr |  | Dec 28 |
@@ -40,6 +45,7 @@
 | [Cybersecurity Analyst (ISSO)](https://cyberjobs.cc/jobs/cybersecurity-analyst-isso-49949688440a?src=github-jobs) | BAE Systems | Hill AFB, UT, United States | $88,189–$149,922/yr | Top Secret, eligible to obtain | Dec 27 |
 | [ISSO/AFSO](https://cyberjobs.cc/jobs/isso-afso-59c347784acf?src=github-jobs) | BAE Systems | Mojave, CA, United States | $97,008–$164,914/yr | TS/SCI, held already | Dec 27 |
 | [Senior ISSO](https://cyberjobs.cc/jobs/senior-isso-fb412ed1e32d?src=github-jobs) | BAE Systems | Annapolis Junction, MD, United States | $149,603–$254,317/yr | TS/SCI with polygraph, held already | Dec 27 |
+| [Cyber Security, Senior Information Systems Secutiry Office (ISSO)](https://cyberjobs.cc/jobs/cyber-security-senior-information-systems-secutiry-office-isso-3a6ae3bb6026?src=github-jobs) | BAE Systems | Nashua, NH, United States | $97,008–$164,914/yr |  | Dec 26 |
 | [Cybersecurity Auditor](https://cyberjobs.cc/jobs/cybersecurity-auditor-6e886955e61f?src=github-jobs) | Cboe | Kansas City, MO +3 more | $102,000–$145,200/yr |  | Dec 26 |
 | [Privacy Compliance Principal Specialist](https://cyberjobs.cc/jobs/privacy-compliance-principal-specialist-66678e7afda0?src=github-jobs) | Honda | Torrance, CA, United States |  |  | Dec 26 |
 | [Technical Scrum Master, Identity & Access Management (IAM)](https://cyberjobs.cc/jobs/technical-scrum-master-identity-access-management-iam-3f64eebcf07b?src=github-jobs) | LPL Financial | Fort Mill, SC, United States | $100,631–$167,787/yr |  | Dec 26 |
@@ -93,6 +99,7 @@
 | [IT / InfoSec Analyst](https://cyberjobs.cc/jobs/it-infosec-analyst-1eefecde1caf?src=github-jobs) | Veracross | Remote (Wakefield, Massachusetts, United States) | $85,000–$95,000/yr |  | Dec 22 |
 | [Cyber Program Manager](https://cyberjobs.cc/jobs/cyber-program-manager-2170d007e164?src=github-jobs) | Agile Defense | Springfield, VA | $170,000–$180,000/yr | Top Secret, held already | Dec 21 |
 | [Principal, Cyber & IT Audit](https://cyberjobs.cc/jobs/principal-cyber-it-audit-5fddf5e2278f?src=github-jobs) | Avantor | Remote - United States; Remote - North Dakota; Remote - Nor… | $97,500–$156,975/yr |  | Dec 21 |
+| [Program Manager, Product Security](https://cyberjobs.cc/jobs/program-manager-product-security-18b8b398be23?src=github-jobs) | BD | San Diego, CA, US | $115,000–$183,900/yr |  | Dec 21 |
 | [Cybersecurity - Information Systems Security Manager (ISSM) / Security Operations Center…](https://cyberjobs.cc/jobs/cybersecurity-information-systems-security-manager-issm-security-operations-0eaf3f3d7b5e?src=github-jobs) | Boeing | USA - Berkeley, MO | $130,900–$177,100/yr | Top Secret, held already; No visa sponsorship | Dec 21 |
 | [Cybersecurity - Information Systems Security Officer (ISSO) / Security Operations Center…](https://cyberjobs.cc/jobs/cybersecurity-information-systems-security-officer-isso-security-operations-6aec79fb5a5c?src=github-jobs) | Boeing | USA - Berkeley, MO | $86,700–$117,300/yr | Top Secret, held already; No visa sponsorship | Dec 21 |
 | [Information Security Risk Specialist](https://cyberjobs.cc/jobs/information-security-risk-specialist-3d007efc6630?src=github-jobs) | Booz Allen Hamilton | St Inigoes, MD | $99,000–$225,000/yr | Top Secret, held already | Dec 21 |
@@ -187,7 +194,6 @@
 | [Privacy Analyst](https://cyberjobs.cc/jobs/privacy-analyst-8eba1105df66?src=github-jobs) | TechOp Solutions International | Remote (Washington, District of Columbia, United States) | $70,000–$88,000/yr |  | Dec 16 |
 | [Security Risk and Compliance Analyst](https://cyberjobs.cc/jobs/security-risk-and-compliance-analyst-ed9c59a7875d?src=github-jobs) | Unqork | Remote (United States (Remote)) | $90,000–$110,000/yr |  | Dec 16 |
 | [IT Security Analyst I - Risk Management](https://cyberjobs.cc/jobs/it-security-analyst-i-risk-management-5d234d928fea?src=github-jobs) | Albany Med Health System | 628 Madison Avenue Albany, NY 12208 | $64,972–$97,458/yr |  | Dec 15 |
-| [Cyber Security Analyst 3](https://cyberjobs.cc/jobs/cyber-security-analyst-3-a6f5123cbaf3?src=github-jobs) | Amentum | Waimea, HI, US | $110,000–$135,000/yr | Secret, eligible to obtain | Dec 15 |
 | [Sr Director, Global Compliance & Privacy Officer](https://cyberjobs.cc/jobs/sr-director-global-compliance-privacy-officer-71b9d9e7e3fa?src=github-jobs) | Anteris Technologies | Eagan, Minnesota, United States | $220,000–$290,000/yr |  | Dec 15 |
 | [Information System Security Manager](https://cyberjobs.cc/jobs/information-system-security-manager-27a05cea13e8?src=github-jobs) | Booz Allen Hamilton | Rome, NY | $99,000–$225,000/yr | Top Secret, held already | Dec 15 |
 | [Information System Security Officer, Senior](https://cyberjobs.cc/jobs/information-system-security-officer-senior-321426f74bd0?src=github-jobs) | Booz Allen Hamilton | Huntsville, AL | $99,000–$225,000/yr | TS/SCI, held already | Dec 15 |
@@ -292,7 +298,6 @@
 | [Staff Cybersecurity Analyst - Roy Utah](https://cyberjobs.cc/jobs/staff-cybersecurity-analyst-roy-utah-fca6308ab7c0?src=github-jobs) | Northrop Grumman | United States-Utah-Roy | $152,900–$229,300/yr | TS/SCI with polygraph, held already | Dec 9 |
 | [Cyber Operational Risk Analyst (ORSA)-Senior](https://cyberjobs.cc/jobs/cyber-operational-risk-analyst-orsa-senior-7d266b1c7ee2?src=github-jobs) | Peraton | Fort Meade, MD, United States | $135,000–$216,000/yr | TS/SCI, held already | Dec 9 |
 | [Information Systems Security Engineer (ISSE)](https://cyberjobs.cc/jobs/information-systems-security-engineer-isse-cf96f3df7ac8?src=github-jobs) | RTX via hackajob | Cambridge, United States | $95,500–$181,700/yr | TS/SCI, held already | Dec 9 |
-| [Security Operations Manager](https://cyberjobs.cc/jobs/security-operations-manager-2d8192fcc346?src=github-jobs) | SpaceX | Bastrop, TX |  |  | Dec 9 |
 | [Third Party Cyber Risk, Field Analyst- VP](https://cyberjobs.cc/jobs/third-party-cyber-risk-field-analyst-vp-309af451a79e?src=github-jobs) | State Street | Boston, Massachusetts; London, England | $120,000–$217,500/yr |  | Dec 9 |
 | [Junior GRC Analyst](https://cyberjobs.cc/jobs/junior-grc-analyst-319a764e10f8?src=github-jobs) | Versana | New York, NY | $80,000–$130,000/yr |  | Dec 9 |
 | [IT Auditor](https://cyberjobs.cc/jobs/it-auditor-7273bfd3033c?src=github-jobs) | Wintrust | Rosemont, IL | $65,000–$80,000/yr |  | Dec 9 |
@@ -301,11 +306,6 @@
 | [Security Analyst I, Government Compliance](https://cyberjobs.cc/jobs/security-analyst-i-government-compliance-6184edf39f8a?src=github-jobs) | Bentley Systems | Remote (Pennsylvania, United States - Remote) |  |  | Dec 8 |
 | [Privacy Engineer](https://cyberjobs.cc/jobs/privacy-engineer-423f96bd5151?src=github-jobs) | ButterflyMX | NYC Headquarters | $160,000–$180,000/yr |  | Dec 8 |
 | [Information System Security Officer (ISSO)](https://cyberjobs.cc/jobs/information-system-security-officer-isso-e6a10e5ef0e4?src=github-jobs) | CACI | Albuquerque, NM, US | $71,500–$150,200/yr | TS/SCI, held already | Dec 8 |
-| [Product Delivery Manager - Cybersecurity & Risk Management](https://cyberjobs.cc/jobs/product-delivery-manager-cybersecurity-risk-management-198db33854a2?src=github-jobs) | Choice Hotels | Scottsdale AZ - Technology & Digital Commerce Center, Unite… |  | No visa sponsorship | Dec 8 |
-| [ISSO 2](https://cyberjobs.cc/jobs/isso-2-8d2cefee981e?src=github-jobs) | Draper | Clearfield, UT | $82,300–$220,000/yr | Top Secret, held already | Dec 8 |
-| [Information Security Due Diligence Analyst (Remote)](https://cyberjobs.cc/jobs/information-security-due-diligence-analyst-remote-ac015c07f288?src=github-jobs) | First American Financial | Remote (USA, South Carolina +8 more) | $67,200–$80,000/yr |  | Dec 8 |
-| [Information Systems Security Manager (ISSM) II](https://cyberjobs.cc/jobs/information-systems-security-manager-issm-ii-0a7c900e4cf4?src=github-jobs) | GDIT | Cape Canaveral, FL, US | $129,813–$147,890/yr | TS/SCI with polygraph, held already | Dec 8 |
-| [Senior Information System Security Officer (ISSO)](https://cyberjobs.cc/jobs/senior-information-system-security-officer-isso-b958210bb99d?src=github-jobs) | GDIT | Fort Belvoir, VA, US | $164,382–$201,250/yr | TS/SCI, held already | Dec 8 |
 
 The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/roles/governance-risk-compliance?src=github-jobs).
 
@@ -314,6 +314,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [Senior Incident Response Engagement Manager](https://cyberjobs.cc/jobs/senior-incident-response-engagement-manager-ad20536067bd?src=github-jobs) | Arctic Wolf | Remote, United States; Remote, Canada | $130,200–$240,000/yr |  | Dec 29 |
+| [Specialist III-IC Information Security Consulting](https://cyberjobs.cc/jobs/specialist-iii-ic-information-security-consulting-b73d139c0f50?src=github-jobs) | BMO | REMOTE/TELETRAVAIL, ON +2 more | $70,000–$150,000/yr |  | Dec 29 |
 | [Senior Technical Program Manager, Cybersecurity](https://cyberjobs.cc/jobs/senior-technical-program-manager-cybersecurity-c589d392f616?src=github-jobs) | Marqeta | Remote - Canada | CAD 107,100–133,900/yr |  | Dec 28 |
 | [Principal M&A Analyst Cyber](https://cyberjobs.cc/jobs/principal-m-a-analyst-cyber-cd2a586edd91?src=github-jobs) | McKesson | CAN, ON +2 more | $149,600–$199,500/yr |  | Dec 23 |
 | [IT Auditor](https://cyberjobs.cc/jobs/it-auditor-c9efc2a0d9dd?src=github-jobs) | Stantec | Calgary, AB +3 more |  |  | Dec 23 |
@@ -323,7 +324,6 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Security TPM](https://cyberjobs.cc/jobs/security-tpm-025dce0f5254?src=github-jobs) | Alpaca | Remote - Americas |  |  | Dec 17 |
 | [Information Security Specialist - PCI DSS Compliance](https://cyberjobs.cc/jobs/information-security-specialist-pci-dss-compliance-e6a372984d57?src=github-jobs) | TD Bank | Toronto, Ontario | CAD 96,900–136,800/yr |  | Dec 15 |
 | [Senior Security & Compliance / ATO Specialist, Databricks](https://cyberjobs.cc/jobs/senior-security-compliance-ato-specialist-databricks-750e2ebd769e?src=github-jobs) | 49 Solutions | Ottawa, Ontario, Canada |  | Top Secret, held already | Dec 14 |
-| [Sr. Consultant, Information Security Standards & Requirements](https://cyberjobs.cc/jobs/sr-consultant-information-security-standards-requirements-253f33076beb?src=github-jobs) | CIBC | Toronto, ON |  |  | Dec 14 |
 | [GRC Analyst](https://cyberjobs.cc/jobs/grc-analyst-32676b222ac2?src=github-jobs) | Quantexa | Ottawa | CAD 90,000–120,000/yr | Secret, eligible to obtain | Dec 14 |
 | [Segment Risk Specialist – Technology and Cyber Risk Management (ATH 5304)](https://cyberjobs.cc/jobs/segment-risk-specialist-technology-and-cyber-risk-management-ath-5304-553abd5f748a?src=github-jobs) | TD Bank | Toronto, Ontario | CAD 115,600–163,200/yr |  | Dec 11 |
 | [GRC Engineer II](https://cyberjobs.cc/jobs/grc-engineer-ii-1bb0a2d92170?src=github-jobs) | Brex | Vancouver, British Columbia, Canada | CAD 123,200–154,000/yr |  | Dec 10 |
@@ -459,7 +459,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Principal Consultant (Senior Manager) - Cyber](https://cyberjobs.cc/jobs/principal-consultant-senior-manager-cyber-588af676c7cc?src=github-jobs) | Capco | UK - London |  |  | Apr 17 |
 | [Security and Compliance Manager](https://cyberjobs.cc/jobs/security-and-compliance-manager-fa27613a0998?src=github-jobs) | Sierra | London | GBP 175,000–205,000/yr |  | Mar 13 |
 
-## Europe (214)
+## Europe (215)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -475,8 +475,8 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Third-Party Cyber Risk Management Specialist (m/f/d)](https://cyberjobs.cc/jobs/third-party-cyber-risk-management-specialist-m-f-d-32c647f925b2?src=github-jobs) | Allianz | Barcelona, Spain |  |  | Dec 25 |
 | [Information Security Engineer \| GRC](https://cyberjobs.cc/jobs/information-security-engineer-grc-acbf814023a5?src=github-jobs) | ARQ | London |  |  | Dec 25 |
 | [Security Governance Engineer](https://cyberjobs.cc/jobs/security-governance-engineer-bc93d9504559?src=github-jobs) | Cheops (Dutch) | Edegem, Antwerpen +5 more |  |  | Dec 24 |
-| [Engineering - Privacy Engineering - Associate - Athens](https://cyberjobs.cc/jobs/engineering-privacy-engineering-associate-athens-70ce3cf10923?src=github-jobs) | Goldman Sachs | Athens, Attica, Greece |  |  | Dec 24 |
-| [Engineering - Privacy Engineering - Athens - Vice President](https://cyberjobs.cc/jobs/engineering-privacy-engineering-athens-vice-president-d65db3e5f426?src=github-jobs) | Goldman Sachs | Athens, Attica, Greece |  |  | Dec 24 |
+| [Engineering - Java Software Engineer, Privacy Engineering - Associate - Athens](https://cyberjobs.cc/jobs/engineering-java-software-engineer-privacy-engineering-associate-athens-70ce3cf10923?src=github-jobs) | Goldman Sachs | Athens, Attica, Greece |  |  | Dec 24 |
+| [Engineering - Lead Java Software Engineer, Privacy Engineering - Athens - Vice President](https://cyberjobs.cc/jobs/engineering-lead-java-software-engineer-privacy-engineering-athens-vice-d65db3e5f426?src=github-jobs) | Goldman Sachs | Athens, Attica, Greece |  |  | Dec 24 |
 | [Cybersecurity, Risk & Compliance - Future Opportunities](https://cyberjobs.cc/jobs/cybersecurity-risk-compliance-future-opportunities-f28813a22a2a?src=github-jobs) | Agile Defense | Tampa, FL +15 more |  | TS/SCI | Dec 23 |
 | [OT Cybersecurity Officer](https://cyberjobs.cc/jobs/ot-cybersecurity-officer-2a0386984032?src=github-jobs) | Ennatuurlijk | Eindhoven, Noord-Brabant, Netherlands |  |  | Dec 23 |
 | [Data Protection Officer (P)](https://cyberjobs.cc/jobs/data-protection-officer-p-60b47f16153e?src=github-jobs) | International Organization for Migration | Geneva, Switzerland |  | Clearance | Dec 23 |
@@ -624,6 +624,7 @@ The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Cybersecurity Customer Assurance Lead](https://cyberjobs.cc/jobs/cybersecurity-customer-assurance-lead-a241353e3f7c?src=github-jobs) | Hewlett Packard Enterprise | Spring, Texas +4 more | $109,000–$251,000/yr |  | Nov 2 |
 | [Senior Medical Device Cybersecurity Specialist – EU Regulations](https://cyberjobs.cc/jobs/senior-medical-device-cybersecurity-specialist-eu-regulations-089d74cfab27?src=github-jobs) | UL Solutions | Carugate, Milan +5 more |  |  | Nov 2 |
 | [BBVA Allianz - Data Privacy Specialist](https://cyberjobs.cc/jobs/bbva-allianz-data-privacy-specialist-97e9bd2285c8?src=github-jobs) | Allianz | Madrid, Spain |  |  | Nov 1 |
+| [PRIVACY SPECIALIST (APPRENDISTATO)](https://cyberjobs.cc/jobs/privacy-specialist-apprendistato-e30b17b63e4c?src=github-jobs) | Boggi Milano | Milano, Lombardia, Italy |  |  | Oct 30 |
 | [Senior Associate Information Security Consultant](https://cyberjobs.cc/jobs/senior-associate-information-security-consultant-417239719976?src=github-jobs) | DataGuard | Munich |  |  | Oct 30 |
 | [Senior Data Scientist – Cyber Risk Analytics](https://cyberjobs.cc/jobs/senior-data-scientist-cyber-risk-analytics-f51a21982b17?src=github-jobs) | ING | Madrid, Spain |  |  | Oct 30 |
 | [Mobile Network Security Governance](https://cyberjobs.cc/jobs/mobile-network-security-governance-180c3d369660?src=github-jobs) | Deutsche Telekom | Budapest, Hungary; Szeged +3 more |  |  | Oct 29 |
