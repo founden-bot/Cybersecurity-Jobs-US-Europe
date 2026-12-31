@@ -1,12 +1,13 @@
 # Application & Product Security jobs
 
-826 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=application-security) or [choose a country and specialty](subscriptions/README.md). Updated December 30, 2026. [All lists](README.md).
+826 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=application-security) or [choose a country and specialty](subscriptions/README.md). Updated December 31, 2026. [All lists](README.md).
 
 ## United States (567)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [Senior Product Security Engineer](https://cyberjobs.cc/jobs/senior-product-security-engineer-badfef8c4555?src=github-jobs) | Anduril Industries | Broomfield, Colorado +3 more | $158,000–$210,000/yr | Secret, eligible to obtain | Dec 30 |
+| [Senior Systems Engineer - AppSec](https://cyberjobs.cc/jobs/senior-systems-engineer-appsec-55d542a1110f?src=github-jobs) | AutoZone | Memphis, TN, United States |  |  | Dec 30 |
 | [Staff Software Engineer, Application Security](https://cyberjobs.cc/jobs/staff-software-engineer-application-security-98f29a0c203a?src=github-jobs) | Juniper Square | Remote (Americas (USA or Canada)) | $225,000–$265,000/yr |  | Dec 30 |
 | [Sr. Engineer, Application Security](https://cyberjobs.cc/jobs/sr-engineer-application-security-84d370131ff9?src=github-jobs) | Chamberlain Group | Remote - California | $112,463.00–$192,310.50/yr |  | Dec 29 |
 | [Staff Engineer, Application Security](https://cyberjobs.cc/jobs/staff-engineer-application-security-759b4e22e3b3?src=github-jobs) | Chamberlain Group | Remote - California | $133,783.00–$228,241.50/yr |  | Dec 29 |
@@ -65,6 +66,7 @@
 | [FAST Labs Principal Software Engineer (Release Engineering & DevSecOps)](https://cyberjobs.cc/jobs/fast-labs-principal-software-engineer-release-engineering-devsecops-1d6b9104ade8?src=github-jobs) | BAE Systems | Merrimack, NH, United States | $118,095–$200,762/yr | TS/SCI, held already | Dec 20 |
 | [Lead Application Security Engineer](https://cyberjobs.cc/jobs/lead-application-security-engineer-e0fbd181f7eb?src=github-jobs) | Lincoln Financial | Remote (Radnor, PA, United States) | $120,375–$192,600/yr |  | Dec 20 |
 | [Security Engineer, Ads Security](https://cyberjobs.cc/jobs/security-engineer-ads-security-0ff56d7937c0?src=github-jobs) | Amazon | Boston, MA +2 more | $159,300–$202,400/yr |  | Dec 19 |
+| [DevSecOps Engineer - API Gatway](https://cyberjobs.cc/jobs/devsecops-engineer-api-gatway-dfdfe349dee7?src=github-jobs) | BAE Systems | Sterling, VA, United States | $132,962–$226,035/yr |  | Dec 19 |
 | [Staff Product Security Engineer](https://cyberjobs.cc/jobs/staff-product-security-engineer-65d5cff15f8a?src=github-jobs) | Zoom | Remote (US) | $146,700–$339,300/yr |  | Dec 19 |
 | [MCU Software Security Summer Intern](https://cyberjobs.cc/jobs/mcu-software-security-summer-intern-a62c90e1c02a?src=github-jobs) | Ambiq Micro | Austin, Texas, United States |  |  | Dec 18 |
 | [Application Security Intern](https://cyberjobs.cc/jobs/application-security-intern-e145a79630d4?src=github-jobs) | Braze | New York City | $60/hr |  | Dec 18 |
@@ -77,7 +79,6 @@
 | [DevSecOps Engineer](https://cyberjobs.cc/jobs/devsecops-engineer-a5e1804a965b?src=github-jobs) | MANTECH via hackajob | Chantilly, United States |  | TS/SCI with polygraph, held already | Dec 18 |
 | [Senior Product Security Engineer](https://cyberjobs.cc/jobs/senior-product-security-engineer-65b27ef37779?src=github-jobs) | Morningstar | Chicago | $157,500–$213,750/yr |  | Dec 18 |
 | [Product Security Engineer II](https://cyberjobs.cc/jobs/product-security-engineer-ii-387676c7c5ef?src=github-jobs) | Northwestern Mutual | Milwaukee, WI Corporate, United States | $98,320/yr |  | Dec 18 |
-| [Senior Specialist, Application Security](https://cyberjobs.cc/jobs/senior-specialist-application-security-177725899fa5?src=github-jobs) | Pearson | United States | $100,000–$160,000/yr |  | Dec 18 |
 | [Senior Product Security Engineer, Tech Lead - Hyperscale Line of Business](https://cyberjobs.cc/jobs/senior-product-security-engineer-tech-lead-hyperscale-line-of-business-fc6b7a1fc87b?src=github-jobs) | Pure Storage | Santa Clara, California | $243,900–$289,100/yr |  | Dec 18 |
 | [Senior Principal Engineer, Application & Software Security](https://cyberjobs.cc/jobs/senior-principal-engineer-application-software-security-38583808fc37?src=github-jobs) | Regeneron | SLEEPY HOLLOW; Warren, United States | $153,500–$250,500/yr |  | Dec 18 |
 | [Sr. Application Security Testing Engineer](https://cyberjobs.cc/jobs/sr-application-security-testing-engineer-340ec95e2302?src=github-jobs) | 3M | US, Texas +3 more | $164,612–$201,193/yr |  | Dec 17 |
@@ -302,7 +303,6 @@
 | [DevOps Security Engineer](https://cyberjobs.cc/jobs/devops-security-engineer-e93bb142b332?src=github-jobs) | Emerson | Shakopee, MN, United States | $80,000–$115,000/yr | No visa sponsorship | Nov 14 |
 | [DevSecOps Lead](https://cyberjobs.cc/jobs/devsecops-lead-6bc885699f39?src=github-jobs) | GRAM | San Francisco Bay Area, California, United States |  |  | Nov 14 |
 | [Application Security Engineer](https://cyberjobs.cc/jobs/application-security-engineer-eabec0bcd6de?src=github-jobs) | Auto-Owners Insurance | Remote (Lansing, MI; Grand Rapids, MI) |  |  | Nov 13 |
-| [Product Security Engineer](https://cyberjobs.cc/jobs/product-security-engineer-bee376932dcb?src=github-jobs) | BD | Irvine Laguna Canyon, CA, US | $105,500–$168,800/yr |  | Nov 13 |
 | [Security Developer](https://cyberjobs.cc/jobs/security-developer-3f26baac9b2d?src=github-jobs) | Geoprobe Systems | Salina, Kansas, United States |  |  | Nov 13 |
 | [Senior Security Engineer - App Sec](https://cyberjobs.cc/jobs/senior-security-engineer-app-sec-2026ab07e8d9?src=github-jobs) | Kin Insurance | Remote | $141,890–$159,650/yr |  | Nov 13 |
 | [Senior to Staff Application Security Engineer / Y Combinator Startup](https://cyberjobs.cc/jobs/senior-to-staff-application-security-engineer-y-combinator-startup-c77c2042b75e?src=github-jobs) | Motion Recruitment | Philadelphia, PA, United States |  |  | Nov 13 |

@@ -1,8 +1,8 @@
 # Penetration Testing & Red Team jobs
 
-400 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=offensive-security) or [choose a country and specialty](subscriptions/README.md). Updated December 30, 2026. [All lists](README.md).
+401 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=offensive-security) or [choose a country and specialty](subscriptions/README.md). Updated December 31, 2026. [All lists](README.md).
 
-## United States (280)
+## United States (281)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -35,6 +35,8 @@
 | [Principal Engineer – Red Team Lead](https://cyberjobs.cc/jobs/principal-engineer-red-team-lead-11922788c5b1?src=github-jobs) | Toyota North America | Plano, Texas |  | No visa sponsorship | Dec 21 |
 | [Senior Red Team Operations & Penetration Testing Analyst](https://cyberjobs.cc/jobs/senior-red-team-operations-penetration-testing-analyst-1986703fe92d?src=github-jobs) | Transamerica | Remote (Work From Home, USA) | $120,000–$135,000/yr | No visa sponsorship | Dec 21 |
 | [Senior Offensive Security Engineer](https://cyberjobs.cc/jobs/senior-offensive-security-engineer-ef75fbac59c3?src=github-jobs) | Unity | Remote (San Francisco, CA +5 more) |  |  | Dec 21 |
+| [Senior Red Team Security Engineer](https://cyberjobs.cc/jobs/senior-red-team-security-engineer-673070781da3?src=github-jobs) | Flatiron Health | Seattle, Washington | $144,000–$199,000/yr |  | Dec 20 |
+| [Senior Red Team Security Engineer](https://cyberjobs.cc/jobs/senior-red-team-security-engineer-68eb81752180?src=github-jobs) | Flatiron Health | New York, NY, United States | $152,000–$209,000/yr |  | Dec 20 |
 | [Engineer III, Red Team](https://cyberjobs.cc/jobs/engineer-iii-red-team-5416ca6aa967?src=github-jobs) | Cencora | Remote (Harrisburg, PA +3 more) |  |  | Dec 19 |
 | [AVP, Penetration Tester (LLM)](https://cyberjobs.cc/jobs/avp-penetration-tester-llm-54e16dd1f23f?src=github-jobs) | LPL Financial | Fort Mill, SC +7 more | $122,570–$204,249/yr | No visa sponsorship | Dec 19 |
 | [Principal Security Engineer (Enterprise Cybersecurity, Oracle Cloud Infrastructure (OCI))](https://cyberjobs.cc/jobs/principal-security-engineer-enterprise-cybersecurity-oracle-cloud-6361ac0ff400?src=github-jobs) | Oracle via hackajob | Nashville, United States | $114,600–$234,600/yr |  | Dec 19 |
@@ -153,7 +155,6 @@
 | [Vulnerability Security Engineer](https://cyberjobs.cc/jobs/vulnerability-security-engineer-a086ed76d3cc?src=github-jobs) | Anduril Industries | Remote (Costa Mesa, California, United States) | $114,000–$196,000/yr | Secret, eligible to obtain | Nov 17 |
 | [SENIOR / PRINCIPAL OFFENSIVE SECURITY ENGINEER](https://cyberjobs.cc/jobs/senior-principal-offensive-security-engineer-878a59ea30fc?src=github-jobs) | BreachLock | Remote (United States) |  |  | Nov 17 |
 | [Product Security Engineer, Offensive Security](https://cyberjobs.cc/jobs/product-security-engineer-offensive-security-1af3498d2eef?src=github-jobs) | Coinbase | Dallas, TX | $152,405/yr |  | Nov 17 |
-| [Artificial Intelligence (AI) Offensive Security Analyst](https://cyberjobs.cc/jobs/artificial-intelligence-ai-offensive-security-analyst-cd987ede333b?src=github-jobs) | Citi | Tampa, FL +7 more | $87,280–$212,160/yr |  | Nov 16 |
 | [Sr. Offensive Security Engineer (Starshield)](https://cyberjobs.cc/jobs/sr-offensive-security-engineer-starshield-1b450bc5ef25?src=github-jobs) | SpaceX | Hawthorne, CA | $170,000–$265,000/yr | TS/SCI, eligible to obtain | Nov 16 |
 | [Senior Security Engineer (AIOps, Penetration Testing)](https://cyberjobs.cc/jobs/senior-security-engineer-aiops-penetration-testing-3c69b5e8a5e0?src=github-jobs) | Oracle via hackajob | Nashville, United States | $80,100–$187,000/yr |  | Nov 14 |
 | [Security Engineer, SBS Pentesting](https://cyberjobs.cc/jobs/security-engineer-sbs-pentesting-5f0f218d8edd?src=github-jobs) | Amazon | Remote (Austin, TX +7 more) | $159,300–$202,400/yr |  | Nov 13 |

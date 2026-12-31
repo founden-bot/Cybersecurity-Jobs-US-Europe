@@ -1,6 +1,6 @@
 # Cybersecurity jobs with application links
 
-27 jobs with an Apply link for that specific opening. The hiring service may require sign-in or screening. Updated December 30, 2026. [All lists](README.md).
+26 jobs with an Apply link for that specific opening. The hiring service may require sign-in or screening. Updated December 31, 2026. [All lists](README.md).
 
 [Filter these jobs by specialty and company](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?src=github-jobs) or choose a title for the posting. Tailor resume opens the writer with that job selected. The first resume is free with an account. A one-time pass covers more jobs.
 
@@ -8,11 +8,10 @@
 
 Or follow one platform worldwide. [AfterQuery](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&apply=direct&platform=afterquery) · [Applied Work](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&apply=direct&platform=appliedwork) · [IXO](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&apply=direct&platform=ixo) · [micro1](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&apply=direct&platform=micro1) · [Turing](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&apply=direct&platform=turing)
 
-## United States (10)
+## United States (9)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Offensive Security SME](https://cyberjobs.cc/jobs/offensive-security-sme-947a9293762c?src=github-jobs) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=947a9293-762c-4399-8306-9702b98c0bda&src=github-jobs) | micro1 | Remote | $50–$200/hr |  | Dec 29 |
 | [IT Operations Engineer](https://cyberjobs.cc/jobs/it-operations-engineer-64dded091713?src=github-jobs) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=64dded09-1713-408f-aa40-795fb0550809&src=github-jobs) | micro1 | Remote | $125,000–$150,000/yr |  | Dec 5 |
 | [Cybersecurity Expert (Junior to Mid-Level, US)](https://cyberjobs.cc/jobs/cybersecurity-expert-junior-to-mid-level-us-8a3ff2540c4c?src=github-jobs) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=8a3ff254-0c4c-4745-bd22-24e1fa2b828f&src=github-jobs) | Applied Work | Remote (United States) |  |  | Dec 4 |
 | [Principal Cybersecurity Expert (US)](https://cyberjobs.cc/jobs/principal-cybersecurity-expert-us-ee497ebf225f?src=github-jobs) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=ee497ebf-225f-42a0-9669-e8604e27ee17&src=github-jobs) | Applied Work | Remote (United States) |  |  | Dec 4 |
