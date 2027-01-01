@@ -2,6 +2,40 @@
 
 824 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=application-security) or [choose a country and specialty](subscriptions/README.md). Updated December 31, 2026. [All lists](README.md).
 
+## Code review worksheet
+
+Pick a change you can discuss publicly. Use a project you own or a public contribution you have permission to share. Leave out customer data, internal links and private code.
+
+Copy these questions into your interview notes and answer each in one sentence.
+
+1. What should the software let a user do, and what must it prevent?
+2. Which part of the change did you personally review? Name the language and your responsibility.
+3. What did you ask the team to change, and what alternative did you rule out?
+4. Which regression test shows the decision still holds? What legitimate use did you check alongside it?
+5. What did the team ship, and what evidence can you show?
+
+Example answer
+
+> Members should only export reports from the selected workspace. I reviewed the export logic in Go. We scoped the query to the workspace so every client could use it safely, including clients without a workspace picker. My regression test created two workspaces and checked that the export contained only the requested report. We shipped the change with the test in our public pull request.
+
+## Application security contracts
+
+Each title opens the current listing and its application steps. Check the countries accepted, the rate and what counts as approved work before committing time.
+
+### [Application Security Engineer / Penetration Tester](https://cyberjobs.cc/jobs/application-security-engineer-penetration-tester-58d44bfaeb47?src=github-jobs&utm_source=github&utm_medium=repository&utm_campaign=appsec-review&utm_content=58d44bfaeb47404eb1f9d23ff8f9915e) at AfterQuery
+
+Remote. Hiring location unconfirmed.
+
+One requirement from the posting is “3+ years in application security, product security or penetration testing.”
+
+### [Software Security Engineer](https://cyberjobs.cc/jobs/software-security-engineer-aa55bd103c50?src=github-jobs&utm_source=github&utm_medium=repository&utm_campaign=appsec-review&utm_content=aa55bd103c504052a9f328a18ed8baeb) at Applied Work
+
+Remote (worldwide) · 10-30 hrs/week, flexible
+
+One requirement from the posting is “Production application security or secure software development background.”
+
+Some of the links are from our partners. We might earn a commission if you click one.
+
 ## United States (562)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
