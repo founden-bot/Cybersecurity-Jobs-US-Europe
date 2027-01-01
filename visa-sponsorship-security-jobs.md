@@ -1,8 +1,8 @@
 # Cybersecurity jobs with visa sponsorship
 
-116 jobs whose posting says the employer sponsors a work visa, then the [US employers that sponsored the most](#us-employers-that-sponsored-the-most) in the past year. Most postings say nothing about it, so ask where you see no word. Updated January 1, 2027. [All lists](README.md).
+117 jobs whose posting says the employer sponsors a work visa, then the [US employers that sponsored the most](#us-employers-that-sponsored-the-most) in the past year. Most postings say nothing about it, so ask where you see no word. Updated January 1, 2027. [All lists](README.md).
 
-## United States (98)
+## United States (99)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | [Sr Principal Security Researcher](https://cyberjobs.cc/jobs/sr-principal-security-researcher-1faea3eb22d6?src=github-jobs) | Palo Alto Networks | Office - USA - CA - Headquarters | $202,000–$326,700/yr | Sponsors visas | Dec 15 |
 | [Principal Security Researcher, AI Red Teaming - Prisma AIRS](https://cyberjobs.cc/jobs/principal-security-researcher-ai-red-teaming-prisma-airs-989fa52a38e1?src=github-jobs) | Palo Alto Networks | Office - USA - CA - Headquarters | $156,400–$253,000/yr | Sponsors visas | Dec 14 |
 | [MTS - Shared Services, Security](https://cyberjobs.cc/jobs/mts-shared-services-security-73701505bb90?src=github-jobs) | Reflection AI | San Francisco, CA |  | Sponsors visas | Dec 11 |
+| [Manager, IT Delivery – IAM/IGA Engineering](https://cyberjobs.cc/jobs/manager-it-delivery-iam-iga-engineering-9f5008b1cf41?src=github-jobs) | Vanguard | Malvern, PA; Dallas/Ft. Worth, TX |  | Sponsors visas | Dec 11 |
 | [Manager, IT Delivery – IAM/IGA Engineering](https://cyberjobs.cc/jobs/manager-it-delivery-iam-iga-engineering-46052a2937fc?src=github-jobs) | Vanguard via hackajob | Malvern, United States |  | Sponsors visas | Dec 11 |
 | [GRC Lead](https://cyberjobs.cc/jobs/grc-lead-0e3ec52addd5?src=github-jobs) | Inferact | San Francisco |  | Sponsors visas | Dec 10 |
 | [Senior Manger, Enginering - SaaS Security Posture Management (SSPM)](https://cyberjobs.cc/jobs/senior-manger-enginering-saas-security-posture-management-sspm-fc4036366ff9?src=github-jobs) | Palo Alto Networks | Office - USA - CA - Headquarters | $197,200–$319,000/yr | Sponsors visas | Dec 9 |

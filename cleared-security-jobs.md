@@ -1,13 +1,12 @@
 # Cleared cybersecurity jobs
 
-1,836 jobs whose posting names a security clearance, with the level and whether you have to hold it already. Updated January 1, 2027. [All lists](README.md).
+1,826 jobs whose posting names a security clearance, with the level and whether you have to hold it already. Updated January 1, 2027. [All lists](README.md).
 
-## United States (1,639)
+## United States (1,629)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [Cyber Threat Intelligence Analyst (Temporary)](https://cyberjobs.cc/jobs/cyber-threat-intelligence-analyst-temporary-239fbcdaecca?src=github-jobs) | Amentum | Boston, MA, US | $100,000–$120,000/yr | Secret, eligible to obtain | Dec 31 |
-| [Cyber Architect](https://cyberjobs.cc/jobs/cyber-architect-c856cb57f3f3?src=github-jobs) | BAE Systems | Hudson, NH, United States | $97,008–$164,914/yr | Top Secret | Dec 31 |
 | [Mission Security Engineer](https://cyberjobs.cc/jobs/mission-security-engineer-47f42b9e6826?src=github-jobs) | Booz Allen Hamilton | Lexington Park, MD | $86,900–$198,000/yr | Secret, held already | Dec 31 |
 | [Security Control Assessor](https://cyberjobs.cc/jobs/security-control-assessor-61cc83e4219e?src=github-jobs) | Booz Allen Hamilton | Herndon, VA | $99,000–$225,000/yr | TS/SCI with polygraph, held already | Dec 31 |
 | [Cyber Hunt Engineer](https://cyberjobs.cc/jobs/cyber-hunt-engineer-f6e140aa70d8?src=github-jobs) | CACI | St. Louis, MO, US | $90,300–$189,600/yr | TS/SCI with polygraph, held already | Dec 31 |
@@ -64,7 +63,7 @@
 | [Cybersecurity Engineer ( Splunk SOAR, Axonius, or Archer)](https://cyberjobs.cc/jobs/cybersecurity-engineer-splunk-soar-axonius-or-archer-26334e3d62d2?src=github-jobs) | Horizon Industries Limited | Columbus, OH or Richmond, VA | $155,000–$165,000/yr | Top Secret | Dec 28 |
 | [SOC Analyst](https://cyberjobs.cc/jobs/soc-analyst-fbd9a3ecb903?src=github-jobs) | Horizon3.ai | Remote, US |  | Clearance, eligible to obtain | Dec 28 |
 | [AWS Security Engineer](https://cyberjobs.cc/jobs/aws-security-engineer-673e00128da5?src=github-jobs) | MANTECH via hackajob | Herndon, United States |  | TS/SCI with polygraph | Dec 28 |
-| [Cyber Technical Analyst - Principal (Targeter)](https://cyberjobs.cc/jobs/cyber-technical-analyst-principal-targeter-0fdcea02e0ec?src=github-jobs) | SIXGEN | Other | $150,000–$170,000/yr | TS/SCI with polygraph | Dec 28 |
+| [Cyber Technical Analyst - Principal (Targeter)](https://cyberjobs.cc/jobs/cyber-technical-analyst-principal-targeter-0fdcea02e0ec?src=github-jobs) | SIXGEN | Other | $150,000–$170,000/yr | TS/SCI with polygraph, held already | Dec 28 |
 | [Security Analyst II – Threat Hunter (ISS7)](https://cyberjobs.cc/jobs/security-analyst-ii-threat-hunter-iss7-6cf5192999d3?src=github-jobs) | State of Oregon | Salem \| DAS \| Cyber Security Services, United States | $6,846–$10,344 | Clearance, eligible to obtain; No visa sponsorship | Dec 28 |
 | [Vulnerability Researcher](https://cyberjobs.cc/jobs/vulnerability-researcher-43ef270cee55?src=github-jobs) | Two Six Technologies | Arlington, Virginia | $104,563–$156,844/yr | TS/SCI, eligible to obtain | Dec 28 |
 | [Cyber Analyst I - ISSO](https://cyberjobs.cc/jobs/cyber-analyst-i-isso-b7bae34a8d7a?src=github-jobs) | BAE Systems | Broomfield, CO +3 more | $64,926–$110,374/yr | TS/SCI with polygraph, held already | Dec 27 |
@@ -81,8 +80,6 @@
 | [Cyber/Technical Targeting Officer](https://cyberjobs.cc/jobs/cyber-technical-targeting-officer-cfd1d9e7ad53?src=github-jobs) | BAE Systems | McLean, VA, United States | $149,603–$254,317/yr | Clearance, held already | Dec 26 |
 | [SIEM Systems Engineer](https://cyberjobs.cc/jobs/siem-systems-engineer-a24df68a93d8?src=github-jobs) | BAE Systems | Offutt AFB, NE, United States | $120,874–$205,486/yr | TS/SCI, held already | Dec 26 |
 | [F-35 Air Systems Information System Security Engineer \| Active Top Secret clearance](https://cyberjobs.cc/jobs/f-35-air-systems-information-system-security-engineer-active-top-secret-5162370ad91e?src=github-jobs) | GDIT | Fort Worth, TX +3 more | $113,381–$153,399/yr | TS/SCI, held already | Dec 26 |
-| [Information System Security Engineer (ISSE)](https://cyberjobs.cc/jobs/information-system-security-engineer-isse-3b8677212209?src=github-jobs) | BAE Systems | Hill AFB, UT, United States | $136,000–$231,200/yr | Top Secret, eligible to obtain | Dec 25 |
-| [Information System Security Officer](https://cyberjobs.cc/jobs/information-system-security-officer-04834d27024c?src=github-jobs) | BAE Systems | Stennis Space Center, MS, United States | $79,370–$134,929/yr | Secret, held already | Dec 25 |
 | [Chief Information Security Officer](https://cyberjobs.cc/jobs/chief-information-security-officer-7d7f98497bca?src=github-jobs) | Battelle | Columbus, OH, United States | $225,000–$279,000/yr | TS/SCI, eligible to obtain | Dec 25 |
 | [Senior Software Cyber Security Engineer](https://cyberjobs.cc/jobs/senior-software-cyber-security-engineer-09f278c88020?src=github-jobs) | Seasats | San Diego, California, United States | $170,000–$230,000/yr | Clearance, eligible to obtain; No visa sponsorship | Dec 25 |
 | [1759 - DevSecOps Engineer](https://cyberjobs.cc/jobs/1759-devsecops-engineer-8cd1a42d897e?src=github-jobs) | Sigma Defense | Rome, New York +5 more | $120,000–$130,000/yr | Secret, sponsorship stated | Dec 25 |
@@ -148,7 +145,6 @@
 | [Security Specialist Lead - Counterintelligence Analyst](https://cyberjobs.cc/jobs/security-specialist-lead-counterintelligence-analyst-a6131c941bd3?src=github-jobs) | American Electric Power | Columbus, OH | $116,255.00–$151,132.50/yr | Clearance, eligible to obtain | Dec 22 |
 | [US Public Sector Compliance, Security GRC](https://cyberjobs.cc/jobs/us-public-sector-compliance-security-grc-29e094784468?src=github-jobs) | Anthropic | San Francisco, CA \| New York City, NY | $255,000–$270,000/yr | Clearance; Sponsors visas | Dec 22 |
 | [Information Systems Security Engineer (ISSE-2)](https://cyberjobs.cc/jobs/information-systems-security-engineer-isse-2-05ed240a6435?src=github-jobs) | Bellese | Remote (United States) | $114,000–$142,600/yr | Public Trust, eligible to obtain; No visa sponsorship | Dec 22 |
-| [Cloud Security Architect](https://cyberjobs.cc/jobs/cloud-security-architect-daea9c5f034b?src=github-jobs) | Booz Allen Hamilton | Lexington, MA | $99,000–$225,000/yr | Secret, held already | Dec 22 |
 | [Cybersecurity DevSecOps Engineer](https://cyberjobs.cc/jobs/cybersecurity-devsecops-engineer-74983cf84a64?src=github-jobs) | Booz Allen Hamilton | McLean, VA | $62,000–$141,000/yr | Secret, eligible to obtain | Dec 22 |
 | [Information System Security Officer](https://cyberjobs.cc/jobs/information-system-security-officer-b2842d351792?src=github-jobs) | Booz Allen Hamilton | Warner Robins, GA | $61,900–$141,000/yr | TS/SCI, held already | Dec 22 |
 | [SATCOM Cyber Systems Security Engineer, Mid](https://cyberjobs.cc/jobs/satcom-cyber-systems-security-engineer-mid-bb1d6fe50a12?src=github-jobs) | Booz Allen Hamilton | Fort Meade, MD; Annapolis Junction, MD | $69,400–$158,000/yr | Secret, held already | Dec 22 |
@@ -306,6 +302,10 @@
 | [Information System Security Officer](https://cyberjobs.cc/jobs/information-system-security-officer-260357f69f99?src=github-jobs) | Leonardo DRS | Fort Walton Beach, FL, United States |  | Clearance, eligible to obtain | Dec 17 |
 | [Cyber Software Eng Stf - E4](https://cyberjobs.cc/jobs/cyber-software-eng-stf-e4-fec836589382?src=github-jobs) | Lockheed Martin | Orlando, FL +3 more | $120,600–$224,000/yr | Secret, sponsorship stated | Dec 17 |
 | [Information System Security Engineer (ISSE)](https://cyberjobs.cc/jobs/information-system-security-engineer-isse-536656f9db0c?src=github-jobs) | Lockheed Martin | MD, United States | $135,700–$251,900/yr | Clearance, held already | Dec 17 |
+| [Senior Cyber Systems Administrator - TS/SCI with Poly Required](https://cyberjobs.cc/jobs/senior-cyber-systems-administrator-ts-sci-with-poly-required-7581a9ad1e60?src=github-jobs) | Lockheed Martin | Littleton, CO +3 more | $95,900–$178,100/yr | TS/SCI with polygraph, held already | Dec 17 |
+| [Staff Information Security Analyst](https://cyberjobs.cc/jobs/staff-information-security-analyst-6a70d32a033d?src=github-jobs) | MANTECH via hackajob | Chantilly, United States |  | TS/SCI with polygraph, held already | Dec 17 |
+| [Cyber Security Analyst - Principal](https://cyberjobs.cc/jobs/cyber-security-analyst-principal-b9aeaa8b9157?src=github-jobs) | Modern Technology Solutions (MTSI) | Alexandria, VA, United States | $160,000/yr to $185,000/yr | Secret, held already | Dec 17 |
+| [Information Security Engineer](https://cyberjobs.cc/jobs/information-security-engineer-80c4b8fcedd1?src=github-jobs) | Motion Recruitment | Remote (Tysons, VA, United States) | $50–$55/hr | Public Trust, eligible to obtain | Dec 17 |
 
 The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/cleared-cybersecurity-jobs?src=github-jobs).
 

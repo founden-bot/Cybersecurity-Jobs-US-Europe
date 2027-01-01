@@ -1,8 +1,8 @@
 # Threat Intelligence & Security Research jobs
 
-183 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=threat-intelligence) or [choose a country and specialty](subscriptions/README.md). Updated January 1, 2027. [All lists](README.md).
+181 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=threat-intelligence) or [choose a country and specialty](subscriptions/README.md). Updated January 1, 2027. [All lists](README.md).
 
-## United States (132)
+## United States (130)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -33,7 +33,6 @@
 | [Cyber Threat Analyst - GTA](https://cyberjobs.cc/jobs/cyber-threat-analyst-gta-c4d2a2377ae0?src=github-jobs) | Peraton | Arlington, VA, United States | $86,000–$138,000/yr | TS/SCI, held already | Dec 16 |
 | [Threat Intelligence Analyst](https://cyberjobs.cc/jobs/threat-intelligence-analyst-00d4dcd171ed?src=github-jobs) | Sophos | Remote (United States) | $107,000–$179,000/yr |  | Dec 16 |
 | [Cyber Threat Analyst, Senior](https://cyberjobs.cc/jobs/cyber-threat-analyst-senior-8718f1e8b80e?src=github-jobs) | Booz Allen Hamilton | Huntsville, AL | $86,800–$198,000/yr | TS/SCI, held already | Dec 15 |
-| [Cyber Threat Intelligence Analyst](https://cyberjobs.cc/jobs/cyber-threat-intelligence-analyst-1de3f37f3712?src=github-jobs) | Booz Allen Hamilton | McLean, VA | $62,000–$141,000/yr | Public Trust, eligible to obtain | Dec 15 |
 | [Senior Cyber Threat Intelligence Analyst (Strategic)](https://cyberjobs.cc/jobs/senior-cyber-threat-intelligence-analyst-strategic-113a3070dd21?src=github-jobs) | CME Group | New York - 300 Vesey Street | $131,900–$219,800/yr |  | Dec 15 |
 | [Threat Intelligence Launch Intern (Summer 2027)](https://cyberjobs.cc/jobs/threat-intelligence-launch-intern-summer-2027-67701419749b?src=github-jobs) | CrowdStrike | USA - Arlington, VA | $22–$30/hr |  | Dec 15 |
 | [Cybersecurity Researcher Reverse Engineer](https://cyberjobs.cc/jobs/cybersecurity-researcher-reverse-engineer-eaf47b12d86b?src=github-jobs) | National Laboratory of the Rockies | Golden, CO | $120,400–$216,700/yr | TS/SCI with polygraph, eligible to obtain | Dec 15 |
@@ -49,7 +48,6 @@
 | [Senior Cyber Threat Intelligence Analyst](https://cyberjobs.cc/jobs/senior-cyber-threat-intelligence-analyst-e28dcece82d3?src=github-jobs) | Global Payments | CINCINNATI, OHIO |  | No visa sponsorship | Dec 10 |
 | [Cyber Threat Intelligence Strategic Lead](https://cyberjobs.cc/jobs/cyber-threat-intelligence-strategic-lead-ebdd95c69d6c?src=github-jobs) | S&P Global | New York, NY | $175,000–$200,000/yr |  | Dec 10 |
 | [Sr Threat Intelligence Investigator](https://cyberjobs.cc/jobs/sr-threat-intelligence-investigator-9aaebc2d236b?src=github-jobs) | Oracle via hackajob | Nashville, United States | $108,700–$234,600/yr | TS/SCI | Dec 9 |
-| [Cyber Threat Intelligence Analyst (All Source) - IMMEDIATE OPPORTUNITY](https://cyberjobs.cc/jobs/cyber-threat-intelligence-analyst-all-source-immediate-opportunity-84c6704750e7?src=github-jobs) | BAE Systems | Quantico, VA, United States | $97,008–$164,914/yr |  | Dec 8 |
 | [Cyber Crime Disruption Analyst](https://cyberjobs.cc/jobs/cyber-crime-disruption-analyst-6691858d6f2c?src=github-jobs) | Bank of America | Denver | $95,000–$129,100/yr |  | Dec 8 |
 | [Cyber Reverse Engineer](https://cyberjobs.cc/jobs/cyber-reverse-engineer-0a9bfe0022b0?src=github-jobs) | CACI | Aberdeen Proving Ground, MD, US | $63,800–$127,500/yr | TS/SCI, held already | Dec 8 |
 | [Sr Threat Intelligence Investigator](https://cyberjobs.cc/jobs/sr-threat-intelligence-investigator-bd1bd4d09ed8?src=github-jobs) | Oracle | Nashville, TN +7 more | $108,700–$234,600/yr | TS/SCI | Dec 8 |

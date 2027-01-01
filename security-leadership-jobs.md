@@ -1,11 +1,12 @@
 # Security Leadership jobs
 
-1,013 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=security-leadership) or [choose a country and specialty](subscriptions/README.md). Updated January 1, 2027. [All lists](README.md).
+1,012 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=security-leadership) or [choose a country and specialty](subscriptions/README.md). Updated January 1, 2027. [All lists](README.md).
 
-## United States (753)
+## United States (752)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Director of Governance, Risk, and Compliance](https://cyberjobs.cc/jobs/director-of-governance-risk-and-compliance-8c0ae59affab?src=github-jobs) | EliseAI | New York City |  |  | Jan 1 |
 | [Senior Manager Systems Security Engineering (Contingent) Onsite](https://cyberjobs.cc/jobs/senior-manager-systems-security-engineering-contingent-onsite-ebf1f52ca017?src=github-jobs) | Collins Aerospace via hackajob | McKinney, United States | $132,400–$251,600/yr |  | Dec 31 |
 | [Security Engineering Manager](https://cyberjobs.cc/jobs/security-engineering-manager-ef94f0399eff?src=github-jobs) | Engine | Remote - US | $191,300–$225,000/yr |  | Dec 31 |
 | [Cybersecurity Manager – Vulnerability Management](https://cyberjobs.cc/jobs/cybersecurity-manager-vulnerability-management-e6d5f9cedaa4?src=github-jobs) | ENSCO | Endicott, New York +5 more | $130,000–$150,000/yr |  | Dec 31 |
@@ -18,6 +19,7 @@
 | [Senior Manager, Cyber Platforms & Engineering](https://cyberjobs.cc/jobs/senior-manager-cyber-platforms-engineering-e81d6c0b7868?src=github-jobs) | The Coca-Cola Company | Atlanta, GA, US | $152,000–$178,300/yr | No visa sponsorship | Dec 30 |
 | [Senior Manager, Cyber Platforms & Engineering](https://cyberjobs.cc/jobs/senior-manager-cyber-platforms-engineering-bb66a7781212?src=github-jobs) | The Coca-Cola Company via hackajob | Atlanta, United States | $152,000–$178,300/yr | No visa sponsorship | Dec 30 |
 | [Sr. Manager, Cyber Investigations Support & Data Analytics](https://cyberjobs.cc/jobs/sr-manager-cyber-investigations-support-data-analytics-28a81ce6bacc?src=github-jobs) | The Home Depot | THD TREE HOUSE - 9118, United States |  |  | Dec 30 |
+| [Network Security Engineering Manager](https://cyberjobs.cc/jobs/network-security-engineering-manager-c0ac90eb8986?src=github-jobs) | Xcel Energy | Minneapolis, MN, 55401; Denver HQ T3; Eau Claire Skypark HQ… | $115,000–$163,400/yr |  | Dec 30 |
 | [Head of Security](https://cyberjobs.cc/jobs/head-of-security-554a075d7ff6?src=github-jobs) | Assembled | San Francisco, CA | $270,000–$330,000/yr |  | Dec 29 |
 | [Senior Manager - Offensive Security Operations](https://cyberjobs.cc/jobs/senior-manager-offensive-security-operations-9c4443a5fbd7?src=github-jobs) | CVS Health | Remote (MA - Work from home; Work At Home-Georgia; Work At… | $130,295–$260,590/yr |  | Dec 29 |
 | [AI Security Engineering Director](https://cyberjobs.cc/jobs/ai-security-engineering-director-ff9eb7746598?src=github-jobs) | DTCC | Jersey City, NJ +3 more | $125,000–$220,000/yr | Clearance | Dec 29 |
@@ -77,7 +79,6 @@
 | [Director, IT Security Operations](https://cyberjobs.cc/jobs/director-it-security-operations-9bc5671c1aaa?src=github-jobs) | University of Miami | Miami, FL |  |  | Dec 22 |
 | [Cybersecurity AI Forward Deployed Engineer Manager](https://cyberjobs.cc/jobs/cybersecurity-ai-forward-deployed-engineer-manager-8a2e3af8f972?src=github-jobs) | Accenture | Austin, 323 Congress Avenue +5 more | $94,400–$316,300/yr | No visa sponsorship | Dec 21 |
 | [Security Manager, Application Security](https://cyberjobs.cc/jobs/security-manager-application-security-02d7a5ff50d2?src=github-jobs) | American Electric Power | Columbus, OH | $141,318–$190,847/yr |  | Dec 21 |
-| [Product Security Senior Manager](https://cyberjobs.cc/jobs/product-security-senior-manager-dc20abf11264?src=github-jobs) | Booz Allen Hamilton | Washington, DC; Houston +6 more | $142,900–$266,000/yr |  | Dec 21 |
 | [Cyber Engineering Manager](https://cyberjobs.cc/jobs/cyber-engineering-manager-f266b4f49858?src=github-jobs) | CACI | Florham Park, NJ, US | $131,800–$290,000/yr | TS/SCI, held already | Dec 21 |
 | [Director, Information Security Office Consultant](https://cyberjobs.cc/jobs/director-information-security-office-consultant-efa065b57676?src=github-jobs) | Capital One | McLean, VA; New York +2 more | $269,100–$307,200/yr | No visa sponsorship | Dec 21 |
 | [Leader, Security Engineering - Directory Services](https://cyberjobs.cc/jobs/leader-security-engineering-directory-services-eaa95478b9be?src=github-jobs) | Cisco | Remote (RTP, North Carolina, US) | $151,600–$222,400/yr |  | Dec 21 |
@@ -219,6 +220,7 @@
 | [Engineering Manager - Enterprise Security](https://cyberjobs.cc/jobs/engineering-manager-enterprise-security-911b4477615d?src=github-jobs) | StubHub | New York, New York, United States | $300,000–$350,000/yr |  | Dec 11 |
 | [Engineering Manager - Security Engineering](https://cyberjobs.cc/jobs/engineering-manager-security-engineering-332afd3a3f08?src=github-jobs) | StubHub | Los Angeles, California, United States | $300,000–$350,000/yr |  | Dec 11 |
 | [Director, DFIR (Remote)](https://cyberjobs.cc/jobs/director-dfir-remote-214c19d39b0a?src=github-jobs) | Surefire Cyber | Remote (Elkridge, Maryland, United States) |  |  | Dec 11 |
+| [Manager, IT Delivery – IAM/IGA Engineering](https://cyberjobs.cc/jobs/manager-it-delivery-iam-iga-engineering-9f5008b1cf41?src=github-jobs) | Vanguard | Malvern, PA; Dallas/Ft. Worth, TX |  | Sponsors visas | Dec 11 |
 | [Manager, IT Delivery – IAM/IGA Engineering](https://cyberjobs.cc/jobs/manager-it-delivery-iam-iga-engineering-46052a2937fc?src=github-jobs) | Vanguard via hackajob | Malvern, United States |  | Sponsors visas | Dec 11 |
 | [CISO](https://cyberjobs.cc/jobs/ciso-bfd966f155af?src=github-jobs) | vCluster Labs | Remote (United States) | $200,000–$300,000/yr |  | Dec 11 |
 | [Head of Security](https://cyberjobs.cc/jobs/head-of-security-7c7549f3f282?src=github-jobs) | vCluster Labs | Remote (United States) | $200,000–$300,000/yr |  | Dec 11 |
@@ -295,7 +297,6 @@
 | [Information Security Operations Manager](https://cyberjobs.cc/jobs/information-security-operations-manager-08b3c2ead960?src=github-jobs) | AllianceBernstein | Nashville, Tennessee |  |  | Dec 4 |
 | [Security Engineering Manager, Devices and Services Security](https://cyberjobs.cc/jobs/security-engineering-manager-devices-and-services-security-f6bc8b79cb2b?src=github-jobs) | Amazon | Seattle, WA, United States | $175,100–$236,900/yr |  | Dec 4 |
 | [Manager - CyberOps & Assurance](https://cyberjobs.cc/jobs/manager-cyberops-assurance-19f56f22c7a5?src=github-jobs) | American Express | Phoenix, AZ, United States | $123,000–$215,250/yr |  | Dec 4 |
-| [Manufacturing & Transportation Cybersecurity Senior Manager](https://cyberjobs.cc/jobs/manufacturing-transportation-cybersecurity-senior-manager-68f868e5144f?src=github-jobs) | Booz Allen Hamilton | McLean, VA | $142,900–$266,000/yr |  | Dec 4 |
 | [Cybersecurity Service Manager – Construction](https://cyberjobs.cc/jobs/cybersecurity-service-manager-construction-441343ec14f6?src=github-jobs) | Citadel CPM | San Gabriel, California | $170,000–$200,000/yr |  | Dec 4 |
 | [Systems Manager - Third-Party Risk, Data Security & Cyber AI Governance](https://cyberjobs.cc/jobs/systems-manager-third-party-risk-data-security-cyber-ai-governance-8a5ad119ff14?src=github-jobs) | Con Edison | New York, NY, United States | $145,000–$195,000/yr |  | Dec 4 |
 | [Senior Manager, Security Engineering, Offensive Security](https://cyberjobs.cc/jobs/senior-manager-security-engineering-offensive-security-3f1b17d4d271?src=github-jobs) | CoreWeave | Livingston, NJ / New York +3 more | $207,000–$275,000/yr |  | Dec 4 |
@@ -305,14 +306,14 @@
 | [Director, Information Security](https://cyberjobs.cc/jobs/director-information-security-eeca38891645?src=github-jobs) | NOBULL | Boston, Massachusetts | $160,000–$200,000/yr |  | Dec 4 |
 | [Cyber/IA Lead and Information System Security Engineer (ISSE)](https://cyberjobs.cc/jobs/cyber-ia-lead-and-information-system-security-engineer-isse-8c3cfdf74b8e?src=github-jobs) | Peraton | Kirtland AFB, NM, United States | $104,000–$166,000/yr | TS/SCI, held already | Dec 4 |
 | [Oracle Application Security & Controls Manager](https://cyberjobs.cc/jobs/oracle-application-security-controls-manager-68805389529d?src=github-jobs) | PwC | GA-Atlanta; FL-Tampa; NC-Charlotte; TX-Austin; IL-Chicago;… | $99,000–$232,000/yr |  | Dec 4 |
-| [Head of GRC and Information Technology](https://cyberjobs.cc/jobs/head-of-grc-and-information-technology-28e688a4465d?src=github-jobs) | Second Front | Remote | $215,000–$260,000/yr |  | Dec 4 |
 
 The newest 300 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/roles/security-leadership?src=github-jobs).
 
-## Canada (56)
+## Canada (57)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Director of Governance, Risk, and Compliance](https://cyberjobs.cc/jobs/director-of-governance-risk-and-compliance-8c0ae59affab?src=github-jobs) | EliseAI | New York City |  |  | Jan 1 |
 | [Audit Manager – AI Technology, Cyber, Data & GenAI Engineering - Vice President](https://cyberjobs.cc/jobs/audit-manager-ai-technology-cyber-data-genai-engineering-vice-president-cc014370a856?src=github-jobs) | Citi | Mississauga, ON, Canada | CAD 111,600–161,600/yr |  | Dec 31 |
 | [Sr. Manager, Network Security](https://cyberjobs.cc/jobs/sr-manager-network-security-80e7b9fc0cda?src=github-jobs) | McKesson | CAN, ON +2 more | $102,500–$136,700/yr |  | Dec 30 |
 | [Senior Manager, IAM Onboarding (Global Security)](https://cyberjobs.cc/jobs/senior-manager-iam-onboarding-global-security-d01393257a77?src=github-jobs) | RBC | 16 YORK ST:TORONTO |  |  | Dec 28 |
