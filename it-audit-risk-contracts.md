@@ -1,11 +1,12 @@
 # IT, Audit & Risk contracts
 
-15 jobs with AI companies, most of them remote and paid by the hour or the task. These involve solving and reviewing tasks from IT, audit and risk work, and checking what AI models say about it. Updated December 31, 2026. [All lists](README.md).
+16 jobs with AI companies, most of them remote and paid by the hour or the task. These involve solving and reviewing tasks from IT, audit and risk work, and checking what AI models say about it. Updated January 1, 2027. [All lists](README.md).
 
-## United States (4)
+## United States (5)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Federal Government Auditor](https://cyberjobs.cc/jobs/federal-government-auditor-6585689a15e2?src=github-jobs) | micro1 | Remote | $65–$75/hr |  | Nov 25 |
 | [Agency Management System Administrator / Technology Lead – Paid Research Interview](https://cyberjobs.cc/jobs/agency-management-system-administrator-technology-lead-paid-research-interview-a756f2816b6a?src=github-jobs) | Mercor | Remote (United States) | $380 |  | Nov 15 |
 | [Kubernetes Task Auditor](https://cyberjobs.cc/jobs/kubernetes-task-auditor-0d809d750ed6?src=github-jobs) | Mercor | Remote (United States) | $70–$90/hr |  | Aug 28 |
 | [IT System Manager](https://cyberjobs.cc/jobs/it-system-manager-7ded416c3420?src=github-jobs) | Turing | Remote (United States) |  |  | Nov 7 |
