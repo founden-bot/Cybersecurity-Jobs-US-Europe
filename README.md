@@ -4,6 +4,8 @@
 
 [Follow new openings by country and specialty](subscriptions/README.md) in your feed reader. Choose security engineering, security operations or governance, risk and compliance.
 
+Preparing for an application security interview? [Draft a code review example](application-security-jobs.md#code-review-worksheet) or [see application security contracts](application-security-jobs.md#application-security-contracts).
+
 | Kind of work | Open jobs |
 | --- | --- |
 | [Jobs with application links](jobs-with-applications.md) | 26 |
