@@ -1,6 +1,6 @@
 # Cybersecurity jobs with application links
 
-30 jobs with an Apply link for that specific opening. The hiring service may require sign-in or screening. Updated January 1, 2027. [All lists](README.md).
+30 jobs with an Apply link for that specific opening. The hiring service may require sign-in or screening. Updated January 2, 2027. [All lists](README.md).
 
 [Filter these jobs by specialty and company](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?src=github-jobs) or choose a title for the posting. Tailor resume opens the writer with that job selected. The first resume is free with an account. A one-time pass covers more jobs.
 
@@ -8,7 +8,7 @@
 
 Or follow one platform worldwide. [AfterQuery](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&apply=direct&platform=afterquery) · [Applied Work](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&apply=direct&platform=appliedwork) · [IXO](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&apply=direct&platform=ixo) · [micro1](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&apply=direct&platform=micro1) · [Turing](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&apply=direct&platform=turing)
 
-## United States (12)
+## United States (13)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -24,6 +24,7 @@ Or follow one platform worldwide. [AfterQuery](https://cyberjobs.cc/feeds/rss.xm
 | [Principal Cybersecurity Expert](https://cyberjobs.cc/jobs/principal-cybersecurity-expert-66860820a6af?src=github-jobs) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=66860820-a6af-428b-bcd8-17810e5aa204&src=github-jobs) | Turing | Remote (United States, United Arab Emirates +6 more) |  |  | Nov 19 |
 | [AI Safety & Evaluation Specialist](https://cyberjobs.cc/jobs/ai-safety-evaluation-specialist-ea512334146e?src=github-jobs) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=ea512334-146e-4adc-8938-fcb6c9475c09&src=github-jobs) | micro1 | Remote | $30–$50/hr |  | Nov 9 |
 | [Data Privacy Specialist](https://cyberjobs.cc/jobs/data-privacy-specialist-3ad6214e4d39?src=github-jobs) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=3ad6214e-4d39-43f6-b5fc-73c4e3299505&src=github-jobs) | micro1 | Remote | $30–$60/hr |  | Nov 9 |
+| [Member of Technical Staff, Vulnerability Researcher](https://cyberjobs.cc/jobs/member-of-technical-staff-vulnerability-researcher-4a519fd151d3?src=github-jobs) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=4a519fd1-51d3-41be-9cc0-d3b2007e7dd1&src=github-jobs) | micro1 | Remote | $180,000–$250,000/yr |  | Jul 20 |
 
 ## Canada (3)
 
@@ -41,7 +42,7 @@ Or follow one platform worldwide. [AfterQuery](https://cyberjobs.cc/feeds/rss.xm
 | [Senior Cybersecurity Expert](https://cyberjobs.cc/jobs/senior-cybersecurity-expert-fa4d34ac26e4?src=github-jobs) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=fa4d34ac-26e4-4c59-9a13-56f911896ae1&src=github-jobs) | Turing | Remote (United States, United Arab Emirates +6 more) |  |  | Nov 20 |
 | [Principal Cybersecurity Expert](https://cyberjobs.cc/jobs/principal-cybersecurity-expert-66860820a6af?src=github-jobs) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=66860820-a6af-428b-bcd8-17810e5aa204&src=github-jobs) | Turing | Remote (United States, United Arab Emirates +6 more) |  |  | Nov 19 |
 
-## Jobs spanning all four regions (18)
+## Jobs spanning all four regions (17)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -60,6 +61,5 @@ Or follow one platform worldwide. [AfterQuery](https://cyberjobs.cc/feeds/rss.xm
 | [Cloud Engineer Expert](https://cyberjobs.cc/jobs/cloud-engineer-expert-31ce281482bb?src=github-jobs) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=31ce2814-82bb-4f40-8b0a-eaf36ee1fe92&src=github-jobs) | AfterQuery | Remote in 139 countries | $85–$165/hr |  | Aug 27 |
 | [Information Security Analyst Expert](https://cyberjobs.cc/jobs/information-security-analyst-expert-da5b8dbbdbca?src=github-jobs) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=da5b8dbb-dbca-4c01-ad07-08655bb66f97&src=github-jobs) | AfterQuery | Remote in 139 countries | $90–$135/hr |  | Aug 27 |
 | [Security Engineer - Cryptanalysis / Reverse Engineering](https://cyberjobs.cc/jobs/security-engineer-cryptanalysis-reverse-engineering-f52dacfa8ed3?src=github-jobs) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=f52dacfa-8ed3-4dc2-966e-86fb48260ce9&src=github-jobs) | AfterQuery | Remote in 139 countries | $100–$170/hr |  | Aug 4 |
-| [Member of Technical Staff, Vulnerability Researcher](https://cyberjobs.cc/jobs/member-of-technical-staff-vulnerability-researcher-4a519fd151d3?src=github-jobs) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=4a519fd1-51d3-41be-9cc0-d3b2007e7dd1&src=github-jobs) | micro1 | Remote in 222 countries | $180,000–$250,000/yr |  | Jul 20 |
 | [Fenrir Security Researcher](https://cyberjobs.cc/jobs/fenrir-security-researcher-2a7317c3a51c?src=github-jobs) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=2a7317c3-a51c-4eb9-b34b-e7aef9de2546&src=github-jobs) | AfterQuery | Remote in 139 countries | $100/hr |  | Jul 13 |
 | [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-7fb09ddc5556?src=github-jobs) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=7fb09ddc-5556-4cff-90ae-3537f2e77405&src=github-jobs) | AfterQuery | Remote in 139 countries |  |  | May 26 |

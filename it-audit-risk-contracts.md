@@ -1,6 +1,6 @@
 # IT, Audit & Risk contracts
 
-16 jobs with AI companies, most of them remote and paid by the hour or the task. These involve solving and reviewing tasks from IT, audit and risk work, and checking what AI models say about it. Updated January 1, 2027. [All lists](README.md).
+16 jobs with AI companies, most of them remote and paid by the hour or the task. These involve solving and reviewing tasks from IT, audit and risk work, and checking what AI models say about it. Updated January 2, 2027. [All lists](README.md).
 
 ## United States (5)
 

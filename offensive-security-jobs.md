@@ -1,8 +1,8 @@
 # Penetration Testing & Red Team jobs
 
-388 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=offensive-security) or [choose a country and specialty](subscriptions/README.md). Updated January 1, 2027. [All lists](README.md).
+389 jobs open in the United States, Canada, the United Kingdom, Ireland and Europe, the newest first. Follow this specialty [worldwide by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-jobs&specialty=offensive-security) or [choose a country and specialty](subscriptions/README.md). Updated January 2, 2027. [All lists](README.md).
 
-## United States (274)
+## United States (275)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -53,6 +53,7 @@
 | [Offensive Security Engineer, Agentic Tooling](https://cyberjobs.cc/jobs/offensive-security-engineer-agentic-tooling-33da404ff987?src=github-jobs) | Lumin Digital | Remote - United States | $170,000–$190,000/yr |  | Dec 17 |
 | [Principal Engineer, Red Team](https://cyberjobs.cc/jobs/principal-engineer-red-team-30769255e6e0?src=github-jobs) | Match Group | New York, New York | $245,000–$265,000/yr |  | Dec 17 |
 | [Penetration Tester-Cyber Engineer](https://cyberjobs.cc/jobs/penetration-tester-cyber-engineer-c4d5360eef09?src=github-jobs) | Strategic Sight Consulting | Aberdeen, Maryland | $100,000–$185,000/yr | TS/SCI, held already | Dec 17 |
+| [Red Team Operator, Applications](https://cyberjobs.cc/jobs/red-team-operator-applications-a9d379080940?src=github-jobs) | Armadin | Remote |  |  | Dec 16 |
 | [Red Team Operator, Network](https://cyberjobs.cc/jobs/red-team-operator-network-21fb0a76ac04?src=github-jobs) | Armadin | Remote |  |  | Dec 16 |
 | [Principal Vulnerability Research Engineer](https://cyberjobs.cc/jobs/principal-vulnerability-research-engineer-c3eb80d76a66?src=github-jobs) | Nightwing via hackajob | Sterling, United States | $99,000–$206,000/yr | TS/SCI | Dec 16 |
 | [Junior Penetration Tester](https://cyberjobs.cc/jobs/junior-penetration-tester-8928d5dccef9?src=github-jobs) | Peraton | Arlington, VA, United States | $66,000–$106,000/yr | TS/SCI, eligible to obtain | Dec 16 |
@@ -117,11 +118,11 @@
 | [Senior AI Systems & Security Engineer](https://cyberjobs.cc/jobs/senior-ai-systems-security-engineer-80427cf4c35f?src=github-jobs) | Lockheed Martin | Remote (Fort Worth, TX +7 more) | $150,800–$280,000/yr |  | Dec 3 |
 | [Cybersecurity Software Engineer III](https://cyberjobs.cc/jobs/cybersecurity-software-engineer-iii-c603a685e211?src=github-jobs) | Technergetics | Remote (Utica, New York, United States) | $110,000–$190,000/yr | TS/SCI, held already; No visa sponsorship | Dec 3 |
 | [Penetration Tester - TS/SCI with Polygraph](https://cyberjobs.cc/jobs/penetration-tester-ts-sci-with-polygraph-fb4df9ae00df?src=github-jobs) | GDIT | McLean, VA, US | $122,230–$165,370/yr | TS/SCI with polygraph, held already | Dec 2 |
+| [Sr. System Vulnerability Analyst](https://cyberjobs.cc/jobs/sr-system-vulnerability-analyst-04c63f40ac5f?src=github-jobs) | Themis Insight | Fort Meade, Maryland, United States |  | TS/SCI with polygraph | Dec 2 |
 | [Senior Security Engineer, Internal Audit Security](https://cyberjobs.cc/jobs/senior-security-engineer-internal-audit-security-0d489d4bc3be?src=github-jobs) | Amazon | Remote, United States | $178,400–$226,700/yr |  | Dec 1 |
 | [Penetration Tester](https://cyberjobs.cc/jobs/penetration-tester-aaf1464b0df8?src=github-jobs) | MUFG | Jersey City, NJ; Tampa +2 more |  |  | Dec 1 |
 | [Penetration Testing, Associate Vice President](https://cyberjobs.cc/jobs/penetration-testing-associate-vice-president-d709677ee550?src=github-jobs) | MUFG | Tempe, AZ; Jersey City +3 more |  |  | Dec 1 |
 | [Senior Security Engineer - Penetration Tester](https://cyberjobs.cc/jobs/senior-security-engineer-penetration-tester-11a1ffdc8119?src=github-jobs) | Truist | Charlotte, NC; Greensboro +4 more | $140,000–$180,000/yr | Top Secret; No visa sponsorship | Dec 1 |
-| [Cyber Security Purple Team Analyst](https://cyberjobs.cc/jobs/cyber-security-purple-team-analyst-ab86d9ddcc90?src=github-jobs) | McKesson | USA, VA, Richmond | $97,500–$162,500/yr |  | Nov 30 |
 | [Sr. AI Security Engineer](https://cyberjobs.cc/jobs/sr-ai-security-engineer-cecabc5c6f93?src=github-jobs) | PayNearMe | United States | $190,000–$225,000/yr |  | Nov 30 |
 | [Security Engineer, Level 5, Offensive Security](https://cyberjobs.cc/jobs/security-engineer-level-5-offensive-security-57edc3cdb219?src=github-jobs) | Snap | Los Angeles, California; Sunnyvale, California | $209,000–$313,000/yr |  | Nov 30 |
 | [Red Team Specialist](https://cyberjobs.cc/jobs/red-team-specialist-f3eaf9c44b12?src=github-jobs) | Take-Two Interactive Software | Austin, Texas, United States |  | No visa sponsorship | Nov 30 |
@@ -299,14 +300,13 @@
 | [Penetration Tester](https://cyberjobs.cc/jobs/penetration-tester-6f221c286a86?src=github-jobs) | Software Secured | Remote (Ottawa, Ontario, Canada) |  |  | Oct 8 |
 | [Penetration Tester](https://cyberjobs.cc/jobs/penetration-tester-78624883e888?src=github-jobs) | Sprocket Security | Remote |  |  | Jan 16 |
 
-## United Kingdom and Ireland (48)
+## United Kingdom and Ireland (47)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [Security Researcher - Rapid Response](https://cyberjobs.cc/jobs/security-researcher-rapid-response-50a656d59d11?src=github-jobs) | Censys | Remote (EMEA) | $125,000–$150,000/yr |  | Dec 23 |
 | [Offensive Security Engineer](https://cyberjobs.cc/jobs/offensive-security-engineer-6c80e25e6d2d?src=github-jobs) | Conduct | NYC, US |  |  | Dec 23 |
 | [Senior Red Team Operator, Applications (CREST Certified)](https://cyberjobs.cc/jobs/senior-red-team-operator-applications-crest-certified-8451890bb36a?src=github-jobs) | Armadin | United Kingdom |  |  | Dec 22 |
-| [Assistant Vice President, EMEA Red Team Support](https://cyberjobs.cc/jobs/assistant-vice-president-emea-red-team-support-1c070cfdd851?src=github-jobs) | MUFG | London |  |  | Dec 18 |
 | [Senior Offensive Security Engineer](https://cyberjobs.cc/jobs/senior-offensive-security-engineer-1f7eb63c520c?src=github-jobs) | capital.com | Warsaw, Mazowieckie +9 more |  |  | Dec 17 |
 | [Senior Penetration Tester – Offensive Security Automation & AI](https://cyberjobs.cc/jobs/senior-penetration-tester-offensive-security-automation-ai-15a9eb1167df?src=github-jobs) | London Stock Exchange Group | Remote (United Kingdom - Home Based; ROU-Bucharest-Iuliu Ma… |  |  | Dec 17 |
 | [Hybrid Pentester](https://cyberjobs.cc/jobs/hybrid-pentester-fdcd25447f9e?src=github-jobs) | Aikido Security | Ghent, Oost-Vlaanderen +5 more |  |  | Dec 12 |
@@ -427,10 +427,11 @@
 | [Android/Linux Kernel Security Researcher](https://cyberjobs.cc/jobs/android-linux-kernel-security-researcher-d55d07c49af3?src=github-jobs) | Dataflow Security | Remote (Bassano del Grappa, Vicenza +3 more) |  |  | Feb 20 |
 | [Browser Security Researcher](https://cyberjobs.cc/jobs/browser-security-researcher-265ea867f4fa?src=github-jobs) | Dataflow Security | Remote (Bassano del Grappa, Vicenza +3 more) |  |  | Feb 20 |
 
-## Jobs spanning all four regions (9)
+## Jobs spanning all four regions (10)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [AI Red Team Engineer](https://cyberjobs.cc/jobs/ai-red-team-engineer-5f05719fd120?src=github-jobs) | White Circle | Remote (Global) |  |  | Dec 29 |
 | [Cybersecurity Challenge Expert](https://cyberjobs.cc/jobs/cybersecurity-challenge-expert-2632dc99d61a?src=github-jobs) | Prointegrate | Remote (United States; United Kingdom; Canada; New Zealand;… |  |  | Dec 19 |
 | [Redteam Attack Researcher](https://cyberjobs.cc/jobs/redteam-attack-researcher-3754923e8911?src=github-jobs) | FAR.AI | Remote (International) | $40–$60/hr |  | Dec 2 |
 | [Jailbreaking Lead, Red Team](https://cyberjobs.cc/jobs/jailbreaking-lead-red-team-d65ddce85656?src=github-jobs) | FAR.AI | Remote (International) | $225,000–$350,000/yr |  | May 13 |
